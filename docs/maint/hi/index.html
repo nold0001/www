@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HI 유지보수 매뉴얼 | 브론토</title>
+<meta name="description" content="HI 유지보수 매뉴얼 - 현장 운전 화면의 설치, 설정, 화면 정의 변경, 정기 점검, 장애 대처">
+<meta property="og:title" content="HI 유지보수 매뉴얼">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.bronto.co.kr/docs/maint/hi/">
+<meta property="og:site_name" content="브론토 bronto">
+<meta property="og:locale" content="ko_KR">
+<link rel="canonical" href="https://www.bronto.co.kr/docs/maint/hi/">
+<meta name="theme-color" content="#0b1626">
+<link rel="icon" href="../../../favicon.ico" sizes="any">
+<link rel="icon" href="../../../assets/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<link rel="stylesheet" href="../../../assets/manual.css">
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../../../" aria-label="브론토 홈"><img src="../../../assets/logo.png" alt="bronto"></a>
+    <button class="menu-btn" aria-label="메뉴" aria-expanded="false" aria-controls="nav">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav class="nav" id="nav">
+      <a href="../../../tems/">tems</a>
+      <a href="../../../tops/">tOps</a>
+      <a href="../../../tvault/">tVault</a>
+      <a href="../../../#solutions">적용 분야</a>
+      <a href="../../../#together">함께 쓰기</a>
+      <details class="nav-menu" data-current>
+        <summary>문서</summary>
+        <div class="nav-panel">
+          <div class="nav-group">
+            <a class="nav-group-title" href="../../#user">사용자 매뉴얼</a>
+            <a href="../../user/tems/">tems</a>
+            <a class="nav-soon" href="../../user/tops/">tOps <small>준비 중</small></a>
+            <a class="nav-soon" href="../../user/tvault/">tVault <small>준비 중</small></a>
+            <a class="nav-soon" href="../../user/hi/">HI <small>준비 중</small></a>
+          </div>
+          <div class="nav-group">
+            <a class="nav-group-title" href="../../#maint">유지보수 매뉴얼</a>
+            <a class="nav-soon" href="../tems/">tems <small>준비 중</small></a>
+            <a class="nav-soon" href="../tops/">tOps <small>준비 중</small></a>
+            <a class="nav-soon" href="../tvault/">tVault <small>준비 중</small></a>
+            <a href="./" aria-current="page">HI</a>
+          </div>
+          <a class="nav-panel-all" href="../../">전체 문서 보기</a>
+        </div>
+      </details>
+      <a class="nav-trial" href="../../../trial/">무료 평가판</a>
+      <a href="../../../contact/">문의</a>
+      
+<details class="lang-menu">
+        <summary><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg><span>한국어</span></summary>
+        <div class="lang-list"><a href="../../" hreflang="ko" lang="ko" data-lang="ko" aria-current="true">한국어</a><a href="../../../en/docs/" hreflang="en" lang="en" data-lang="en">English</a><a href="../../../ja/docs/" hreflang="ja" lang="ja" data-lang="ja">日本語</a><a href="../../../zh/docs/" hreflang="zh-CN" lang="zh-CN" data-lang="zh">简体中文</a></div>
+      </details>
+
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero hero-sub man-hero"><div class="wrap"><div>
+  <nav class="man-crumbs" aria-label="위치"><a href="../../">문서</a> <span aria-hidden="true">›</span> <a href="../../#maint">유지보수 매뉴얼</a> <span aria-hidden="true">›</span> <span>HI</span></nav>
+  <h1>HI 유지보수 매뉴얼</h1>
+  <p class="lead">tems 현장 운전 화면(HMI) - 설치, 설정, 화면 정의, 점검, 장애 대처</p>
+  <div class="man-info"><span title="git 태그 0b21a7d">기준 버전 <b>HI v2.10.6</b></span><span>판 <b>0.1 (초안)</b></span><span>고친 날 <b>2026-12-21</b></span><span>분량 <b>A4 34쪽</b></span></div>
+  <div class="actions"><a class="btn btn-ghost" href="00-preface.html">처음부터 읽기</a><a class="btn btn-primary" href="hi-maintenance-manual-ko.pdf" download><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 19h16"/></svg>PDF 받기 <small>A4 · 34쪽 · 1.7MB</small></a></div>
+  <p class="man-draft">작성 중인 초안입니다. 내용이 바뀔 수 있습니다.</p>
+</div></div></section>
+<section class="section"><div class="wrap man-index">
+  <h2 id="toc">목차</h2>
+  <ol class="man-toc"><li class="toc-part"><ol><li class="toc-ch"><a href="00-preface.html"><span class="hn"></span> 이 매뉴얼에 대하여</a><ol><li><a href="00-preface.html#front-00-preface-1"><span class="hn"></span> 대상과 범위</a></li><li><a href="00-preface.html#front-00-preface-2"><span class="hn"></span> 기준 버전</a></li><li><a href="00-preface.html#front-00-preface-3"><span class="hn"></span> 표기</a></li></ol></li></ol></li><li class="toc-part"><ol><li class="toc-ch"><a href="01-overview.html"><span class="hn">1장</span> HI 개요</a><ol><li><a href="01-overview.html#s-1-1"><span class="hn">1.1</span> HI 란</a></li><li><a href="01-overview.html#s-1-2"><span class="hn">1.2</span> 화면 구성</a></li><li><a href="01-overview.html#s-1-3"><span class="hn">1.3</span> 화면 종류</a></li><li><a href="01-overview.html#s-1-4"><span class="hn">1.4</span> 설치 형태</a></li></ol></li><li class="toc-ch"><a href="02-install.html"><span class="hn">2장</span> 설치와 업데이트</a><ol><li><a href="02-install.html#hi-files"><span class="hn">2.1</span> 설치 묶음의 구성</a></li><li><a href="02-install.html#hi-panel"><span class="hn">2.2</span> 현장 패널 설치</a></li><li><a href="02-install.html#hi-remote"><span class="hn">2.3</span> 원격 HI 설치 (사무실 PC)</a></li><li><a href="02-install.html#hi-vnc"><span class="hn">2.4</span> VNC 로 보기</a></li><li><a href="02-install.html#hi-update"><span class="hn">2.5</span> 업데이트</a></li><li><a href="02-install.html#hi-rollback"><span class="hn">2.6</span> 되돌리기</a></li><li><a href="02-install.html#hi-check"><span class="hn">2.7</span> 설치 확인 목록</a></li></ol></li><li class="toc-ch"><a href="03-config.html"><span class="hn">3장</span> 설정</a><ol><li><a href="03-config.html#hi-args"><span class="hn">3.1</span> 실행 인자</a></li><li><a href="03-config.html#hi-conf-format"><span class="hn">3.2</span> hi.conf 형식</a></li><li><a href="03-config.html#hi-conf-keys"><span class="hn">3.3</span> 설정 항목</a></li><li><a href="03-config.html#hi-conf-examples"><span class="hn">3.4</span> 설정 예</a></li><li><a href="03-config.html#hi-env"><span class="hn">3.5</span> 환경 변수</a></li></ol></li><li class="toc-ch"><a href="04-operation.html"><span class="hn">4장</span> 운영과 정기 점검</a><ol><li><a href="04-operation.html#hi-start"><span class="hn">4.1</span> 시작과 종료</a></li><li><a href="04-operation.html#hi-status"><span class="hn">4.2</span> 화면으로 상태 읽기</a></li><li><a href="04-operation.html#hi-log"><span class="hn">4.3</span> 로그</a></li><li><a href="04-operation.html#hi-duplex"><span class="hn">4.4</span> 이중화 운영</a></li><li><a href="04-operation.html#hi-inspection"><span class="hn">4.5</span> 정기 점검</a></li></ol></li><li class="toc-ch"><a href="05-display.html"><span class="hn">5장</span> 화면 정의 바꾸기</a><ol><li><a href="05-display.html#hi-xml-structure"><span class="hn">5.1</span> 파일의 위치와 구조</a></li><li><a href="05-display.html#hi-xml-cycle"><span class="hn">5.2</span> 고치고 반영하는 순서</a></li><li><a href="05-display.html#hi-xml-rules"><span class="hn">5.3</span> 꼭 지킬 여섯 가지</a></li><li><a href="05-display.html#hi-xml-examples"><span class="hn">5.4</span> 자주 하는 수정</a></li><li><a href="05-display.html#hi-xml-trouble"><span class="hn">5.5</span> 화면 정의 문제와 로그</a></li></ol></li><li class="toc-ch"><a href="06-troubleshooting.html"><span class="hn">6장</span> 장애 대처</a><ol><li><a href="06-troubleshooting.html#hi-ts-start"><span class="hn">6.1</span> 시작이 안 된다</a></li><li><a href="06-troubleshooting.html#hi-ts-connect"><span class="hn">6.2</span> 접속이 안 된다</a></li><li><a href="06-troubleshooting.html#hi-ts-screen"><span class="hn">6.3</span> 화면이 이상하다</a></li><li><a href="06-troubleshooting.html#hi-ts-button"><span class="hn">6.4</span> 버튼이 듣지 않는다</a></li><li><a href="06-troubleshooting.html#hi-ts-crash"><span class="hn">6.5</span> 비정상 종료</a></li><li><a href="06-troubleshooting.html#hi-ts-known"><span class="hn">6.6</span> 알려진 문제</a></li><li><a href="06-troubleshooting.html#hi-ts-commands"><span class="hn">6.7</span> 분석에 쓰는 명령</a></li></ol></li></ol></li><li class="toc-part"><span>부록</span><ol><li class="toc-ch"><a href="a-checklist.html"><span class="hn">부록 A</span> 점검표와 문의 자료</a><ol><li><a href="a-checklist.html#hi-checklist"><span class="hn">A.1</span> 정기 점검표</a></li><li><a href="a-checklist.html#hi-changelog"><span class="hn">A.2</span> 변경 기록</a></li><li><a href="a-checklist.html#hi-support"><span class="hn">A.3</span> 문의 전에 모을 자료</a></li></ol></li></ol></li></ol>
+</div></section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="top">
+      <div>
+        <a class="brand" href="../../../"><img src="../../../assets/logo.png" alt="bronto"></a>
+        <p>브론토는 에너지 설비 제어 엔진 tems, 원격 운영 도구 tOps, 배포·라이센스 플랫폼 tVault 를 개발합니다.</p>
+      </div>
+      <div>
+        <h4>제품</h4>
+        <ul>
+          <li><a href="../../../tems/">tems</a></li>
+          <li><a href="../../../tops/">tOps</a></li>
+          <li><a href="../../../tvault/">tVault</a></li>
+          <li><a href="../../../#together">함께 쓰기</a></li>
+          <li><a href="../../../trial/">tdoctor 무료 평가판</a></li>
+          <li><a href="../../">문서</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>문의</h4>
+        <ul>
+          <li><a href="../../../contact/">문의</a></li>
+          <li><a href="mailto:contact@bronto.co.kr">contact@bronto.co.kr</a></li>
+          <li><a href="../../../privacy/">개인정보 처리방침</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="bottom">
+      <span>© <span id="year">2026</span> 브론토 bronto. All rights reserved.</span>
+      <span>bronto.co.kr</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../../../assets/main.js"></script>
+</body>
+</html>

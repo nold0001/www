@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="200" viewBox="0 0 780 200"><defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#52606d"/></marker></defs><rect width="100%" height="100%" fill="#fff"/><text x="20" y="26" font-family="'Noto Sans CJK KR','Noto Sans KR','Malgun Gothic',sans-serif" font-size="16" fill="#1f2933" text-anchor="start" font-weight="bold" xml:space="preserve">화면 정의를 고치는 순서</text>
+<rect x="20" y="50" width="136" height="80" rx="6" fill="#f4f8fd" stroke="#1f5fa8" stroke-width="1.5"/>
+<text x="88" y="82" font-family="'Noto Sans CJK KR','Noto Sans KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" xml:space="preserve">① 백업</text>
+<text x="88" y="106" font-family="'Noto Sans CJK KR','Noto Sans KR','Malgun Gothic',sans-serif" font-size="12" fill="#52606d" text-anchor="middle" font-weight="normal" xml:space="preserve">원본을 복사해 둔다</text>
+<line x1="158" y1="90" x2="172" y2="90" stroke="#52606d" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="172" y="50" width="136" height="80" rx="6" fill="#edf8f6" stroke="#0f766e" stroke-width="1.5"/>
+<text x="240" y="82" font-family="'Noto Sans CJK KR','Noto Sans KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" xml:space="preserve">② 수정</text>
+<text x="240" y="106" font-family="'Noto Sans CJK KR','Noto Sans KR','Malgun Gothic',sans-serif" font-size="12" fill="#52606d" text-anchor="middle" font-weight="normal" xml:space="preserve">편집기로 고친다</text>
+<line x1="310" y1="90" x2="324" y2="90" stroke="#52606d" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="324" y="50" width="136" height="80" rx="6" fill="#f4f8fd" stroke="#1f5fa8" stroke-width="1.5"/>
+<text x="392" y="82" font-family="'Noto Sans CJK KR','Noto Sans KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" xml:space="preserve">③ 검사</text>
+<text x="392" y="106" font-family="'Noto Sans CJK KR','Noto Sans KR','Malgun Gothic',sans-serif" font-size="12" fill="#52606d" text-anchor="middle" font-weight="normal" xml:space="preserve">XML 문법 확인</text>
+<line x1="462" y1="90" x2="476" y2="90" stroke="#52606d" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="476" y="50" width="136" height="80" rx="6" fill="#edf8f6" stroke="#0f766e" stroke-width="1.5"/>
+<text x="544" y="82" font-family="'Noto Sans CJK KR','Noto Sans KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" xml:space="preserve">④ HI 다시 시작</text>
+<text x="544" y="106" font-family="'Noto Sans CJK KR','Noto Sans KR','Malgun Gothic',sans-serif" font-size="12" fill="#52606d" text-anchor="middle" font-weight="normal" xml:space="preserve">새 파일을 읽힌다</text>
+<line x1="614" y1="90" x2="628" y2="90" stroke="#52606d" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="628" y="50" width="136" height="80" rx="6" fill="#f4f8fd" stroke="#1f5fa8" stroke-width="1.5"/>
+<text x="696" y="82" font-family="'Noto Sans CJK KR','Noto Sans KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold" xml:space="preserve">⑤ 화면 확인</text>
+<text x="696" y="106" font-family="'Noto Sans CJK KR','Noto Sans KR','Malgun Gothic',sans-serif" font-size="12" fill="#52606d" text-anchor="middle" font-weight="normal" xml:space="preserve">바뀐 곳·다른 곳</text>
+<path d="M700,132 C700,165 88,165 88,134" stroke="#d92d2d" stroke-width="1.4" fill="none" marker-end="url(#arr)" stroke-dasharray="5 4"/>
+<text x="394" y="188" font-family="'Noto Sans CJK KR','Noto Sans KR','Malgun Gothic',sans-serif" font-size="12" fill="#d92d2d" text-anchor="middle" font-weight="normal" xml:space="preserve">이상하면 ① 의 백업으로 되돌린다</text></svg>

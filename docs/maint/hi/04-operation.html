@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>4장 운영과 정기 점검 - HI 유지보수 매뉴얼 | 브론토</title>
+<meta name="description" content="HI 유지보수 매뉴얼 4장 운영과 정기 점검">
+<meta property="og:title" content="4장 운영과 정기 점검 - HI 유지보수 매뉴얼">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.bronto.co.kr/docs/maint/hi/04-operation.html">
+<meta property="og:site_name" content="브론토 bronto">
+<meta property="og:locale" content="ko_KR">
+<link rel="canonical" href="https://www.bronto.co.kr/docs/maint/hi/04-operation.html">
+<meta name="theme-color" content="#0b1626">
+<link rel="icon" href="../../../favicon.ico" sizes="any">
+<link rel="icon" href="../../../assets/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<link rel="stylesheet" href="../../../assets/manual.css">
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../../../" aria-label="브론토 홈"><img src="../../../assets/logo.png" alt="bronto"></a>
+    <button class="menu-btn" aria-label="메뉴" aria-expanded="false" aria-controls="nav">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav class="nav" id="nav">
+      <a href="../../../tems/">tems</a>
+      <a href="../../../tops/">tOps</a>
+      <a href="../../../tvault/">tVault</a>
+      <a href="../../../#solutions">적용 분야</a>
+      <a href="../../../#together">함께 쓰기</a>
+      <details class="nav-menu" data-current>
+        <summary>문서</summary>
+        <div class="nav-panel">
+          <div class="nav-group">
+            <a class="nav-group-title" href="../../#user">사용자 매뉴얼</a>
+            <a href="../../user/tems/">tems</a>
+            <a class="nav-soon" href="../../user/tops/">tOps <small>준비 중</small></a>
+            <a class="nav-soon" href="../../user/tvault/">tVault <small>준비 중</small></a>
+            <a class="nav-soon" href="../../user/hi/">HI <small>준비 중</small></a>
+          </div>
+          <div class="nav-group">
+            <a class="nav-group-title" href="../../#maint">유지보수 매뉴얼</a>
+            <a class="nav-soon" href="../tems/">tems <small>준비 중</small></a>
+            <a class="nav-soon" href="../tops/">tOps <small>준비 중</small></a>
+            <a class="nav-soon" href="../tvault/">tVault <small>준비 중</small></a>
+            <a href="./" aria-current="page">HI</a>
+          </div>
+          <a class="nav-panel-all" href="../../">전체 문서 보기</a>
+        </div>
+      </details>
+      <a class="nav-trial" href="../../../trial/">무료 평가판</a>
+      <a href="../../../contact/">문의</a>
+      
+<details class="lang-menu">
+        <summary><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg><span>한국어</span></summary>
+        <div class="lang-list"><a href="../../" hreflang="ko" lang="ko" data-lang="ko" aria-current="true">한국어</a><a href="../../../en/docs/" hreflang="en" lang="en" data-lang="en">English</a><a href="../../../ja/docs/" hreflang="ja" lang="ja" data-lang="ja">日本語</a><a href="../../../zh/docs/" hreflang="zh-CN" lang="zh-CN" data-lang="zh">简体中文</a></div>
+      </details>
+
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="man">
+<div class="wrap man-layout">
+  <aside class="man-side">
+    <details class="man-side-box" open>
+      <summary><a href="./">HI 유지보수 매뉴얼</a></summary>
+      <ol class="man-toc"><li class="toc-part"><ol><li class="toc-ch"><a href="00-preface.html"><span class="hn"></span> 이 매뉴얼에 대하여</a></li></ol></li><li class="toc-part"><ol><li class="toc-ch"><a href="01-overview.html"><span class="hn">1장</span> HI 개요</a></li><li class="toc-ch"><a href="02-install.html"><span class="hn">2장</span> 설치와 업데이트</a></li><li class="toc-ch"><a href="03-config.html"><span class="hn">3장</span> 설정</a></li><li class="toc-ch current"><a href="04-operation.html" aria-current="page"><span class="hn">4장</span> 운영과 정기 점검</a><ol><li><a href="04-operation.html#hi-start"><span class="hn">4.1</span> 시작과 종료</a></li><li><a href="04-operation.html#hi-status"><span class="hn">4.2</span> 화면으로 상태 읽기</a></li><li><a href="04-operation.html#hi-log"><span class="hn">4.3</span> 로그</a></li><li><a href="04-operation.html#hi-duplex"><span class="hn">4.4</span> 이중화 운영</a></li><li><a href="04-operation.html#hi-inspection"><span class="hn">4.5</span> 정기 점검</a></li></ol></li><li class="toc-ch"><a href="05-display.html"><span class="hn">5장</span> 화면 정의 바꾸기</a></li><li class="toc-ch"><a href="06-troubleshooting.html"><span class="hn">6장</span> 장애 대처</a></li></ol></li><li class="toc-part"><span>부록</span><ol><li class="toc-ch"><a href="a-checklist.html"><span class="hn">부록 A</span> 점검표와 문의 자료</a></li></ol></li></ol>
+    </details>
+  </aside>
+  <article class="man-body">
+    <div class="man-top"><nav class="man-crumbs" aria-label="위치"><a href="../../">문서</a> <span aria-hidden="true">›</span> <a href="../../#maint">유지보수 매뉴얼</a> <span aria-hidden="true">›</span> <a href="./">HI</a> <span aria-hidden="true">›</span> <span>4장</span></nav><span class="man-tools"><span class="man-ver">HI v2.10.6 기준</span><span class="man-pdfpage">PDF 19쪽</span><a class="man-pdf" href="hi-maintenance-manual-ko.pdf" download><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 19h16"/></svg>PDF 받기 <small>A4 · 34쪽 · 1.7MB</small></a></span></div>
+    <!-- pages: 5 -->
+<h1 id="ch-4"><span class="hn">4장</span> 운영과 정기 점검<a class="hlink" href="#ch-4" aria-label="이 제목의 링크">#</a></h1>
+<h2 id="hi-start"><span class="hn">4.1</span> 시작과 종료<a class="hlink" href="#hi-start" aria-label="이 제목의 링크">#</a></h2>
+<table>
+<thead>
+<tr>
+<th>하려는 일</th>
+<th>방법</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>시작 (프레임버퍼 패널)</td>
+<td><code>cd ~/tems/runtime/bin &amp;&amp; ./hi ../cfg/hi.conf</code></td>
+</tr>
+<tr>
+<td>시작 (데스크톱 패널)</td>
+<td>위와 같이 실행하면 X 창으로 뜸. 또는 <code>script/hi-desktop.sh cfg/hi.conf</code> (VNC 전체 화면)</td>
+</tr>
+<tr>
+<td>화면에서 끝내기</td>
+<td>오른쪽 위 <strong>시각을 두 번</strong> 누름</td>
+</tr>
+<tr>
+<td>명령으로 끝내기</td>
+<td><code>kill &lt;PID&gt;</code> (정리하고 끝남)</td>
+</tr>
+<tr>
+<td>실행 중인지 보기</td>
+<td><code>ps -ef | grep '[b]in/hi'</code></td>
+</tr>
+<tr>
+<td>다시 시작</td>
+<td>끝낸 뒤 다시 실행. 자동 시작으로 띄운 패널은 그 방식(재부팅 등)으로</td>
+</tr>
+</tbody>
+</table>
+<div class="admonition warning">
+<p class="admonition-title">넓은 패턴으로 끄지 않기</p>
+<p><code>pkill -f hi</code> 처럼 넓은 패턴은 이름에 <code>hi</code> 가 들어간 다른 프로그램이나 자기 셸까지 끌 수 있습니다. <code>ps</code> 로 PID 를 확인해 <code>kill &lt;PID&gt;</code> 로 끄거나 <code>pkill -f '[b]in/hi '</code> 처럼 좁게 씁니다.</p>
+</div>
+<p>HI 는 <code>hi.conf</code> 와 화면 정의 파일을 <strong>시작할 때 한 번만</strong> 읽습니다. 두 파일을 고쳤으면 HI 를 다시 시작해야 반영됩니다. tems 를 다시 시작할 필요는 없습니다.</p>
+<h2 id="hi-status"><span class="hn">4.2</span> 화면으로 상태 읽기<a class="hlink" href="#hi-status" aria-label="이 제목의 링크">#</a></h2>
+<table>
+<thead>
+<tr>
+<th>보이는 것</th>
+<th>뜻</th>
+<th>할 일</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>연결 표시 파랑, Tx·Rx 깜박임</td>
+<td>정상 통신</td>
+<td></td>
+</tr>
+<tr>
+<td>연결 표시 빨강</td>
+<td>tems 와 끊김</td>
+<td><a href="06-troubleshooting.html#hi-ts-connect">접속이 안 된다</a></td>
+</tr>
+<tr>
+<td>창 전체에 "Waiting for server connection"</td>
+<td>시작한 뒤 아직 접속하지 못함. 아래 줄에 이유가 나옴</td>
+<td>이유를 읽고 조치</td>
+</tr>
+<tr>
+<td>회색 띠 "Reconnecting to server …"</td>
+<td>접속했다가 끊겨 다시 접속하는 중</td>
+<td>tems 와 회선 확인</td>
+</tr>
+<tr>
+<td>빨간 문구 "copyno N is in use by another HI (주소)"</td>
+<td>다른 HI 가 같은 copyno 사용</td>
+<td>그 HI 를 끄거나 copyno 변경</td>
+</tr>
+<tr>
+<td>빨간 문구 "name/user (…) is in use by temshi:NN"</td>
+<td>같은 컴퓨터 이름·사용자의 HI 가 접속 중</td>
+<td>사용자 이름 변경</td>
+</tr>
+<tr>
+<td>빨간 문구 "Standby node … waiting for switchover"</td>
+<td>접속한 노드가 Standby</td>
+<td>정상(wait 모드). Active 가 되면 저절로 접속</td>
+</tr>
+<tr>
+<td>주황 띠 "Connected to Active node …"</td>
+<td>follow 모드로 다른 노드에 접속 중</td>
+<td>어느 노드를 조작하는지 확인</td>
+</tr>
+<tr>
+<td>빨간 띠 "Not connected … command was not sent"</td>
+<td>끊긴 동안 누른 제어를 보내지 않음</td>
+<td>접속된 뒤 다시</td>
+</tr>
+<tr>
+<td>제어 화면 제목이 빨간색</td>
+<td>화면 정의의 vPCS·PEBB 수가 맞지 않음</td>
+<td><a href="05-display.html#hi-xml-trouble">화면 정의 문제</a></td>
+</tr>
+</tbody>
+</table>
+<figure class="shot"><img src="img/wait.png" alt="접속 대기 화면"><figcaption>접속 대기 화면. 아래 줄에 접속하지 못한 이유가 나옵니다</figcaption></figure>
+
+<h2 id="hi-log"><span class="hn">4.3</span> 로그<a class="hlink" href="#hi-log" aria-label="이 제목의 링크">#</a></h2>
+<table>
+<thead>
+<tr>
+<th>항목</th>
+<th>값</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>위치</td>
+<td><code>~/tems/runtime/log/temshi_NN.log</code> (NN = copyno, <code>log_mode=unify</code> 일 때)</td>
+</tr>
+<tr>
+<td>수준</td>
+<td><code>hi.conf</code> 의 <code>log_level</code>. 운영 <code>err</code>, 분석할 때 <code>info</code> 나 <code>debug</code></td>
+</tr>
+<tr>
+<td>크기</td>
+<td><code>log_maxfilesize</code>(MB)를 넘으면 tems 로그 규칙대로 새 파일로 돌림</td>
+</tr>
+<tr>
+<td>늘 남는 것</td>
+<td>시작 인자와 신원, 접속·재접속·끊김, 거부, <strong>누른 버튼 모두</strong> (<code>log_level</code> 과 상관없음)</td>
+</tr>
+</tbody>
+</table>
+<p>자주 보는 줄은 다음과 같습니다.</p>
+<div class="hl"><pre><span></span>HMI identity : proc=temshi:01 hmi_name=panel1 userid=panel server=localhost regist_timeout=1000ms
+connected to server localhost (after start 0.2 sec, retry 0)
+reconnected to server 192.168.10.20 (disconnected for 12.3 sec, retry 4)
+disconnected from server ...
+regist refused by bmsg : copyno 1 is already used by another HI (...)
+press &#39;MENU : Control&#39; button
+press &#39;WillApply : CANCEL&#39; button
+</pre></div>
+
+<p>언제 누가 무엇을 눌렀는지, 언제 끊겼는지는 다음처럼 찾습니다.</p>
+<div class="hl"><pre><span></span><span class="nb">cd</span> ~/tems/runtime/log
+grep -a <span class="s2">&quot;press &quot;</span> temshi_01.log <span class="p">|</span> tail -50
+grep -a <span class="s2">&quot;connected to\|disconnected\|refused\|no response&quot;</span> temshi_01.log <span class="p">|</span> tail -30
+grep -a <span class="s2">&quot;HMI identity&quot;</span> temshi_*.log <span class="p">|</span> tail -3
+</pre></div>
+
+<div class="admonition tip">
+<p class="admonition-title">분석이 끝나면 로그 수준을 되돌리기</p>
+<p><code>debug</code> 로그는 빨리 커집니다. 분석이 끝나면 <code>log_level=err</code> 로 되돌리고 HI 를 다시 시작합니다.</p>
+</div>
+<h2 id="hi-duplex"><span class="hn">4.4</span> 이중화 운영<a class="hlink" href="#hi-duplex" aria-label="이 제목의 링크">#</a></h2>
+<p>tems 를 두 노드로 이중화한 현장에서 HI 는 다음과 같이 동작합니다.</p>
+<table>
+<thead>
+<tr>
+<th>상황</th>
+<th>Primary 노드 패널</th>
+<th>Secondary 노드 패널</th>
+<th>원격 HI (VIP 접속)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>평상시 (Primary 가 Active)</td>
+<td>정상</td>
+<td>"Standby node … waiting"</td>
+<td>Primary 에 정상 접속</td>
+</tr>
+<tr>
+<td>전환 뒤 (Secondary 가 Active)</td>
+<td>"Standby node … waiting"</td>
+<td>접속됨</td>
+<td>VIP 가 옮겨 가 다시 접속</td>
+</tr>
+<tr>
+<td>한 노드가 꺼짐</td>
+<td>그 노드 패널은 접속 대기</td>
+<td>다른 노드 패널은 정상</td>
+<td>정상</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>현장 패널은 보통 <code>wait</code> 모드입니다. 자기 노드가 Active 일 때만 조작하게 하려는 것입니다.</li>
+<li>원격 HI 는 VIP 로 접속하고 <code>follow</code> 모드를 씁니다. 어느 노드가 Active 든 그쪽에 붙습니다.</li>
+<li>수동 전환은 tems 의 <code>temsdupswitch run</code> 으로 합니다. 전환하면 패널의 문구가 위 표처럼 바뀌는지 확인합니다.</li>
+</ul>
+<h2 id="hi-inspection"><span class="hn">4.5</span> 정기 점검<a class="hlink" href="#hi-inspection" aria-label="이 제목의 링크">#</a></h2>
+<table>
+<thead>
+<tr>
+<th>주기</th>
+<th>항목</th>
+<th>정상</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>매일</td>
+<td>화면의 연결 표시</td>
+<td>파랑, Tx·Rx 깜박임</td>
+</tr>
+<tr>
+<td>매일</td>
+<td>최근 이벤트 띠</td>
+<td>처리하지 않은 알람이 없음</td>
+</tr>
+<tr>
+<td>매주</td>
+<td>로그 크기와 반복 오류</td>
+<td>같은 오류 줄이 계속 쌓이지 않음</td>
+</tr>
+<tr>
+<td>매주</td>
+<td>디스크 여유 (<code>df -h ~/tems</code>)</td>
+<td>로그 폴더가 있는 디스크에 여유가 있음</td>
+</tr>
+<tr>
+<td>매월</td>
+<td>화면 보호기·터치 반응</td>
+<td>설정한 시간에 켜지고, 누르면 꺼짐</td>
+</tr>
+<tr>
+<td>매월</td>
+<td>모든 메뉴 화면</td>
+<td>모든 화면이 열리고 값이 보임</td>
+</tr>
+<tr>
+<td>분기</td>
+<td>이중화 전환 시험 (계획 정지 때)</td>
+<td>전환 뒤 패널·원격 HI 가 Active 에 접속</td>
+</tr>
+<tr>
+<td>업데이트·화면 정의 변경 뒤</td>
+<td><a href="02-install.html#hi-check">설치 확인 목록</a></td>
+<td>모든 항목 통과</td>
+</tr>
+</tbody>
+</table>
+<p>점검표는 <a href="a-checklist.html">부록 A</a>에 인쇄용으로 모았습니다.</p>
+    <nav class="man-pager" aria-label="앞뒤 장"><a class="prev" href="03-config.html"><small>이전</small>3장 설정</a><a class="next" href="05-display.html"><small>다음</small>5장 화면 정의 바꾸기</a></nav>
+  </article>
+  <nav class="man-onpage" aria-label="이 장의 내용"><b>이 장의 내용</b><ol><li class="lv2"><a href="#hi-start"><span class="hn">4.1</span> 시작과 종료</a></li><li class="lv2"><a href="#hi-status"><span class="hn">4.2</span> 화면으로 상태 읽기</a></li><li class="lv2"><a href="#hi-log"><span class="hn">4.3</span> 로그</a></li><li class="lv2"><a href="#hi-duplex"><span class="hn">4.4</span> 이중화 운영</a></li><li class="lv2"><a href="#hi-inspection"><span class="hn">4.5</span> 정기 점검</a></li></ol></nav>
+</div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="top">
+      <div>
+        <a class="brand" href="../../../"><img src="../../../assets/logo.png" alt="bronto"></a>
+        <p>브론토는 에너지 설비 제어 엔진 tems, 원격 운영 도구 tOps, 배포·라이센스 플랫폼 tVault 를 개발합니다.</p>
+      </div>
+      <div>
+        <h4>제품</h4>
+        <ul>
+          <li><a href="../../../tems/">tems</a></li>
+          <li><a href="../../../tops/">tOps</a></li>
+          <li><a href="../../../tvault/">tVault</a></li>
+          <li><a href="../../../#together">함께 쓰기</a></li>
+          <li><a href="../../../trial/">tdoctor 무료 평가판</a></li>
+          <li><a href="../../">문서</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>문의</h4>
+        <ul>
+          <li><a href="../../../contact/">문의</a></li>
+          <li><a href="mailto:contact@bronto.co.kr">contact@bronto.co.kr</a></li>
+          <li><a href="../../../privacy/">개인정보 처리방침</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="bottom">
+      <span>© <span id="year">2026</span> 브론토 bronto. All rights reserved.</span>
+      <span>bronto.co.kr</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../../../assets/main.js"></script>
+</body>
+</html>

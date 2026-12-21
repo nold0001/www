@@ -1,0 +1,321 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>27장 여러 서버 운영 스크립트 - tems 사용자 매뉴얼 | 브론토</title>
+<meta name="description" content="tems 사용자 매뉴얼 27장 여러 서버 운영 스크립트">
+<meta property="og:title" content="27장 여러 서버 운영 스크립트 - tems 사용자 매뉴얼">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.bronto.co.kr/docs/user/tems/27-remote.html">
+<meta property="og:site_name" content="브론토 bronto">
+<meta property="og:locale" content="ko_KR">
+<link rel="canonical" href="https://www.bronto.co.kr/docs/user/tems/27-remote.html">
+<meta name="theme-color" content="#0b1626">
+<link rel="icon" href="../../../favicon.ico" sizes="any">
+<link rel="icon" href="../../../assets/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<link rel="stylesheet" href="../../../assets/manual.css">
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../../../" aria-label="브론토 홈"><img src="../../../assets/logo.png" alt="bronto"></a>
+    <button class="menu-btn" aria-label="메뉴" aria-expanded="false" aria-controls="nav">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav class="nav" id="nav">
+      <a href="../../../tems/">tems</a>
+      <a href="../../../tops/">tOps</a>
+      <a href="../../../tvault/">tVault</a>
+      <a href="../../../#solutions">적용 분야</a>
+      <a href="../../../#together">함께 쓰기</a>
+      <details class="nav-menu" data-current>
+        <summary>문서</summary>
+        <div class="nav-panel">
+          <div class="nav-group">
+            <a class="nav-group-title" href="../../#user">사용자 매뉴얼</a>
+            <a href="./" aria-current="page">tems</a>
+            <a class="nav-soon" href="../tops/">tOps <small>준비 중</small></a>
+            <a class="nav-soon" href="../tvault/">tVault <small>준비 중</small></a>
+            <a class="nav-soon" href="../hi/">HI <small>준비 중</small></a>
+          </div>
+          <div class="nav-group">
+            <a class="nav-group-title" href="../../#maint">유지보수 매뉴얼</a>
+            <a class="nav-soon" href="../../maint/tems/">tems <small>준비 중</small></a>
+            <a class="nav-soon" href="../../maint/tops/">tOps <small>준비 중</small></a>
+            <a class="nav-soon" href="../../maint/tvault/">tVault <small>준비 중</small></a>
+            <a href="../../maint/hi/">HI</a>
+          </div>
+          <a class="nav-panel-all" href="../../">전체 문서 보기</a>
+        </div>
+      </details>
+      <a class="nav-trial" href="../../../trial/">무료 평가판</a>
+      <a href="../../../contact/">문의</a>
+      
+<details class="lang-menu">
+        <summary><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg><span>한국어</span></summary>
+        <div class="lang-list"><a href="../../" hreflang="ko" lang="ko" data-lang="ko" aria-current="true">한국어</a><a href="../../../en/docs/" hreflang="en" lang="en" data-lang="en">English</a><a href="../../../ja/docs/" hreflang="ja" lang="ja" data-lang="ja">日本語</a><a href="../../../zh/docs/" hreflang="zh-CN" lang="zh-CN" data-lang="zh">简体中文</a></div>
+      </details>
+
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="man">
+<div class="wrap man-layout">
+  <aside class="man-side">
+    <details class="man-side-box" open>
+      <summary><a href="./">tems 사용자 매뉴얼</a></summary>
+      <ol class="man-toc"><li class="toc-part"><ol><li class="toc-ch"><a href="00-preface.html"><span class="hn"></span> 이 매뉴얼에 대하여</a></li></ol></li><li class="toc-part"><span>제1부 시작하기</span><ol><li class="toc-ch"><a href="01-overview.html"><span class="hn">1장</span> tems 개요</a></li><li class="toc-ch"><a href="02-install.html"><span class="hn">2장</span> 설치</a></li><li class="toc-ch"><a href="03-quickstart.html"><span class="hn">3장</span> 빠른 시작</a></li></ol></li><li class="toc-part"><span>제2부 운전과 관리</span><ol><li class="toc-ch"><a href="04-commands.html"><span class="hn">4장</span> tems 명령</a></li><li class="toc-ch"><a href="05-processes.html"><span class="hn">5장</span> 프로세스 구성 (temsconfig.xml)</a></li><li class="toc-ch"><a href="06-service.html"><span class="hn">6장</span> 서비스로 운전하기</a></li><li class="toc-ch"><a href="07-config-basics.html"><span class="hn">7장</span> 설정 파일 공통 규칙</a></li><li class="toc-ch"><a href="08-logs.html"><span class="hn">8장</span> 로그</a></li></ol></li><li class="toc-part"><span>제3부 시스템과 데이터</span><ol><li class="toc-ch"><a href="09-node.html"><span class="hn">9장</span> 노드와 시스템 (bnode, temsnode.xml)</a></li><li class="toc-ch"><a href="10-datapool.html"><span class="hn">10장</span> 데이터 풀과 데이터 포인트</a></li><li class="toc-ch"><a href="11-devices.html"><span class="hn">11장</span> 장비와 데이터 맵 (cdev, temsdev.xml, temsdatamap.xml)</a></li><li class="toc-ch"><a href="12-events.html"><span class="hn">12장</span> 이벤트 (cevt)</a></li><li class="toc-ch"><a href="13-history.html"><span class="hn">13장</span> 이력 집계 (chist)</a></li><li class="toc-ch"><a href="14-asset-time.html"><span class="hn">14장</span> 시각과 시스템 정보</a></li><li class="toc-ch"><a href="15-app-framework.html"><span class="hn">15장</span> 응용 프로세스 (capp, temsapp.xml)</a></li></ol></li><li class="toc-part"><span>제4부 통신</span><ol><li class="toc-ch"><a href="16-modbus-master.html"><span class="hn">16장</span> Modbus 마스터 (amodm)</a></li><li class="toc-ch"><a href="17-modbus-slave.html"><span class="hn">17장</span> Modbus 슬레이브 (amods)</a></li><li class="toc-ch"><a href="18-slave-service.html"><span class="hn">18장</span> 슬레이브 관리 (cslv, temsslave.xml)</a></li><li class="toc-ch"><a href="19-pcs.html"><span class="hn">19장</span> PCS 연계 (apcsr)</a></li><li class="toc-ch"><a href="20-other-io.html"><span class="hn">20장</span> HI 접속과 그 밖의 입출력 (chmi, aterm, aadvgpio)</a></li></ol></li><li class="toc-part"><span>제5부 데이터 처리</span><ol><li class="toc-ch"><a href="21-amass.html"><span class="hn">21장</span> 실시간 데이터 저장 (aamass)</a></li><li class="toc-ch"><a href="22-clean.html"><span class="hn">22장</span> 파일 정리 (aclean)</a></li><li class="toc-ch"><a href="23-simulator.html"><span class="hn">23장</span> 시뮬레이터 (asim)</a></li></ol></li><li class="toc-part"><span>제6부 이중화</span><ol><li class="toc-ch"><a href="24-duplex.html"><span class="hn">24장</span> 이중화 구성</a></li><li class="toc-ch"><a href="25-duplex-tools.html"><span class="hn">25장</span> 이중화 점검 도구</a></li></ol></li><li class="toc-part"><span>제7부 도구와 문제 해결</span><ol><li class="toc-ch"><a href="26-tools.html"><span class="hn">26장</span> 운영 도구</a></li><li class="toc-ch current"><a href="27-remote.html" aria-current="page"><span class="hn">27장</span> 여러 서버 운영 스크립트</a><ol><li><a href="27-remote.html#rm-target"><span class="hn">27.1</span> 대상 지정과 진행</a></li><li><a href="27-remote.html#rm-deploy"><span class="hn">27.2</span> deploy.sh</a></li><li><a href="27-remote.html#rm-cmdall"><span class="hn">27.3</span> cmdall.sh</a></li><li><a href="27-remote.html#rm-deployfiles"><span class="hn">27.4</span> deployfiles.sh</a></li></ol></li><li class="toc-ch"><a href="28-troubleshooting.html"><span class="hn">28장</span> 문제 해결</a></li></ol></li><li class="toc-part"><span>부록</span><ol><li class="toc-ch"><a href="a-config-keys.html"><span class="hn">부록 A</span> 설정 키 목록</a></li><li class="toc-ch"><a href="b-commands.html"><span class="hn">부록 B</span> 명령·도구 요약</a></li><li class="toc-ch"><a href="c-files.html"><span class="hn">부록 C</span> 디렉터리와 파일</a></li><li class="toc-ch"><a href="d-messages.html"><span class="hn">부록 D</span> 주요 로그 메시지</a></li><li class="toc-ch"><a href="e-glossary.html"><span class="hn">부록 E</span> 용어집</a></li></ol></li></ol>
+    </details>
+  </aside>
+  <article class="man-body">
+    <div class="man-top"><nav class="man-crumbs" aria-label="위치"><a href="../../">문서</a> <span aria-hidden="true">›</span> <a href="../../#user">사용자 매뉴얼</a> <span aria-hidden="true">›</span> <a href="./">tems</a> <span aria-hidden="true">›</span> <span>27장</span></nav><span class="man-tools"><span class="man-ver">tems v2.7.16 기준</span><span class="man-pdfpage">PDF 121쪽</span><a class="man-pdf" href="tems-user-manual-ko.pdf" download><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 19h16"/></svg>PDF 받기 <small>A4 · 143쪽 · 6.2MB</small></a></span></div>
+    <!-- pages: 6 -->
+<h1 id="ch-27"><span class="hn">27장</span> 여러 서버 운영 스크립트<a class="hlink" href="#ch-27" aria-label="이 제목의 링크">#</a></h1>
+<p>현장에 tems 노드가 여러 대이거나 여러 현장을 관리할 때, 한 곳에서 배포하고 명령을 실행하는 스크립트입니다. 스크립트는 <code>$RUNTIME_HOME/script/</code> 에 있어 현장의 한 노드에서 나머지 노드로 쓸 수도 있습니다.</p>
+<table>
+<thead>
+<tr>
+<th>스크립트</th>
+<th>하는 일</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>deploy.sh</code></td>
+<td>runtime 의 <code>bin</code>, <code>lib</code>, <code>lib_sys</code>, <code>script</code> 를 배포</td>
+</tr>
+<tr>
+<td><code>cmdall.sh</code></td>
+<td>같은 명령을 여러 서버에서 실행</td>
+</tr>
+<tr>
+<td><code>deployfiles.sh</code></td>
+<td>아무 파일·디렉터리나 여러 서버에 복사</td>
+</tr>
+</tbody>
+</table>
+<h2 id="rm-target"><span class="hn">27.1</span> 대상 지정과 진행<a class="hlink" href="#rm-target" aria-label="이 제목의 링크">#</a></h2>
+<p>세 스크립트는 대상 지정, ssh 접속, 진행 방식이 같습니다.</p>
+<table>
+<thead>
+<tr>
+<th>방법</th>
+<th>예</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>호스트 나열</td>
+<td><code>node-a node-b</code>, <code>tems@192.168.10.11</code>, <code>~/.ssh/config</code> 의 별칭</td>
+</tr>
+<tr>
+<td>한 인자에 여러 개</td>
+<td><code>"192.168.10.11, 192.168.10.12"</code> (공백·줄바꿈·<code>,</code>·<code>;</code> 구분)</td>
+</tr>
+<tr>
+<td>목록 파일</td>
+<td><code>-f servers.txt</code> (여러 번 가능, <code>-f -</code> 는 표준 입력)</td>
+</tr>
+<tr>
+<td>붙여넣기</td>
+<td><code>-</code> (붙여 넣고 빈 줄 또는 Ctrl-D)</td>
+</tr>
+</tbody>
+</table>
+<p>목록 파일 형식:</p>
+<div class="hl"><pre><span></span># 현장 A
+tems@192.168.10.11
+tems@192.168.10.12:/home/tems/tems/runtime    # deploy.sh 용 원격 경로 (다른 스크립트는 :경로 무시)
+192.168.10.21 192.168.10.22                     # 한 줄에 여러 개
+</pre></div>
+
+<p>로그인 사용자는 <code>user@host</code> → <code>-u</code> → <code>~/.ssh/config</code> 의 <code>User</code> 순으로 정합니다.</p>
+<p><strong>진행 순서</strong></p>
+<ol>
+<li><strong>검토</strong> : 대상마다 접속해 아키텍처, 경로, 권한, 여유 공간, 실행 중인 tems 를 표로 보입니다.</li>
+<li><strong>선택</strong> : <code>a</code> 전체, 번호(<code>1 3 5-7</code>), <code>q</code> 취소. <code>-y</code> 면 묻지 않고 전체, <code>-n</code> 이면 검토만.</li>
+<li><strong>실행</strong> : 한 대씩, 또는 <code>-j N</code> 으로 N 대씩 동시에.</li>
+<li><strong>요약</strong> : 한 대라도 실패하면 종료 코드 1. 로그 폴더에 <code>summary.txt</code>, <code>failed.txt</code>, 서버별 로그가 남습니다. <code>-f failed.txt</code> 로 실패한 대상만 다시 실행합니다.</li>
+</ol>
+<p><strong>ssh</strong></p>
+<ul>
+<li>서버마다 연결 하나를 공유합니다. 키 인증이 안 되면 비밀번호를 묻고(서버마다 최대 3번), 비밀번호는 메모리에만 둡니다.</li>
+<li>BusyBox·Dropbear 를 쓰는 보드는 키 인증만 씁니다(기본 키 <code>~/.ssh/id_dropbear</code>).</li>
+<li><code>--accept-new</code> : 처음 접속하는 서버의 호스트 키를 묻지 않고 받습니다.</li>
+</ul>
+<div class="admonition warning">
+<p class="admonition-title">인증 실패를 반복하지 않습니다</p>
+<p>여러 번 인증에 실패하면 서버의 보안 설정(fail2ban 등)이 접속한 PC 의 주소를 차단할 수 있습니다. 비밀번호가 맞는지 한 대에서 먼저 확인한 뒤 여러 대에 씁니다.</p>
+</div>
+<h2 id="rm-deploy"><span class="hn">27.2</span> deploy.sh<a class="hlink" href="#rm-deploy" aria-label="이 제목의 링크">#</a></h2>
+<div class="hl"><pre><span></span>deploy.sh [-n] [-y] [-j N] [-u user] [-d dir] [-i key] [-f file]... [--src dir] [--accept-new]
+          [--setuid 파일,파일|none] [--log-dir dir] [--no-compress] &lt;host[:dir]&gt;...
+</pre></div>
+
+<ul>
+<li><strong>배포 소스</strong> : 실행한 runtime 자신(<code>$RUNTIME_HOME/script/deploy.sh</code>), 또는 <code>--src</code> 로 지정한 runtime. 아키텍처가 다른 서버(x86_64 ↔ aarch64)에는 배포하지 않습니다.</li>
+<li><strong><code>bin</code>, <code>lib</code>, <code>lib_sys</code></strong> : 원격의 <code>.deploy_new/</code> 에 먼저 풀고 파일마다 <code>mv</code> 로 바꿉니다. 실행 중인 프로세스가 쓰는 파일을 덮어쓰지 않으므로, 배포 중에도 tems 가 멈추지 않습니다.</li>
+<li><strong><code>script</code></strong> : 파일마다 비교해 같으면 건너뛰고, 다르면 차이를 보여 주고 덮어쓰기 / 백업 후 복사 / 건너뛰기를 고릅니다(<code>-y</code> 면 백업 후 복사).</li>
+<li><strong><code>cfg</code> 는 배포하지 않습니다.</strong> 현장 설정은 <a href="#rm-deployfiles">deployfiles.sh</a>로 보냅니다.</li>
+<li>원격에만 있는 파일은 지우지 않습니다.</li>
+<li><strong>setuid</strong> : 파일을 바꾸면 setuid 가 풀리므로 <code>--setuid temsbomni,temscslv</code> 로 다시 설정합니다. 옵션이 없으면 묻습니다. 원격 root 권한은 root 접속, 비밀번호 없는 sudo, 시작 전에 물어본 sudo 비밀번호 순으로 얻습니다.</li>
+</ul>
+<div class="hl"><pre><span></span>deploy.sh -n -f servers.txt                                   <span class="c1"># 검토만</span>
+deploy.sh -y --setuid temsbomni,temscslv node-a node-b        <span class="c1"># 배포 + setuid</span>
+<span class="nv">$RUNTIME_HOME</span>/script/deploy.sh -y -j <span class="m">10</span> --accept-new -f servers.txt
+</pre></div>
+
+<p>배포한 뒤에도 실행 중인 tems 는 예전 파일을 씁니다. 반영하려면 tems 를 다시 시작합니다. 이중화 노드는 Standby 부터 하나씩 합니다(<a href="24-duplex.html#dx-ops">24장</a>).</p>
+<h2 id="rm-cmdall"><span class="hn">27.3</span> cmdall.sh<a class="hlink" href="#rm-cmdall" aria-label="이 제목의 링크">#</a></h2>
+<p>여러 서버에서 <code>~/.temsrc</code> 를 읽은 뒤 같은 명령을 실행합니다. <code>.temsrc</code> 의 단축 명령(<code>tstart</code>, <code>tstop</code>, <code>tpss</code> …)을 그대로 쓸 수 있습니다.</p>
+<div class="hl"><pre><span></span>cmdall.sh [옵션] &lt;host&gt;... -- &lt;명령...&gt;
+cmdall.sh [옵션] -c &#39;&lt;명령&gt;&#39; &lt;host&gt;...
+cmdall.sh [옵션] -f file &lt;명령...&gt;
+</pre></div>
+
+<table>
+<thead>
+<tr>
+<th>옵션</th>
+<th>뜻</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>-j N</code></td>
+<td>동시에 실행할 대수 (기본 16, 1 ~ 64)</td>
+</tr>
+<tr>
+<td><code>-q</code> / <code>--each</code></td>
+<td>원격 출력 숨김 / 끝나는 대로 출력</td>
+</tr>
+<tr>
+<td><code>--sudo</code> / <code>--no-sudo</code></td>
+<td>sudo 가 필요한 명령으로 봄 / sudo 를 다루지 않음</td>
+</tr>
+<tr>
+<td><code>--no-rc</code></td>
+<td><code>.temsrc</code> 없이 실행</td>
+</tr>
+<tr>
+<td><code>--timeout SEC</code></td>
+<td>SEC 초 넘게 걸리면 끊음</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>출력이 같은 서버들은 하나로 묶어 보여 줍니다(예: "12대 같음 : 성공"). 정리한 결과는 로그 폴더의 <code>output.txt</code> 에도 남습니다.</li>
+<li><code>tstart</code>, <code>tstop</code> 이 들어 있고 그 서버가 서비스로 관리되면 sudo 가 필요한 명령으로 봅니다. 비밀번호 없는 sudo 가 안 되면 실행 전에 한 번 묻습니다.</li>
+<li><code>~</code>, <code>*</code>, <code>$변수</code> 는 원격에서 풀리도록 <strong>작은따옴표</strong>로 감쌉니다.</li>
+<li><code>.temsrc</code> 에 <code>alias rm='rm -i'</code> 가 있으므로 지울 때는 <code>rm -f</code> 를 씁니다.</li>
+<li>입력이 필요한 명령(vi, top, 확인 질문)은 쓸 수 없습니다.</li>
+</ul>
+<div class="hl"><pre><span></span>cmdall.sh node-a node-b -- tstop
+cmdall.sh -f servers.txt tpss
+cmdall.sh -f servers.txt <span class="s1">&#39;df -h $RUNTIME_HOME&#39;</span>
+cmdall.sh -n -f servers.txt tstart                 <span class="c1"># 검토만</span>
+</pre></div>
+
+<h2 id="rm-deployfiles"><span class="hn">27.4</span> deployfiles.sh<a class="hlink" href="#rm-deployfiles" aria-label="이 제목의 링크">#</a></h2>
+<p>아무 파일·디렉터리나 여러 서버에 복사합니다. 규칙은 <code>cp -rp</code> 와 같습니다.</p>
+<div class="hl"><pre><span></span>deployfiles.sh [옵션] &lt;host&gt;... -- SRC... DEST
+deployfiles.sh [옵션] &lt;host&gt;... -- -t DEST SRC...
+deployfiles.sh [옵션] -f servers.txt [-l list] -- SRC... DEST
+</pre></div>
+
+<p><strong>대상 서버는 <code>--</code> 앞에, SRC 와 DEST 는 <code>--</code> 뒤에</strong> 씁니다.</p>
+<ul>
+<li><strong>SRC</strong> (로컬) : 파일은 그 파일, 디렉터리는 하위 전부(숨김 파일, 빈 디렉터리, 링크 포함). <code>d/</code> 와 <code>d</code> 는 같습니다(rsync 와 다름). <code>-l list</code> 로 목록 파일을 줄 수 있습니다.</li>
+<li><strong>DEST</strong> (원격 하나) : 상대 경로와 <code>~</code> 는 원격 홈 기준입니다.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>원격 DEST</th>
+<th>들어가는 곳</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>디렉터리</td>
+<td><code>DEST/&lt;SRC 이름&gt;</code></td>
+</tr>
+<tr>
+<td>없음 + SRC 하나</td>
+<td>DEST 라는 이름으로</td>
+</tr>
+<tr>
+<td>파일 + SRC 파일 하나</td>
+<td>덮어씀</td>
+</tr>
+<tr>
+<td>그 밖</td>
+<td>그 서버는 복사하지 않음</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>실행 파일·라이브러리는 <code>mv</code> 로 바꾸고(실행 중에도 안전), 그 밖의 파일은 비교해 다르면 차이를 보여 주고 고르게 합니다.</li>
+<li>수정 시각, 권한, 소유자를 SRC 와 같게 합니다. <code>--owner</code> 로 원격 소유자를 정할 수 있습니다.</li>
+<li><code>--setuid</code> 로 복사하는 실행 파일에 setuid 를 줍니다.</li>
+<li>경로에는 영문, 숫자, <code>_ . @ + - / ~</code> 만 쓸 수 있습니다(공백 안 됨).</li>
+</ul>
+<div class="hl"><pre><span></span><span class="c1"># 이중화 두 노드에 설정 보내기 (cfg 의 파일들을 원격 tems/runtime/cfg 안으로)</span>
+<span class="nb">cd</span> <span class="nv">$RUNTIME_HOME</span>/cfg
+deployfiles.sh node-a node-b -- temsdatamap.xml temsdev.xml amodm_PCS1.conf tems/runtime/cfg
+<span class="c1"># 목록 파일로</span>
+deployfiles.sh -f servers.txt -l files.txt -- -t tems/runtime/cfg
+</pre></div>
+
+<p>설정을 보낸 뒤에는 바꾼 내용에 맞게 <code>reload_map</code>, <code>reload_config</code>, 또는 재시작으로 반영합니다(<a href="07-config-basics.html#cf-change">7장</a>).</p>
+    <nav class="man-pager" aria-label="앞뒤 장"><a class="prev" href="26-tools.html"><small>이전</small>26장 운영 도구</a><a class="next" href="28-troubleshooting.html"><small>다음</small>28장 문제 해결</a></nav>
+  </article>
+  <nav class="man-onpage" aria-label="이 장의 내용"><b>이 장의 내용</b><ol><li class="lv2"><a href="#rm-target"><span class="hn">27.1</span> 대상 지정과 진행</a></li><li class="lv2"><a href="#rm-deploy"><span class="hn">27.2</span> deploy.sh</a></li><li class="lv2"><a href="#rm-cmdall"><span class="hn">27.3</span> cmdall.sh</a></li><li class="lv2"><a href="#rm-deployfiles"><span class="hn">27.4</span> deployfiles.sh</a></li></ol></nav>
+</div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="top">
+      <div>
+        <a class="brand" href="../../../"><img src="../../../assets/logo.png" alt="bronto"></a>
+        <p>브론토는 에너지 설비 제어 엔진 tems, 원격 운영 도구 tOps, 배포·라이센스 플랫폼 tVault 를 개발합니다.</p>
+      </div>
+      <div>
+        <h4>제품</h4>
+        <ul>
+          <li><a href="../../../tems/">tems</a></li>
+          <li><a href="../../../tops/">tOps</a></li>
+          <li><a href="../../../tvault/">tVault</a></li>
+          <li><a href="../../../#together">함께 쓰기</a></li>
+          <li><a href="../../../trial/">tdoctor 무료 평가판</a></li>
+          <li><a href="../../">문서</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>문의</h4>
+        <ul>
+          <li><a href="../../../contact/">문의</a></li>
+          <li><a href="mailto:contact@bronto.co.kr">contact@bronto.co.kr</a></li>
+          <li><a href="../../../privacy/">개인정보 처리방침</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="bottom">
+      <span>© <span id="year">2026</span> 브론토 bronto. All rights reserved.</span>
+      <span>bronto.co.kr</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../../../assets/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,462 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1장 tems 개요 - tems 사용자 매뉴얼 | 브론토</title>
+<meta name="description" content="tems 사용자 매뉴얼 1장 tems 개요">
+<meta property="og:title" content="1장 tems 개요 - tems 사용자 매뉴얼">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.bronto.co.kr/docs/user/tems/01-overview.html">
+<meta property="og:site_name" content="브론토 bronto">
+<meta property="og:locale" content="ko_KR">
+<link rel="canonical" href="https://www.bronto.co.kr/docs/user/tems/01-overview.html">
+<meta name="theme-color" content="#0b1626">
+<link rel="icon" href="../../../favicon.ico" sizes="any">
+<link rel="icon" href="../../../assets/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<link rel="stylesheet" href="../../../assets/manual.css">
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../../../" aria-label="브론토 홈"><img src="../../../assets/logo.png" alt="bronto"></a>
+    <button class="menu-btn" aria-label="메뉴" aria-expanded="false" aria-controls="nav">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav class="nav" id="nav">
+      <a href="../../../tems/">tems</a>
+      <a href="../../../tops/">tOps</a>
+      <a href="../../../tvault/">tVault</a>
+      <a href="../../../#solutions">적용 분야</a>
+      <a href="../../../#together">함께 쓰기</a>
+      <details class="nav-menu" data-current>
+        <summary>문서</summary>
+        <div class="nav-panel">
+          <div class="nav-group">
+            <a class="nav-group-title" href="../../#user">사용자 매뉴얼</a>
+            <a href="./" aria-current="page">tems</a>
+            <a class="nav-soon" href="../tops/">tOps <small>준비 중</small></a>
+            <a class="nav-soon" href="../tvault/">tVault <small>준비 중</small></a>
+            <a class="nav-soon" href="../hi/">HI <small>준비 중</small></a>
+          </div>
+          <div class="nav-group">
+            <a class="nav-group-title" href="../../#maint">유지보수 매뉴얼</a>
+            <a class="nav-soon" href="../../maint/tems/">tems <small>준비 중</small></a>
+            <a class="nav-soon" href="../../maint/tops/">tOps <small>준비 중</small></a>
+            <a class="nav-soon" href="../../maint/tvault/">tVault <small>준비 중</small></a>
+            <a href="../../maint/hi/">HI</a>
+          </div>
+          <a class="nav-panel-all" href="../../">전체 문서 보기</a>
+        </div>
+      </details>
+      <a class="nav-trial" href="../../../trial/">무료 평가판</a>
+      <a href="../../../contact/">문의</a>
+      
+<details class="lang-menu">
+        <summary><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg><span>한국어</span></summary>
+        <div class="lang-list"><a href="../../" hreflang="ko" lang="ko" data-lang="ko" aria-current="true">한국어</a><a href="../../../en/docs/" hreflang="en" lang="en" data-lang="en">English</a><a href="../../../ja/docs/" hreflang="ja" lang="ja" data-lang="ja">日本語</a><a href="../../../zh/docs/" hreflang="zh-CN" lang="zh-CN" data-lang="zh">简体中文</a></div>
+      </details>
+
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="man">
+<div class="wrap man-layout">
+  <aside class="man-side">
+    <details class="man-side-box" open>
+      <summary><a href="./">tems 사용자 매뉴얼</a></summary>
+      <ol class="man-toc"><li class="toc-part"><ol><li class="toc-ch"><a href="00-preface.html"><span class="hn"></span> 이 매뉴얼에 대하여</a></li></ol></li><li class="toc-part"><span>제1부 시작하기</span><ol><li class="toc-ch current"><a href="01-overview.html" aria-current="page"><span class="hn">1장</span> tems 개요</a><ol><li><a href="01-overview.html#ov-what"><span class="hn">1.1</span> tems 란</a></li><li><a href="01-overview.html#ov-layers"><span class="hn">1.2</span> 구성: base · core · app</a></li><li><a href="01-overview.html#ov-proc"><span class="hn">1.3</span> 프로세스와 메시지</a></li><li><a href="01-overview.html#ov-tpool"><span class="hn">1.4</span> 데이터 풀(tpool)과 데이터 포인트</a></li><li><a href="01-overview.html#ov-node"><span class="hn">1.5</span> 노드와 이중화</a></li><li><a href="01-overview.html#ov-family"><span class="hn">1.6</span> tOps · tVault · HI 와의 관계</a></li><li><a href="01-overview.html#ov-terms"><span class="hn">1.7</span> 용어</a></li></ol></li><li class="toc-ch"><a href="02-install.html"><span class="hn">2장</span> 설치</a></li><li class="toc-ch"><a href="03-quickstart.html"><span class="hn">3장</span> 빠른 시작</a></li></ol></li><li class="toc-part"><span>제2부 운전과 관리</span><ol><li class="toc-ch"><a href="04-commands.html"><span class="hn">4장</span> tems 명령</a></li><li class="toc-ch"><a href="05-processes.html"><span class="hn">5장</span> 프로세스 구성 (temsconfig.xml)</a></li><li class="toc-ch"><a href="06-service.html"><span class="hn">6장</span> 서비스로 운전하기</a></li><li class="toc-ch"><a href="07-config-basics.html"><span class="hn">7장</span> 설정 파일 공통 규칙</a></li><li class="toc-ch"><a href="08-logs.html"><span class="hn">8장</span> 로그</a></li></ol></li><li class="toc-part"><span>제3부 시스템과 데이터</span><ol><li class="toc-ch"><a href="09-node.html"><span class="hn">9장</span> 노드와 시스템 (bnode, temsnode.xml)</a></li><li class="toc-ch"><a href="10-datapool.html"><span class="hn">10장</span> 데이터 풀과 데이터 포인트</a></li><li class="toc-ch"><a href="11-devices.html"><span class="hn">11장</span> 장비와 데이터 맵 (cdev, temsdev.xml, temsdatamap.xml)</a></li><li class="toc-ch"><a href="12-events.html"><span class="hn">12장</span> 이벤트 (cevt)</a></li><li class="toc-ch"><a href="13-history.html"><span class="hn">13장</span> 이력 집계 (chist)</a></li><li class="toc-ch"><a href="14-asset-time.html"><span class="hn">14장</span> 시각과 시스템 정보</a></li><li class="toc-ch"><a href="15-app-framework.html"><span class="hn">15장</span> 응용 프로세스 (capp, temsapp.xml)</a></li></ol></li><li class="toc-part"><span>제4부 통신</span><ol><li class="toc-ch"><a href="16-modbus-master.html"><span class="hn">16장</span> Modbus 마스터 (amodm)</a></li><li class="toc-ch"><a href="17-modbus-slave.html"><span class="hn">17장</span> Modbus 슬레이브 (amods)</a></li><li class="toc-ch"><a href="18-slave-service.html"><span class="hn">18장</span> 슬레이브 관리 (cslv, temsslave.xml)</a></li><li class="toc-ch"><a href="19-pcs.html"><span class="hn">19장</span> PCS 연계 (apcsr)</a></li><li class="toc-ch"><a href="20-other-io.html"><span class="hn">20장</span> HI 접속과 그 밖의 입출력 (chmi, aterm, aadvgpio)</a></li></ol></li><li class="toc-part"><span>제5부 데이터 처리</span><ol><li class="toc-ch"><a href="21-amass.html"><span class="hn">21장</span> 실시간 데이터 저장 (aamass)</a></li><li class="toc-ch"><a href="22-clean.html"><span class="hn">22장</span> 파일 정리 (aclean)</a></li><li class="toc-ch"><a href="23-simulator.html"><span class="hn">23장</span> 시뮬레이터 (asim)</a></li></ol></li><li class="toc-part"><span>제6부 이중화</span><ol><li class="toc-ch"><a href="24-duplex.html"><span class="hn">24장</span> 이중화 구성</a></li><li class="toc-ch"><a href="25-duplex-tools.html"><span class="hn">25장</span> 이중화 점검 도구</a></li></ol></li><li class="toc-part"><span>제7부 도구와 문제 해결</span><ol><li class="toc-ch"><a href="26-tools.html"><span class="hn">26장</span> 운영 도구</a></li><li class="toc-ch"><a href="27-remote.html"><span class="hn">27장</span> 여러 서버 운영 스크립트</a></li><li class="toc-ch"><a href="28-troubleshooting.html"><span class="hn">28장</span> 문제 해결</a></li></ol></li><li class="toc-part"><span>부록</span><ol><li class="toc-ch"><a href="a-config-keys.html"><span class="hn">부록 A</span> 설정 키 목록</a></li><li class="toc-ch"><a href="b-commands.html"><span class="hn">부록 B</span> 명령·도구 요약</a></li><li class="toc-ch"><a href="c-files.html"><span class="hn">부록 C</span> 디렉터리와 파일</a></li><li class="toc-ch"><a href="d-messages.html"><span class="hn">부록 D</span> 주요 로그 메시지</a></li><li class="toc-ch"><a href="e-glossary.html"><span class="hn">부록 E</span> 용어집</a></li></ol></li></ol>
+    </details>
+  </aside>
+  <article class="man-body">
+    <div class="man-top"><nav class="man-crumbs" aria-label="위치"><a href="../../">문서</a> <span aria-hidden="true">›</span> <a href="../../#user">사용자 매뉴얼</a> <span aria-hidden="true">›</span> <a href="./">tems</a> <span aria-hidden="true">›</span> <span>1장</span></nav><span class="man-tools"><span class="man-ver">tems v2.7.16 기준</span><span class="man-pdfpage">PDF 11쪽</span><a class="man-pdf" href="tems-user-manual-ko.pdf" download><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 19h16"/></svg>PDF 받기 <small>A4 · 143쪽 · 6.2MB</small></a></span></div>
+    <!-- pages: 10 -->
+<h1 id="ch-1"><span class="hn">1장</span> tems 개요<a class="hlink" href="#ch-1" aria-label="이 제목의 링크">#</a></h1>
+<h2 id="ov-what"><span class="hn">1.1</span> tems 란<a class="hlink" href="#ov-what" aria-label="이 제목의 링크">#</a></h2>
+<p>tems 는 <strong>에너지 설비를 감시하고 제어하는 서버 플랫폼</strong>입니다. 현장의 PCS(전력 변환 장치), BMS(배터리 관리 장치), 계량기, 상위 제어 시스템과 통신해 값을 모으고, 한곳에 모은 값으로 운전 화면을 보이고, 이벤트와 이력을 남기고, 제어 명령을 장비에 전달합니다.</p>
+<table>
+<thead>
+<tr>
+<th>적용</th>
+<th>하는 일</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ESS (에너지 저장 장치)</td>
+<td>PCS·BMS 감시, 충·방전 지령, 상위(PMS·SCADA) 연계</td>
+</tr>
+<tr>
+<td>PCS 컨트롤러</td>
+<td>PCS 안의 제어기와 직접 연계(고장 파형 수집 포함), 현장 화면 HI 제공</td>
+</tr>
+<tr>
+<td>발전소·마이크로그리드</td>
+<td>여러 장비와 계량기 통합 감시, 발전량·충방전량 이력</td>
+</tr>
+</tbody>
+</table>
+<p>tems 는 리눅스에서 도는 여러 개의 작은 프로그램(프로세스)으로 되어 있습니다. 프로세스들은 같은 <strong>데이터 풀</strong>(공유 메모리)을 함께 보고, <strong>메시지</strong>로 서로 일을 맡깁니다. 장비가 늘어나면 통신 프로세스를 하나 더 띄우는 식으로 늘려 갑니다.</p>
+<div class="hl"><pre><span></span>   상위 시스템 (PMS / SCADA / EMS)              현장 화면 HI / 원격 HI
+            |  Modbus TCP/RTU (슬레이브)                | tems 메시지 (TCP 9300)
++-----------+-------------------------------------------+----------+
+| tems                                                             |
+| app  : amods amodm apcsr asim aamass aclean aterm ...            |
+| core : cevt  cdata  cdev  cslv  chmi  capp  chist  casset        |
+| base : bomni  bmsg  bnode  btimer                                |
+|            -- 데이터 풀 (drepo / algo / ..., 공유 메모리) --     |
++-----------+------------------------------------------------------+
+            |  Modbus TCP/RTU (마스터)  /  rpmsg (PCS 제어기)
+      PCS / BMS / 계량기 / 보호 계전기 ...
+</pre></div>
+
+<h2 id="ov-layers"><span class="hn">1.2</span> 구성: base · core · app<a class="hlink" href="#ov-layers" aria-label="이 제목의 링크">#</a></h2>
+<p>프로세스는 세 계층으로 나뉩니다. 아래 계층이 먼저 뜨고 나중에 내려갑니다.</p>
+<table>
+<thead>
+<tr>
+<th>계층</th>
+<th>프로세스</th>
+<th>역할</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>base</strong></td>
+<td><code>bomni</code></td>
+<td>시스템 총괄. 다른 프로세스를 띄우고 감시하고 정지</td>
+</tr>
+<tr>
+<td></td>
+<td><code>bmsg</code></td>
+<td>프로세스 사이 메시지 중계</td>
+</tr>
+<tr>
+<td></td>
+<td><code>bnode</code></td>
+<td>노드 관리, 이중화(Active/Standby) 결정</td>
+</tr>
+<tr>
+<td></td>
+<td><code>btimer</code></td>
+<td>주기 타이머</td>
+</tr>
+<tr>
+<td><strong>core</strong></td>
+<td><code>cevt</code></td>
+<td>이벤트 접수·저장</td>
+</tr>
+<tr>
+<td></td>
+<td><code>cdata</code></td>
+<td>계측 데이터 정리, 운전 스케줄</td>
+</tr>
+<tr>
+<td></td>
+<td><code>cdev</code></td>
+<td>장비(마스터) 통신 프로세스 관리, 데이터 맵 적재</td>
+</tr>
+<tr>
+<td></td>
+<td><code>cslv</code></td>
+<td>슬레이브 통신 프로세스 관리, 슬레이브 맵 적재</td>
+</tr>
+<tr>
+<td></td>
+<td><code>chmi</code></td>
+<td>HMI(HI) 접속 관리</td>
+</tr>
+<tr>
+<td></td>
+<td><code>capp</code></td>
+<td>응용 프로세스 관리</td>
+</tr>
+<tr>
+<td></td>
+<td><code>chist</code></td>
+<td>이력(누적·순시) 집계</td>
+</tr>
+<tr>
+<td></td>
+<td><code>casset</code></td>
+<td>tems 정보 제공</td>
+</tr>
+<tr>
+<td><strong>app</strong></td>
+<td><code>amodm</code></td>
+<td>Modbus 마스터 (장비와 통신)</td>
+</tr>
+<tr>
+<td></td>
+<td><code>amods</code></td>
+<td>Modbus 슬레이브 (상위 시스템에 값 제공)</td>
+</tr>
+<tr>
+<td></td>
+<td><code>apcsr</code></td>
+<td>PCS 제어기 연계 (rpmsg)</td>
+</tr>
+<tr>
+<td></td>
+<td><code>aterm</code></td>
+<td>HI 한 대와의 세션</td>
+</tr>
+<tr>
+<td></td>
+<td><code>aamass</code></td>
+<td>실시간 데이터 파일 저장</td>
+</tr>
+<tr>
+<td></td>
+<td><code>aclean</code></td>
+<td>오래된 파일 정리</td>
+</tr>
+<tr>
+<td></td>
+<td><code>asim</code></td>
+<td>시뮬레이터 (가상 값)</td>
+</tr>
+<tr>
+<td></td>
+<td><code>aadvgpio</code></td>
+<td>보드 GPIO 입출력</td>
+</tr>
+<tr>
+<td></td>
+<td>응용 프로세스</td>
+<td>현장 제어 로직 (<code>capp</code> 가 관리)</td>
+</tr>
+</tbody>
+</table>
+<p>실행 파일의 이름은 프로세스 이름 앞에 제품 접두어 <code>tems</code> 를 붙인 것입니다(<code>bomni</code> → <code>temsbomni</code>). 계층과 프로세스는 <a href="05-processes.html">프로세스 관리</a>에서 자세히 다룹니다.</p>
+<h2 id="ov-proc"><span class="hn">1.3</span> 프로세스와 메시지<a class="hlink" href="#ov-proc" aria-label="이 제목의 링크">#</a></h2>
+<p>한 프로세스는 <strong>프로세스 ID</strong>(<code>procid</code>)와 <strong>사본 번호</strong>(<code>copyno</code>)로 구별합니다. 같은 프로그램을 여러 개 띄울 때 copyno 를 다르게 줍니다.</p>
+<table>
+<thead>
+<tr>
+<th>예</th>
+<th>뜻</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>amodm:01</code></td>
+<td>Modbus 마스터 1번 (예: PCS1 담당)</td>
+</tr>
+<tr>
+<td><code>amodm:02</code></td>
+<td>Modbus 마스터 2번 (예: BMS1 담당)</td>
+</tr>
+<tr>
+<td><code>amods:00</code></td>
+<td>Modbus 슬레이브 0번</td>
+</tr>
+</tbody>
+</table>
+<p>모든 프로세스는 <code>bmsg</code> 에 등록하고, 메시지는 <code>bmsg</code> 를 거쳐 오갑니다. 한 tems 는 <strong>포트 번호</strong>(<code>portno</code>, 기본 9300)로 구별합니다. 포트 번호는 메시지 포트이자 데이터 풀(공유 메모리)의 키이므로, 한 컴퓨터에서 포트 번호를 다르게 주면 서로 독립된 tems 를 여러 벌 돌릴 수도 있습니다.</p>
+<h2 id="ov-tpool"><span class="hn">1.4</span> 데이터 풀(tpool)과 데이터 포인트<a class="hlink" href="#ov-tpool" aria-label="이 제목의 링크">#</a></h2>
+<p>데이터 풀(tpool)은 모든 프로세스가 함께 보는 <strong>공유 메모리 표</strong>입니다. 표마다 이름이 있고, 한 줄을 <strong>포인트</strong>라 하며 포인트 번호(<code>pointno</code>, 1 부터)로 찾습니다.</p>
+<table>
+<thead>
+<tr>
+<th>풀</th>
+<th>내용</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>drepo</code></td>
+<td>데이터 저장소. 장비에서 읽은 계측값과 장비로 보낼 제어값 (최대 50,000점)</td>
+</tr>
+<tr>
+<td><code>algo</code></td>
+<td>응용 로직이 계산한 값 (최대 50,000점)</td>
+</tr>
+<tr>
+<td><code>node</code></td>
+<td>노드와 이중화 상태</td>
+</tr>
+<tr>
+<td><code>proc</code>, <code>msg</code>, <code>dev</code>, <code>slave</code>, <code>app</code>, <code>hmi</code></td>
+<td>프로세스·통신 프로세스·HMI 상태</td>
+</tr>
+<tr>
+<td><code>map</code>, <code>dmap</code>, <code>smapout</code>, <code>smapin</code></td>
+<td>장비·슬레이브 데이터 맵</td>
+</tr>
+<tr>
+<td><code>link</code></td>
+<td>응용이 쓰는 고정 번호를 현장의 실제 포인트에 잇는 표</td>
+</tr>
+<tr>
+<td><code>ops</code>, <code>sod</code></td>
+<td>프로세스별 통신 통계, 장비별 통신 상태</td>
+</tr>
+<tr>
+<td><code>histday</code>, <code>histmon</code>, <code>histyear</code>, <code>histtotal</code></td>
+<td>이력 집계</td>
+</tr>
+</tbody>
+</table>
+<p>계측·제어 포인트(<code>drepo</code>, <code>algo</code>)의 한 줄에는 다음이 들어 있습니다.</p>
+<table>
+<thead>
+<tr>
+<th>항목</th>
+<th>뜻</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>value</code></td>
+<td>값 (실수)</td>
+</tr>
+<tr>
+<td><code>flag</code></td>
+<td>상태 비트 (통신 정상 여부 등)</td>
+</tr>
+<tr>
+<td><code>upd</code></td>
+<td>마지막으로 바뀐 시각 (밀리초까지)</td>
+</tr>
+</tbody>
+</table>
+<p>풀의 내용은 <a href="10-datapool.html#dp-viewer"><code>temstpool</code></a> 로 실시간으로 볼 수 있습니다.</p>
+<h2 id="ov-node"><span class="hn">1.5</span> 노드와 이중화<a class="hlink" href="#ov-node" aria-label="이 제목의 링크">#</a></h2>
+<p>tems 를 실행하는 컴퓨터 한 대를 <strong>노드</strong>라 합니다. tems 는 노드 하나로 돌 수도(standalone), 두 노드가 짝을 지어 돌 수도(duplex) 있습니다.</p>
+<table>
+<thead>
+<tr>
+<th>모드</th>
+<th>동작</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>standalone</td>
+<td>노드 하나가 모든 일을 함</td>
+</tr>
+<tr>
+<td>duplex</td>
+<td>Primary·Secondary 두 노드 중 <strong>Active</strong> 가 장비를 제어하고, <strong>Standby</strong> 는 데이터를 이어받으며 대기. Active 에 문제가 생기면 Standby 가 Active 가 됨(전환)</td>
+</tr>
+</tbody>
+</table>
+<p>이중화는 <a href="24-duplex.html">24장</a>과 <a href="25-duplex-tools.html">25장</a>에서 다룹니다.</p>
+<h2 id="ov-family"><span class="hn">1.6</span> tOps · tVault · HI 와의 관계<a class="hlink" href="#ov-family" aria-label="이 제목의 링크">#</a></h2>
+<table>
+<thead>
+<tr>
+<th>제품</th>
+<th>tems 와의 관계</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>HI</strong></td>
+<td>현장 운전 화면. tems 의 메시지 포트(9300)에 접속해 값을 보이고 제어 명령을 보냄. 패널에서 직접, 또는 사무실 PC 에서 원격으로 실행</td>
+</tr>
+<tr>
+<td><strong>tOps</strong></td>
+<td>여러 현장의 tems 를 원격으로 감시하고 명령을 내리는 운영 도구. 각 노드의 <code>brontod</code> 에이전트를 통해 동작</td>
+</tr>
+<tr>
+<td><strong>tVault</strong></td>
+<td>배포 묶음과 라이선스를 관리하고 현장에 내려보냄</td>
+</tr>
+</tbody>
+</table>
+<h2 id="ov-terms"><span class="hn">1.7</span> 용어<a class="hlink" href="#ov-terms" aria-label="이 제목의 링크">#</a></h2>
+<table>
+<thead>
+<tr>
+<th>용어</th>
+<th>뜻</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>runtime</td>
+<td>tems 설치 폴더. <code>bin</code>, <code>cfg</code>, <code>lib</code>, <code>log</code> … 가 있음</td>
+</tr>
+<tr>
+<td>procid / copyno</td>
+<td>프로세스 이름과 사본 번호. <code>amodm:01</code> 처럼 씀</td>
+</tr>
+<tr>
+<td>portno</td>
+<td>tems 한 벌을 구별하는 번호. 메시지 포트이자 데이터 풀 키 (기본 9300)</td>
+</tr>
+<tr>
+<td>tpool</td>
+<td>데이터 풀. 공유 메모리 표</td>
+</tr>
+<tr>
+<td>pointno</td>
+<td>데이터 풀 안의 줄 번호</td>
+</tr>
+<tr>
+<td>데이터 맵</td>
+<td>장비 레지스터 ↔ 포인트 대응표 (<code>temsdatamap.xml</code>)</td>
+</tr>
+<tr>
+<td>슬레이브 맵</td>
+<td>상위 시스템에 내보낼 레지스터 ↔ 포인트 대응표 (<code>temsslavemap.xml</code>)</td>
+</tr>
+<tr>
+<td>Active / Standby</td>
+<td>이중화에서 제어하는 노드 / 대기하는 노드</td>
+</tr>
+</tbody>
+</table>
+<p>용어의 전체 목록은 <a href="e-glossary.html">부록 E 용어집</a>에 있습니다.</p>
+    <nav class="man-pager" aria-label="앞뒤 장"><a class="prev" href="00-preface.html"><small>이전</small> 이 매뉴얼에 대하여</a><a class="next" href="02-install.html"><small>다음</small>2장 설치</a></nav>
+  </article>
+  <nav class="man-onpage" aria-label="이 장의 내용"><b>이 장의 내용</b><ol><li class="lv2"><a href="#ov-what"><span class="hn">1.1</span> tems 란</a></li><li class="lv2"><a href="#ov-layers"><span class="hn">1.2</span> 구성: base · core · app</a></li><li class="lv2"><a href="#ov-proc"><span class="hn">1.3</span> 프로세스와 메시지</a></li><li class="lv2"><a href="#ov-tpool"><span class="hn">1.4</span> 데이터 풀(tpool)과 데이터 포인트</a></li><li class="lv2"><a href="#ov-node"><span class="hn">1.5</span> 노드와 이중화</a></li><li class="lv2"><a href="#ov-family"><span class="hn">1.6</span> tOps · tVault · HI 와의 관계</a></li><li class="lv2"><a href="#ov-terms"><span class="hn">1.7</span> 용어</a></li></ol></nav>
+</div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="top">
+      <div>
+        <a class="brand" href="../../../"><img src="../../../assets/logo.png" alt="bronto"></a>
+        <p>브론토는 에너지 설비 제어 엔진 tems, 원격 운영 도구 tOps, 배포·라이센스 플랫폼 tVault 를 개발합니다.</p>
+      </div>
+      <div>
+        <h4>제품</h4>
+        <ul>
+          <li><a href="../../../tems/">tems</a></li>
+          <li><a href="../../../tops/">tOps</a></li>
+          <li><a href="../../../tvault/">tVault</a></li>
+          <li><a href="../../../#together">함께 쓰기</a></li>
+          <li><a href="../../../trial/">tdoctor 무료 평가판</a></li>
+          <li><a href="../../">문서</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>문의</h4>
+        <ul>
+          <li><a href="../../../contact/">문의</a></li>
+          <li><a href="mailto:contact@bronto.co.kr">contact@bronto.co.kr</a></li>
+          <li><a href="../../../privacy/">개인정보 처리방침</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="bottom">
+      <span>© <span id="year">2026</span> 브론토 bronto. All rights reserved.</span>
+      <span>bronto.co.kr</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../../../assets/main.js"></script>
+</body>
+</html>

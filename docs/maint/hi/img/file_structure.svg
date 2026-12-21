@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="520" viewBox="0 0 760 520"><defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#52606d"/></marker></defs><rect width="100%" height="100%" fill="#fff"/><text x="20" y="26" font-family="'Noto Sans CJK KR','Noto Sans KR','Malgun Gothic',sans-serif" font-size="16" fill="#1f2933" text-anchor="start" font-weight="bold" xml:space="preserve">화면 정의 파일의 큰 구조</text>
+<rect x="20" y="44" width="720" height="460" rx="6" fill="#fbfcfd" stroke="#1f2933" stroke-width="1.2"/>
+<text x="32" y="66" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','D2Coding',Consolas,monospace" font-size="14" fill="#1f2933" text-anchor="start" font-weight="bold" xml:space="preserve">&lt;ns_config&gt;</text>
+<text x="32" y="85" font-family="'Noto Sans CJK KR','Noto Sans KR','Malgun Gothic',sans-serif" font-size="12" fill="#52606d" text-anchor="start" font-weight="normal" xml:space="preserve">파일 전체를 감싸는 루트 요소 (이름은 반드시 ns_config)</text>
+<rect x="40" y="100" width="200" height="70" rx="6" fill="#fff4ec" stroke="#c2410c" stroke-width="1.2"/>
+<text x="52" y="122" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','D2Coding',Consolas,monospace" font-size="14" fill="#c2410c" text-anchor="start" font-weight="bold" xml:space="preserve">&lt;system&gt;</text>
+<text x="52" y="141" font-family="'Noto Sans CJK KR','Noto Sans KR','Malgun Gothic',sans-serif" font-size="12" fill="#52606d" text-anchor="start" font-weight="normal" xml:space="preserve">vPCS 개수, 쓸 언어</text>
+<rect x="40" y="180" width="200" height="70" rx="6" fill="#edf8f6" stroke="#0f766e" stroke-width="1.2"/>
+<text x="52" y="202" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','D2Coding',Consolas,monospace" font-size="14" fill="#0f766e" text-anchor="start" font-weight="bold" xml:space="preserve">&lt;korean&gt;</text>
+<text x="52" y="221" font-family="'Noto Sans CJK KR','Noto Sans KR','Malgun Gothic',sans-serif" font-size="12" fill="#52606d" text-anchor="start" font-weight="normal" xml:space="preserve">한국어 문구 (확인창 등)</text>
+<rect x="40" y="260" width="200" height="70" rx="6" fill="#edf8f6" stroke="#0f766e" stroke-width="1.2"/>
+<text x="52" y="282" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','D2Coding',Consolas,monospace" font-size="14" fill="#0f766e" text-anchor="start" font-weight="bold" xml:space="preserve">&lt;english&gt; …</text>
+<text x="52" y="301" font-family="'Noto Sans CJK KR','Noto Sans KR','Malgun Gothic',sans-serif" font-size="12" fill="#52606d" text-anchor="start" font-weight="normal" xml:space="preserve">다른 언어 문구 (있으면)</text>
+<rect x="260" y="100" width="460" height="390" rx="6" fill="#f4f8fd" stroke="#1f5fa8" stroke-width="1.2"/>
+<text x="272" y="122" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','D2Coding',Consolas,monospace" font-size="14" fill="#1f5fa8" text-anchor="start" font-weight="bold" xml:space="preserve">&lt;hmi&gt;</text>
+<text x="272" y="141" font-family="'Noto Sans CJK KR','Noto Sans KR','Malgun Gothic',sans-serif" font-size="12" fill="#52606d" text-anchor="start" font-weight="normal" xml:space="preserve">화면 전체 (기본 색과 화면들)</text>
+<rect x="280" y="152" width="420" height="34" rx="6" fill="#fff" stroke="#c9d8ea" stroke-width="1.2"/>
+<text x="292" y="174" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','D2Coding',Consolas,monospace" font-size="13" fill="#1f5fa8" text-anchor="start" font-weight="bold" xml:space="preserve">&lt;frames&gt;</text>
+<text x="688" y="174" font-family="'Noto Sans CJK KR','Noto Sans KR','Malgun Gothic',sans-serif" font-size="12" fill="#52606d" text-anchor="end" font-weight="normal" xml:space="preserve">메뉴에 둘 화면 목록</text>
+<rect x="280" y="189" width="420" height="34" rx="6" fill="#fff" stroke="#c9d8ea" stroke-width="1.2"/>
+<text x="292" y="211" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','D2Coding',Consolas,monospace" font-size="13" fill="#1f5fa8" text-anchor="start" font-weight="bold" xml:space="preserve">&lt;common&gt;</text>
+<text x="688" y="211" font-family="'Noto Sans CJK KR','Noto Sans KR','Malgun Gothic',sans-serif" font-size="12" fill="#52606d" text-anchor="end" font-weight="normal" xml:space="preserve">모든 화면 공통 (최근 이벤트 띠, 공통 버튼)</text>
+<rect x="280" y="226" width="420" height="34" rx="6" fill="#fff" stroke="#c9d8ea" stroke-width="1.2"/>
+<text x="292" y="248" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','D2Coding',Consolas,monospace" font-size="13" fill="#1f5fa8" text-anchor="start" font-weight="bold" xml:space="preserve">&lt;frame_mainpcs_ko&gt;</text>
+<text x="688" y="248" font-family="'Noto Sans CJK KR','Noto Sans KR','Malgun Gothic',sans-serif" font-size="12" fill="#52606d" text-anchor="end" font-weight="normal" xml:space="preserve">메인 화면 내용</text>
+<rect x="280" y="263" width="420" height="34" rx="6" fill="#fff" stroke="#c9d8ea" stroke-width="1.2"/>
+<text x="292" y="285" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','D2Coding',Consolas,monospace" font-size="13" fill="#1f5fa8" text-anchor="start" font-weight="bold" xml:space="preserve">&lt;frame_measure_ko&gt;</text>
+<text x="688" y="285" font-family="'Noto Sans CJK KR','Noto Sans KR','Malgun Gothic',sans-serif" font-size="12" fill="#52606d" text-anchor="end" font-weight="normal" xml:space="preserve">모니터링 화면 내용</text>
+<rect x="280" y="300" width="420" height="34" rx="6" fill="#fff" stroke="#c9d8ea" stroke-width="1.2"/>
+<text x="292" y="322" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','D2Coding',Consolas,monospace" font-size="13" fill="#1f5fa8" text-anchor="start" font-weight="bold" xml:space="preserve">&lt;frame_controlpcs_ko&gt;</text>
+<text x="688" y="322" font-family="'Noto Sans CJK KR','Noto Sans KR','Malgun Gothic',sans-serif" font-size="12" fill="#52606d" text-anchor="end" font-weight="normal" xml:space="preserve">제어 화면 내용</text>
+<rect x="280" y="337" width="420" height="34" rx="6" fill="#fff" stroke="#c9d8ea" stroke-width="1.2"/>
+<text x="292" y="359" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','D2Coding',Consolas,monospace" font-size="13" fill="#1f5fa8" text-anchor="start" font-weight="bold" xml:space="preserve">&lt;frame_event_ko&gt;</text>
+<text x="688" y="359" font-family="'Noto Sans CJK KR','Noto Sans KR','Malgun Gothic',sans-serif" font-size="12" fill="#52606d" text-anchor="end" font-weight="normal" xml:space="preserve">이벤트 화면 내용</text>
+<rect x="280" y="374" width="420" height="34" rx="6" fill="#fff" stroke="#c9d8ea" stroke-width="1.2"/>
+<text x="292" y="396" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','D2Coding',Consolas,monospace" font-size="13" fill="#1f5fa8" text-anchor="start" font-weight="bold" xml:space="preserve">&lt;frame_settingpcs_ko&gt;</text>
+<text x="688" y="396" font-family="'Noto Sans CJK KR','Noto Sans KR','Malgun Gothic',sans-serif" font-size="12" fill="#52606d" text-anchor="end" font-weight="normal" xml:space="preserve">설정 화면 내용</text>
+<rect x="280" y="411" width="420" height="34" rx="6" fill="#fff" stroke="#c9d8ea" stroke-width="1.2"/>
+<text x="292" y="433" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','D2Coding',Consolas,monospace" font-size="13" fill="#1f5fa8" text-anchor="start" font-weight="bold" xml:space="preserve">&lt;windows&gt;</text>
+<text x="688" y="433" font-family="'Noto Sans CJK KR','Noto Sans KR','Malgun Gothic',sans-serif" font-size="12" fill="#52606d" text-anchor="end" font-weight="normal" xml:space="preserve">보조 창 목록</text>
+<rect x="280" y="448" width="420" height="34" rx="6" fill="#fff" stroke="#c9d8ea" stroke-width="1.2"/>
+<text x="292" y="470" font-family="'DejaVu Sans Mono','Noto Sans Mono CJK KR','D2Coding',Consolas,monospace" font-size="13" fill="#1f5fa8" text-anchor="start" font-weight="bold" xml:space="preserve">&lt;window_pebb&gt; / &lt;window_gridsupport&gt;</text>
+<text x="688" y="470" font-family="'Noto Sans CJK KR','Noto Sans KR','Malgun Gothic',sans-serif" font-size="12" fill="#52606d" text-anchor="end" font-weight="normal" xml:space="preserve">보조 창 내용</text></svg>

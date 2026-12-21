@@ -1,0 +1,112 @@
+/* 매뉴얼 웹 페이지(site/docs/<종류>/<제품>/) - tools/manual.py 가 만든 페이지에서만 쓴다 */
+.man-hero .man-crumbs { margin-bottom: 18px; }
+.man-crumbs { font-size: 13px; color: var(--ink-3); display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.man-crumbs a { color: var(--brand-600); }
+.man-hero .man-crumbs, .man-hero .man-crumbs a { color: #9fb2cb; }
+.man-hero .man-crumbs a:hover { color: #fff; }
+.man-hero h1 { font-size: clamp(30px, 4.6vw, 46px); font-weight: 800; }
+.man-hero .lead a { color: var(--brand-light); text-decoration: underline; }
+.man-info { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 24px; }
+.man-info span { font-size: 13px; color: #b7c4d6; padding: 6px 12px; border-radius: 10px; background: rgba(255, 255, 255, .05); border: 1px solid rgba(255, 255, 255, .12); }
+.man-info b { color: #fff; font-weight: 600; }
+.man-hero .actions { display: flex; flex-wrap: wrap; gap: 12px; }
+.man-hero .btn small { font-weight: 500; opacity: .8; margin-left: 4px; }
+.man-draft { margin: 18px 0 0; font-size: 13px; color: var(--amber); }
+
+/* 목차 */
+.man-toc, .man-toc ol { list-style: none; margin: 0; padding: 0; }
+.man-toc a { display: block; color: var(--ink); border-radius: 6px; }
+.man-toc a:hover { color: var(--brand-600); background: var(--brand-50); }
+.man-toc .hn { color: var(--ink-3); font-variant-numeric: tabular-nums; margin-right: 4px; }
+.man-toc .toc-part > span { display: block; font-size: 13px; font-weight: 700; color: var(--brand-600); letter-spacing: .02em; margin: 18px 0 6px; }
+.man-index .man-toc { columns: 2 380px; column-gap: 40px; }
+.man-index .toc-part { break-inside: avoid-column; }
+.man-index .toc-ch { break-inside: avoid; margin-bottom: 10px; }
+.man-index .toc-ch > a { font-weight: 700; padding: 4px 8px; }
+.man-index .toc-ch ol a { font-size: 14px; padding: 2px 8px 2px 28px; color: var(--ink-2); }
+.man-index h2 { font-size: 26px; }
+
+/* 장 페이지: 왼쪽 책 목차 · 본문 · 오른쪽 이 장의 내용 */
+.man-layout { display: grid; gap: 32px; padding-top: 32px; padding-bottom: 64px; align-items: start; }
+@media (min-width: 900px) { .man-layout { grid-template-columns: 260px minmax(0, 1fr); } }
+@media (min-width: 1240px) { .man-layout { grid-template-columns: 260px minmax(0, 1fr) 220px; } }
+.man-side, .man-onpage { position: sticky; top: 84px; max-height: calc(100vh - 100px); overflow: auto; font-size: 14px; }
+.man-side-box summary { cursor: pointer; font-weight: 800; padding: 6px 8px; list-style: none; }
+.man-side-box summary::-webkit-details-marker { display: none; }
+.man-side-box summary a { color: var(--ink); }
+.man-side .toc-part > span { margin: 14px 8px 4px; font-size: 12px; }
+.man-side .toc-ch > a { padding: 5px 8px; }
+.man-side .toc-ch.current > a { background: var(--brand-50); color: var(--brand-600); font-weight: 700; }
+.man-side .toc-ch ol a { font-size: 13px; padding: 3px 8px 3px 22px; color: var(--ink-2); }
+@media (max-width: 899px) {
+  .man-side { position: static; max-height: none; border: 1px solid var(--line); border-radius: 12px; padding: 6px; }
+  .man-side-box:not([open]) summary::after { content: " - 목차 펼치기"; font-weight: 500; color: var(--ink-3); font-size: 13px; }
+}
+.man-onpage { display: none; border-left: 1px solid var(--line); padding-left: 16px; }
+@media (min-width: 1240px) { .man-onpage { display: block; } }
+.man-onpage b { display: block; font-size: 12px; color: var(--ink-3); margin-bottom: 8px; }
+.man-onpage ol { list-style: none; margin: 0; padding: 0; }
+.man-onpage a { display: block; padding: 3px 0; color: var(--ink-2); font-size: 13px; }
+.man-onpage a:hover { color: var(--brand-600); }
+.man-onpage .lv3 a { padding-left: 14px; font-size: 12.5px; }
+.man-onpage .hn { color: var(--ink-3); margin-right: 3px; }
+
+.man-top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 24px; }
+.man-tools { display: flex; align-items: center; gap: 10px; }
+.man-ver { font-size: 12px; font-weight: 600; color: var(--ink-2); background: var(--bg-soft); border: 1px solid var(--line); border-radius: 999px; padding: 3px 10px; }
+.man-pdfpage { font-size: 12px; color: var(--ink-3); }
+.man-pdf { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 600; color: var(--ink-2); border: 1px solid var(--line); border-radius: 8px; padding: 5px 10px; }
+.man-pdf:hover { border-color: var(--brand); color: var(--brand-600); }
+.man-pdf small { font-weight: 500; color: var(--ink-3); }
+
+/* 본문 */
+.man-body { min-width: 0; font-size: 16px; }
+.man-body h1, .man-body h2, .man-body h3, .man-body h4 { scroll-margin-top: 84px; position: relative; }
+.man-body h1 { font-size: clamp(28px, 3.4vw, 36px); font-weight: 800; padding-bottom: 14px; border-bottom: 3px solid var(--brand); margin-bottom: 28px; }
+.man-body h1 .hn { display: block; font-size: 15px; color: var(--brand-600); }
+.man-body h2 { font-size: 24px; margin-top: 48px; }
+.man-body h3 { font-size: 19px; margin-top: 32px; }
+.man-body h4 { font-size: 16px; margin-top: 24px; }
+.man-body h2 .hn, .man-body h3 .hn { color: var(--brand-600); margin-right: 6px; }
+.man-body .hlink { margin-left: 8px; color: var(--ink-3); opacity: 0; font-weight: 400; }
+.man-body :is(h1, h2, h3, h4):hover .hlink, .man-body .hlink:focus { opacity: 1; }
+.man-body a { color: var(--brand-600); text-decoration: underline; text-underline-offset: 2px; }
+.man-body .hlink, .man-body .man-crumbs a, .man-body .man-pager a, .man-body .man-pdf { text-decoration: none; }
+.man-body ul, .man-body ol { padding-left: 24px; }
+.man-body li { margin: 4px 0; }
+.man-body code { background: var(--bg-soft); padding: 1px 5px; border-radius: 4px; }
+.man-body pre { background: var(--bg-soft); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; overflow-x: auto; font-size: 14px; line-height: 1.55; }
+.man-body pre code { background: none; padding: 0; }
+.man-body .hl { margin-bottom: 1em; }
+.man-body table { width: 100%; border-collapse: collapse; margin: 0 0 1.2em; font-size: 15px; display: block; overflow-x: auto; }
+.man-body th, .man-body td { border: 1px solid var(--line); padding: 8px 12px; text-align: left; vertical-align: top; }
+.man-body th { background: var(--bg-soft); }
+.man-body img { border-radius: 8px; box-shadow: var(--shadow-br); margin: 8px 0 16px; }
+.man-body blockquote { margin: 0 0 1em; padding: 4px 16px; border-left: 4px solid var(--line); color: var(--ink-2); }
+.man-body .admonition { border: 1px solid var(--line); border-left: 4px solid var(--brand); background: var(--bg-soft); border-radius: 10px; padding: 12px 16px; margin: 0 0 1.2em; }
+.man-body .admonition-title { font-weight: 700; margin-bottom: 4px; }
+.man-body .admonition.warning, .man-body .admonition.caution { border-left-color: var(--bad); background: #fdf3f3; }
+.man-body .admonition.tip { border-left-color: var(--ok); background: #f1faf6; }
+.man-body .admonition.todo { border-left-color: var(--amber); background: #fff8ec; }
+.man-body .admonition > :last-child { margin-bottom: 0; }
+
+.man-pager { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 56px; padding-top: 24px; border-top: 1px solid var(--line); }
+.man-pager a { display: block; padding: 14px 16px; border: 1px solid var(--line); border-radius: 12px; color: var(--ink); font-weight: 600; }
+.man-pager a:hover { border-color: var(--brand); color: var(--brand-600); }
+.man-pager small { display: block; font-size: 12px; color: var(--ink-3); font-weight: 500; }
+.man-pager .next { text-align: right; }
+
+/* pygments(codehilite) - 밝은 바탕 */
+.hl .c, .hl .c1, .hl .cm, .hl .ch { color: #6a7a8c; font-style: italic; }
+.hl .k, .hl .kd, .hl .kn { color: #1f5fbf; font-weight: 600; }
+.hl .s, .hl .s1, .hl .s2 { color: #1d7a4c; }
+.hl .m, .hl .mi, .hl .mf { color: #b25e00; }
+.hl .nt, .hl .nb { color: #8b3fb5; }
+.hl .na { color: #b25e00; }
+.man-body figure { margin: 8px 0 24px; text-align: center; }
+.man-body figure img { display: inline-block; margin: 0; }
+.man-body figure.shot img { max-width: min(100%, 560px); }
+.man-body figure.pair { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
+.man-body figure.pair img { width: calc(50% - 6px); min-width: 260px; }
+.man-body figure.pair figcaption { flex-basis: 100%; }
+.man-body figcaption { font-size: 14px; color: var(--ink-3); margin-top: 8px; }

@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>부록 A 설정 키 목록 - tems 사용자 매뉴얼 | 브론토</title>
+<meta name="description" content="tems 사용자 매뉴얼 부록 A 설정 키 목록">
+<meta property="og:title" content="부록 A 설정 키 목록 - tems 사용자 매뉴얼">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.bronto.co.kr/docs/user/tems/a-config-keys.html">
+<meta property="og:site_name" content="브론토 bronto">
+<meta property="og:locale" content="ko_KR">
+<link rel="canonical" href="https://www.bronto.co.kr/docs/user/tems/a-config-keys.html">
+<meta name="theme-color" content="#0b1626">
+<link rel="icon" href="../../../favicon.ico" sizes="any">
+<link rel="icon" href="../../../assets/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<link rel="stylesheet" href="../../../assets/manual.css">
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../../../" aria-label="브론토 홈"><img src="../../../assets/logo.png" alt="bronto"></a>
+    <button class="menu-btn" aria-label="메뉴" aria-expanded="false" aria-controls="nav">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav class="nav" id="nav">
+      <a href="../../../tems/">tems</a>
+      <a href="../../../tops/">tOps</a>
+      <a href="../../../tvault/">tVault</a>
+      <a href="../../../#solutions">적용 분야</a>
+      <a href="../../../#together">함께 쓰기</a>
+      <details class="nav-menu" data-current>
+        <summary>문서</summary>
+        <div class="nav-panel">
+          <div class="nav-group">
+            <a class="nav-group-title" href="../../#user">사용자 매뉴얼</a>
+            <a href="./" aria-current="page">tems</a>
+            <a class="nav-soon" href="../tops/">tOps <small>준비 중</small></a>
+            <a class="nav-soon" href="../tvault/">tVault <small>준비 중</small></a>
+            <a class="nav-soon" href="../hi/">HI <small>준비 중</small></a>
+          </div>
+          <div class="nav-group">
+            <a class="nav-group-title" href="../../#maint">유지보수 매뉴얼</a>
+            <a class="nav-soon" href="../../maint/tems/">tems <small>준비 중</small></a>
+            <a class="nav-soon" href="../../maint/tops/">tOps <small>준비 중</small></a>
+            <a class="nav-soon" href="../../maint/tvault/">tVault <small>준비 중</small></a>
+            <a href="../../maint/hi/">HI</a>
+          </div>
+          <a class="nav-panel-all" href="../../">전체 문서 보기</a>
+        </div>
+      </details>
+      <a class="nav-trial" href="../../../trial/">무료 평가판</a>
+      <a href="../../../contact/">문의</a>
+      
+<details class="lang-menu">
+        <summary><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg><span>한국어</span></summary>
+        <div class="lang-list"><a href="../../" hreflang="ko" lang="ko" data-lang="ko" aria-current="true">한국어</a><a href="../../../en/docs/" hreflang="en" lang="en" data-lang="en">English</a><a href="../../../ja/docs/" hreflang="ja" lang="ja" data-lang="ja">日本語</a><a href="../../../zh/docs/" hreflang="zh-CN" lang="zh-CN" data-lang="zh">简体中文</a></div>
+      </details>
+
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="man">
+<div class="wrap man-layout">
+  <aside class="man-side">
+    <details class="man-side-box" open>
+      <summary><a href="./">tems 사용자 매뉴얼</a></summary>
+      <ol class="man-toc"><li class="toc-part"><ol><li class="toc-ch"><a href="00-preface.html"><span class="hn"></span> 이 매뉴얼에 대하여</a></li></ol></li><li class="toc-part"><span>제1부 시작하기</span><ol><li class="toc-ch"><a href="01-overview.html"><span class="hn">1장</span> tems 개요</a></li><li class="toc-ch"><a href="02-install.html"><span class="hn">2장</span> 설치</a></li><li class="toc-ch"><a href="03-quickstart.html"><span class="hn">3장</span> 빠른 시작</a></li></ol></li><li class="toc-part"><span>제2부 운전과 관리</span><ol><li class="toc-ch"><a href="04-commands.html"><span class="hn">4장</span> tems 명령</a></li><li class="toc-ch"><a href="05-processes.html"><span class="hn">5장</span> 프로세스 구성 (temsconfig.xml)</a></li><li class="toc-ch"><a href="06-service.html"><span class="hn">6장</span> 서비스로 운전하기</a></li><li class="toc-ch"><a href="07-config-basics.html"><span class="hn">7장</span> 설정 파일 공통 규칙</a></li><li class="toc-ch"><a href="08-logs.html"><span class="hn">8장</span> 로그</a></li></ol></li><li class="toc-part"><span>제3부 시스템과 데이터</span><ol><li class="toc-ch"><a href="09-node.html"><span class="hn">9장</span> 노드와 시스템 (bnode, temsnode.xml)</a></li><li class="toc-ch"><a href="10-datapool.html"><span class="hn">10장</span> 데이터 풀과 데이터 포인트</a></li><li class="toc-ch"><a href="11-devices.html"><span class="hn">11장</span> 장비와 데이터 맵 (cdev, temsdev.xml, temsdatamap.xml)</a></li><li class="toc-ch"><a href="12-events.html"><span class="hn">12장</span> 이벤트 (cevt)</a></li><li class="toc-ch"><a href="13-history.html"><span class="hn">13장</span> 이력 집계 (chist)</a></li><li class="toc-ch"><a href="14-asset-time.html"><span class="hn">14장</span> 시각과 시스템 정보</a></li><li class="toc-ch"><a href="15-app-framework.html"><span class="hn">15장</span> 응용 프로세스 (capp, temsapp.xml)</a></li></ol></li><li class="toc-part"><span>제4부 통신</span><ol><li class="toc-ch"><a href="16-modbus-master.html"><span class="hn">16장</span> Modbus 마스터 (amodm)</a></li><li class="toc-ch"><a href="17-modbus-slave.html"><span class="hn">17장</span> Modbus 슬레이브 (amods)</a></li><li class="toc-ch"><a href="18-slave-service.html"><span class="hn">18장</span> 슬레이브 관리 (cslv, temsslave.xml)</a></li><li class="toc-ch"><a href="19-pcs.html"><span class="hn">19장</span> PCS 연계 (apcsr)</a></li><li class="toc-ch"><a href="20-other-io.html"><span class="hn">20장</span> HI 접속과 그 밖의 입출력 (chmi, aterm, aadvgpio)</a></li></ol></li><li class="toc-part"><span>제5부 데이터 처리</span><ol><li class="toc-ch"><a href="21-amass.html"><span class="hn">21장</span> 실시간 데이터 저장 (aamass)</a></li><li class="toc-ch"><a href="22-clean.html"><span class="hn">22장</span> 파일 정리 (aclean)</a></li><li class="toc-ch"><a href="23-simulator.html"><span class="hn">23장</span> 시뮬레이터 (asim)</a></li></ol></li><li class="toc-part"><span>제6부 이중화</span><ol><li class="toc-ch"><a href="24-duplex.html"><span class="hn">24장</span> 이중화 구성</a></li><li class="toc-ch"><a href="25-duplex-tools.html"><span class="hn">25장</span> 이중화 점검 도구</a></li></ol></li><li class="toc-part"><span>제7부 도구와 문제 해결</span><ol><li class="toc-ch"><a href="26-tools.html"><span class="hn">26장</span> 운영 도구</a></li><li class="toc-ch"><a href="27-remote.html"><span class="hn">27장</span> 여러 서버 운영 스크립트</a></li><li class="toc-ch"><a href="28-troubleshooting.html"><span class="hn">28장</span> 문제 해결</a></li></ol></li><li class="toc-part"><span>부록</span><ol><li class="toc-ch current"><a href="a-config-keys.html" aria-current="page"><span class="hn">부록 A</span> 설정 키 목록</a><ol><li><a href="a-config-keys.html#ak-common"><span class="hn">A.1</span> 공통 키</a></li><li><a href="a-config-keys.html#ak-proc"><span class="hn">A.2</span> 프로세스별 키</a></li><li><a href="a-config-keys.html#ak-xml"><span class="hn">A.3</span> XML 파일의 속성</a></li></ol></li><li class="toc-ch"><a href="b-commands.html"><span class="hn">부록 B</span> 명령·도구 요약</a></li><li class="toc-ch"><a href="c-files.html"><span class="hn">부록 C</span> 디렉터리와 파일</a></li><li class="toc-ch"><a href="d-messages.html"><span class="hn">부록 D</span> 주요 로그 메시지</a></li><li class="toc-ch"><a href="e-glossary.html"><span class="hn">부록 E</span> 용어집</a></li></ol></li></ol>
+    </details>
+  </aside>
+  <article class="man-body">
+    <div class="man-top"><nav class="man-crumbs" aria-label="위치"><a href="../../">문서</a> <span aria-hidden="true">›</span> <a href="../../#user">사용자 매뉴얼</a> <span aria-hidden="true">›</span> <a href="./">tems</a> <span aria-hidden="true">›</span> <span>부록 A</span></nav><span class="man-tools"><span class="man-ver">tems v2.7.16 기준</span><span class="man-pdfpage">PDF 131쪽</span><a class="man-pdf" href="tems-user-manual-ko.pdf" download><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 19h16"/></svg>PDF 받기 <small>A4 · 143쪽 · 6.2MB</small></a></span></div>
+    <!-- pages: 6 -->
+<h1 id="ch-a"><span class="hn">부록 A</span> 설정 키 목록<a class="hlink" href="#ch-a" aria-label="이 제목의 링크">#</a></h1>
+<p><code>.conf</code> 의 항목을 프로세스별로 모았습니다. 자세한 설명은 각 장에 있습니다. 키 이름은 대소문자를 구별합니다.</p>
+<h2 id="ak-common"><span class="hn">A.1</span> 공통 키<a class="hlink" href="#ak-common" aria-label="이 제목의 링크">#</a></h2>
+<p>모든 프로세스: <code>tmsg_hostname</code>, <code>tmsg_portno</code>, <code>tmsg_tgt_hostname</code>, <code>tmsg_tgt_portno</code>, <code>tmsg_timeoutmsec</code>, <code>log_level</code>, <code>log_maxfilesize</code>, <code>log_basedir</code>, <code>log_mode</code> (<a href="07-config-basics.html#cf-common">7장</a>).</p>
+<h2 id="ak-proc"><span class="hn">A.2</span> 프로세스별 키<a class="hlink" href="#ak-proc" aria-label="이 제목의 링크">#</a></h2>
+<table>
+<thead>
+<tr>
+<th>프로세스</th>
+<th>키</th>
+<th>기본</th>
+<th>장</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>bomni</code></td>
+<td><code>siteid</code></td>
+<td></td>
+<td>사이트 이름 (원격 도구용)</td>
+</tr>
+<tr>
+<td></td>
+<td><code>ntp_use</code>, <code>ntp_server</code>, <code>ntp_portno</code>, <code>ntp_pollinterval</code></td>
+<td>NO, <code>kr.pool.ntp.org</code>, 123, 86400</td>
+<td>tems 의 NTP 시각 맞춤 (<a href="14-asset-time.html#tm-ntp-tems">14장</a>)</td>
+</tr>
+<tr>
+<td><code>bomni</code> (<code>cdata</code> 가 읽음)</td>
+<td><code>dobackup_drepo</code>, <code>dorestore_drepo</code></td>
+<td>false</td>
+<td><a href="10-datapool.html#dp-backup">10장</a></td>
+</tr>
+<tr>
+<td></td>
+<td><code>backupdatapath_drepo</code>, <code>initdatapath_drepo</code></td>
+<td><code>data/.backup_drepo.xml</code>, <code>data/.init_drepo.xml</code></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td><code>dobackup_algo</code>, <code>dorestore_algo</code>, <code>backupdatapath_algo</code>, <code>initdatapath_algo</code></td>
+<td>false, false, <code>data/.backup_algo.xml</code>, <code>data/.init_algo.xml</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code>bmsg</code></td>
+<td><code>tmsg_hostname_alias</code></td>
+<td></td>
+<td>자기 이름으로 인정할 별칭 (쉼표 구분) <a href="24-duplex.html#dx-client">24장</a></td>
+</tr>
+<tr>
+<td></td>
+<td><code>tmsg_refuse_dup_procids</code></td>
+<td><code>temshi</code></td>
+<td>같은 이름이 접속 중이면 새 접속을 거부할 프로세스. <code>-</code> 는 끔</td>
+</tr>
+<tr>
+<td></td>
+<td><code>tmsg_keepalive_idlesec</code></td>
+<td>10</td>
+<td>메시지 소켓의 TCP keepalive (초). 0 은 끔</td>
+</tr>
+<tr>
+<td><code>bnode</code></td>
+<td><code>nodefilepath</code></td>
+<td><code>cfg/temsnode.xml</code></td>
+<td><a href="09-node.html#nd-bnode">9장</a></td>
+</tr>
+<tr>
+<td><code>btimer</code></td>
+<td><code>timerslice</code></td>
+<td>100</td>
+<td><a href="14-asset-time.html#tm-btimer">14장</a></td>
+</tr>
+<tr>
+<td><code>cevt</code></td>
+<td><code>eventfile_path</code>, <code>eventfile_maxnum</code>, <code>eventfile_maxdays</code></td>
+<td><code>event/tems_event.csv</code>, 3000, 180</td>
+<td><a href="12-events.html#ev-file">12장</a></td>
+</tr>
+<tr>
+<td><code>chist</code></td>
+<td><code>histfilepath</code></td>
+<td><code>cfg/temshist.xml</code></td>
+<td><a href="13-history.html#hs-xml">13장</a></td>
+</tr>
+<tr>
+<td><code>cdata</code></td>
+<td><code>genschedule_path</code></td>
+<td><code>cfg/genschedule.xml</code></td>
+<td>응용용 스케줄 (공급사 설정)</td>
+</tr>
+<tr>
+<td><code>cdev</code></td>
+<td><code>devfilepath</code>, <code>mapfilepath</code>, <code>tpool_link_config_path</code></td>
+<td><code>cfg/temsdev.xml</code>, <code>cfg/temsdatamap.xml</code>, <code>cfg/temslink.xml</code></td>
+<td><a href="11-devices.html">11장</a></td>
+</tr>
+<tr>
+<td><code>cslv</code></td>
+<td><code>slavefilepath</code>, <code>smapfilepath</code></td>
+<td><code>cfg/temsslave.xml</code>, <code>cfg/temsslavemap.xml</code></td>
+<td><a href="18-slave-service.html">18장</a></td>
+</tr>
+<tr>
+<td><code>capp</code></td>
+<td><code>appfilepath</code></td>
+<td><code>cfg/temsapp.xml</code></td>
+<td><a href="15-app-framework.html#ap-xml">15장</a></td>
+</tr>
+<tr>
+<td><code>chmi</code></td>
+<td><code>aterm_procid</code>, <code>aterm_cfgfpath</code>, <code>chmi_hmi_orphan_sec</code></td>
+<td><code>temsaterm</code>, <code>cfg/aterm.conf</code>, 30</td>
+<td><a href="20-other-io.html#io-hmi">20장</a></td>
+</tr>
+<tr>
+<td><code>casset</code></td>
+<td><code>config_asset</code>, <code>tcp_asset_portno</code></td>
+<td>, 19300</td>
+<td><a href="14-asset-time.html#tm-casset">14장</a></td>
+</tr>
+<tr>
+<td><code>amodm</code></td>
+<td><code>devid</code>, <code>slave_id</code>, <code>measure_intvmsec</code>, <code>opt_wordswap</code>, <code>opt_byteswap</code>, <code>comm_fail_max_count</code>, <code>opt_strict_bytecount</code></td>
+<td>, 1, 1000, false, false, 1, true</td>
+<td><a href="16-modbus-master.html#mm-conf">16장</a></td>
+</tr>
+<tr>
+<td></td>
+<td><code>commtype</code>, <code>tcp_slave_hostname</code>, <code>tcp_slave_portno</code>, <code>tcp_xmit_timeoutmsec</code></td>
+<td>, , 502, 200</td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td><code>serial_comport</code>, <code>serial_baudrate</code>, <code>serial_databit</code>, <code>serial_stopbit</code>, <code>serial_parity</code>, <code>serial_xmit_timeoutmsec</code></td>
+<td><code>/dev/tty0</code>, 9600, 8, 1, <code>none</code>, 200</td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td>위 통신 키 + <code>_standby</code></td>
+<td></td>
+<td>예비 경로</td>
+</tr>
+<tr>
+<td><code>amods</code></td>
+<td><code>devid</code>, <code>slave_id</code>, <code>control_appid</code>, <code>opt_wordswap</code>, <code>opt_byteswap</code></td>
+<td>, 1, , false, false</td>
+<td><a href="17-modbus-slave.html#ms-conf">17장</a></td>
+</tr>
+<tr>
+<td></td>
+<td><code>commtype</code>, <code>tcp_slave_portno</code>, <code>tcp_xmit_timeoutmsec</code>, <code>serial_comport</code>, <code>serial_baudrate</code>, <code>serial_databit</code>, <code>serial_stopbit</code>, <code>serial_parity</code>, <code>serial_xmit_timeoutmsec</code></td>
+<td>, 502, 200</td>
+<td>amodm 과 같음</td>
+</tr>
+<tr>
+<td><code>apcsr</code></td>
+<td><code>devid</code>, <code>measure_intvmsec</code>, <code>rpmsg_device_name</code>, <code>rpmsg_remote_proc_id</code>, <code>rpmsg_remote_endpoint</code>, <code>rpmsg_xmit_timeoutmsec</code></td>
+<td>, 1000, <code>rpmsg_chrdev</code>, 0, 14, 200</td>
+<td><a href="19-pcs.html#pc-conf">19장</a></td>
+</tr>
+<tr>
+<td></td>
+<td><code>clocksync_intvmsec</code>, <code>clocksync_addressno</code></td>
+<td>3600000, <code>0xFF2E</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code>aadvgpio</code></td>
+<td><code>devid</code>, <code>measure_intvmsec</code>, <code>system_deviceid</code></td>
+<td>, 1000,</td>
+<td><a href="20-other-io.html#io-gpio">20장</a></td>
+</tr>
+<tr>
+<td><code>aamass</code></td>
+<td><code>config_amass</code>, <code>amass_intvmsec</code>, <code>amass_basedir</code>, <code>amass_prefix</code>, <code>amass_suffix</code>, <code>amass_extname</code>, <code>amass_bytime</code>, <code>amass_bytime_term</code>, <code>amass_write_header</code></td>
+<td>, 1000, <code>amass</code>, <code>amass</code>, , <code>csv</code>, <code>day</code>, 1, true</td>
+<td><a href="21-amass.html#am-conf">21장</a></td>
+</tr>
+<tr>
+<td><code>aclean</code></td>
+<td><code>config_clean</code>, <code>TEST_MODE</code></td>
+<td>, N</td>
+<td><a href="22-clean.html">22장</a></td>
+</tr>
+<tr>
+<td><code>asim</code></td>
+<td><code>sim_filepath</code>, <code>sim_cyclemsec</code>, <code>sim_repetition</code></td>
+<td>, 1000, true</td>
+<td><a href="23-simulator.html#sm-asim">23장</a></td>
+</tr>
+</tbody>
+</table>
+<h2 id="ak-xml"><span class="hn">A.3</span> XML 파일의 속성<a class="hlink" href="#ak-xml" aria-label="이 제목의 링크">#</a></h2>
+<table>
+<thead>
+<tr>
+<th>파일</th>
+<th>장</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>temsconfig.xml</code></td>
+<td><a href="05-processes.html#pr-config">5장</a></td>
+</tr>
+<tr>
+<td><code>temsnode.xml</code></td>
+<td><a href="09-node.html#nd-def">9장</a>, <a href="24-duplex.html#dx-config">24장</a></td>
+</tr>
+<tr>
+<td><code>temsdev.xml</code>, <code>temsdatamap.xml</code></td>
+<td><a href="11-devices.html">11장</a></td>
+</tr>
+<tr>
+<td><code>temslink.xml</code></td>
+<td><a href="10-datapool.html#dp-link">10장</a></td>
+</tr>
+<tr>
+<td><code>temshist.xml</code></td>
+<td><a href="13-history.html#hs-xml">13장</a></td>
+</tr>
+<tr>
+<td><code>temsapp.xml</code></td>
+<td><a href="15-app-framework.html#ap-xml">15장</a></td>
+</tr>
+<tr>
+<td><code>temsslave.xml</code></td>
+<td><a href="18-slave-service.html#sl-xml">18장</a></td>
+</tr>
+<tr>
+<td><code>temsslavemap.xml</code></td>
+<td><a href="17-modbus-slave.html#ms-smapin">17장</a></td>
+</tr>
+<tr>
+<td><code>temsamass.xml</code></td>
+<td><a href="21-amass.html#am-xml">21장</a></td>
+</tr>
+<tr>
+<td><code>temsclean.xml</code></td>
+<td><a href="22-clean.html#cl-xml">22장</a></td>
+</tr>
+</tbody>
+</table>
+    <nav class="man-pager" aria-label="앞뒤 장"><a class="prev" href="28-troubleshooting.html"><small>이전</small>28장 문제 해결</a><a class="next" href="b-commands.html"><small>다음</small>부록 B 명령·도구 요약</a></nav>
+  </article>
+  <nav class="man-onpage" aria-label="이 장의 내용"><b>이 장의 내용</b><ol><li class="lv2"><a href="#ak-common"><span class="hn">A.1</span> 공통 키</a></li><li class="lv2"><a href="#ak-proc"><span class="hn">A.2</span> 프로세스별 키</a></li><li class="lv2"><a href="#ak-xml"><span class="hn">A.3</span> XML 파일의 속성</a></li></ol></nav>
+</div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="top">
+      <div>
+        <a class="brand" href="../../../"><img src="../../../assets/logo.png" alt="bronto"></a>
+        <p>브론토는 에너지 설비 제어 엔진 tems, 원격 운영 도구 tOps, 배포·라이센스 플랫폼 tVault 를 개발합니다.</p>
+      </div>
+      <div>
+        <h4>제품</h4>
+        <ul>
+          <li><a href="../../../tems/">tems</a></li>
+          <li><a href="../../../tops/">tOps</a></li>
+          <li><a href="../../../tvault/">tVault</a></li>
+          <li><a href="../../../#together">함께 쓰기</a></li>
+          <li><a href="../../../trial/">tdoctor 무료 평가판</a></li>
+          <li><a href="../../">문서</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>문의</h4>
+        <ul>
+          <li><a href="../../../contact/">문의</a></li>
+          <li><a href="mailto:contact@bronto.co.kr">contact@bronto.co.kr</a></li>
+          <li><a href="../../../privacy/">개인정보 처리방침</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="bottom">
+      <span>© <span id="year">2026</span> 브론토 bronto. All rights reserved.</span>
+      <span>bronto.co.kr</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../../../assets/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,552 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>17장 Modbus 슬레이브 (amods) - tems 사용자 매뉴얼 | 브론토</title>
+<meta name="description" content="tems 사용자 매뉴얼 17장 Modbus 슬레이브 (amods)">
+<meta property="og:title" content="17장 Modbus 슬레이브 (amods) - tems 사용자 매뉴얼">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.bronto.co.kr/docs/user/tems/17-modbus-slave.html">
+<meta property="og:site_name" content="브론토 bronto">
+<meta property="og:locale" content="ko_KR">
+<link rel="canonical" href="https://www.bronto.co.kr/docs/user/tems/17-modbus-slave.html">
+<meta name="theme-color" content="#0b1626">
+<link rel="icon" href="../../../favicon.ico" sizes="any">
+<link rel="icon" href="../../../assets/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<link rel="stylesheet" href="../../../assets/manual.css">
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../../../" aria-label="브론토 홈"><img src="../../../assets/logo.png" alt="bronto"></a>
+    <button class="menu-btn" aria-label="메뉴" aria-expanded="false" aria-controls="nav">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav class="nav" id="nav">
+      <a href="../../../tems/">tems</a>
+      <a href="../../../tops/">tOps</a>
+      <a href="../../../tvault/">tVault</a>
+      <a href="../../../#solutions">적용 분야</a>
+      <a href="../../../#together">함께 쓰기</a>
+      <details class="nav-menu" data-current>
+        <summary>문서</summary>
+        <div class="nav-panel">
+          <div class="nav-group">
+            <a class="nav-group-title" href="../../#user">사용자 매뉴얼</a>
+            <a href="./" aria-current="page">tems</a>
+            <a class="nav-soon" href="../tops/">tOps <small>준비 중</small></a>
+            <a class="nav-soon" href="../tvault/">tVault <small>준비 중</small></a>
+            <a class="nav-soon" href="../hi/">HI <small>준비 중</small></a>
+          </div>
+          <div class="nav-group">
+            <a class="nav-group-title" href="../../#maint">유지보수 매뉴얼</a>
+            <a class="nav-soon" href="../../maint/tems/">tems <small>준비 중</small></a>
+            <a class="nav-soon" href="../../maint/tops/">tOps <small>준비 중</small></a>
+            <a class="nav-soon" href="../../maint/tvault/">tVault <small>준비 중</small></a>
+            <a href="../../maint/hi/">HI</a>
+          </div>
+          <a class="nav-panel-all" href="../../">전체 문서 보기</a>
+        </div>
+      </details>
+      <a class="nav-trial" href="../../../trial/">무료 평가판</a>
+      <a href="../../../contact/">문의</a>
+      
+<details class="lang-menu">
+        <summary><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg><span>한국어</span></summary>
+        <div class="lang-list"><a href="../../" hreflang="ko" lang="ko" data-lang="ko" aria-current="true">한국어</a><a href="../../../en/docs/" hreflang="en" lang="en" data-lang="en">English</a><a href="../../../ja/docs/" hreflang="ja" lang="ja" data-lang="ja">日本語</a><a href="../../../zh/docs/" hreflang="zh-CN" lang="zh-CN" data-lang="zh">简体中文</a></div>
+      </details>
+
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="man">
+<div class="wrap man-layout">
+  <aside class="man-side">
+    <details class="man-side-box" open>
+      <summary><a href="./">tems 사용자 매뉴얼</a></summary>
+      <ol class="man-toc"><li class="toc-part"><ol><li class="toc-ch"><a href="00-preface.html"><span class="hn"></span> 이 매뉴얼에 대하여</a></li></ol></li><li class="toc-part"><span>제1부 시작하기</span><ol><li class="toc-ch"><a href="01-overview.html"><span class="hn">1장</span> tems 개요</a></li><li class="toc-ch"><a href="02-install.html"><span class="hn">2장</span> 설치</a></li><li class="toc-ch"><a href="03-quickstart.html"><span class="hn">3장</span> 빠른 시작</a></li></ol></li><li class="toc-part"><span>제2부 운전과 관리</span><ol><li class="toc-ch"><a href="04-commands.html"><span class="hn">4장</span> tems 명령</a></li><li class="toc-ch"><a href="05-processes.html"><span class="hn">5장</span> 프로세스 구성 (temsconfig.xml)</a></li><li class="toc-ch"><a href="06-service.html"><span class="hn">6장</span> 서비스로 운전하기</a></li><li class="toc-ch"><a href="07-config-basics.html"><span class="hn">7장</span> 설정 파일 공통 규칙</a></li><li class="toc-ch"><a href="08-logs.html"><span class="hn">8장</span> 로그</a></li></ol></li><li class="toc-part"><span>제3부 시스템과 데이터</span><ol><li class="toc-ch"><a href="09-node.html"><span class="hn">9장</span> 노드와 시스템 (bnode, temsnode.xml)</a></li><li class="toc-ch"><a href="10-datapool.html"><span class="hn">10장</span> 데이터 풀과 데이터 포인트</a></li><li class="toc-ch"><a href="11-devices.html"><span class="hn">11장</span> 장비와 데이터 맵 (cdev, temsdev.xml, temsdatamap.xml)</a></li><li class="toc-ch"><a href="12-events.html"><span class="hn">12장</span> 이벤트 (cevt)</a></li><li class="toc-ch"><a href="13-history.html"><span class="hn">13장</span> 이력 집계 (chist)</a></li><li class="toc-ch"><a href="14-asset-time.html"><span class="hn">14장</span> 시각과 시스템 정보</a></li><li class="toc-ch"><a href="15-app-framework.html"><span class="hn">15장</span> 응용 프로세스 (capp, temsapp.xml)</a></li></ol></li><li class="toc-part"><span>제4부 통신</span><ol><li class="toc-ch"><a href="16-modbus-master.html"><span class="hn">16장</span> Modbus 마스터 (amodm)</a></li><li class="toc-ch current"><a href="17-modbus-slave.html" aria-current="page"><span class="hn">17장</span> Modbus 슬레이브 (amods)</a><ol><li><a href="17-modbus-slave.html#ms-concept"><span class="hn">17.1</span> 개요</a></li><li><a href="17-modbus-slave.html#ms-conf"><span class="hn">17.2</span> amods.conf</a></li><li><a href="17-modbus-slave.html#ms-smapin"><span class="hn">17.3</span> 응답 맵 (smapin)</a></li><li><a href="17-modbus-slave.html#ms-control"><span class="hn">17.4</span> 상위 제어 받기 (smapout)</a></li><li><a href="17-modbus-slave.html#ms-value"><span class="hn">17.5</span> 값 형식과 순서</a></li><li><a href="17-modbus-slave.html#ms-log"><span class="hn">17.6</span> 로그 읽기</a></li><li><a href="17-modbus-slave.html#ms-example"><span class="hn">17.7</span> 설정 예</a></li></ol></li><li class="toc-ch"><a href="18-slave-service.html"><span class="hn">18장</span> 슬레이브 관리 (cslv, temsslave.xml)</a></li><li class="toc-ch"><a href="19-pcs.html"><span class="hn">19장</span> PCS 연계 (apcsr)</a></li><li class="toc-ch"><a href="20-other-io.html"><span class="hn">20장</span> HI 접속과 그 밖의 입출력 (chmi, aterm, aadvgpio)</a></li></ol></li><li class="toc-part"><span>제5부 데이터 처리</span><ol><li class="toc-ch"><a href="21-amass.html"><span class="hn">21장</span> 실시간 데이터 저장 (aamass)</a></li><li class="toc-ch"><a href="22-clean.html"><span class="hn">22장</span> 파일 정리 (aclean)</a></li><li class="toc-ch"><a href="23-simulator.html"><span class="hn">23장</span> 시뮬레이터 (asim)</a></li></ol></li><li class="toc-part"><span>제6부 이중화</span><ol><li class="toc-ch"><a href="24-duplex.html"><span class="hn">24장</span> 이중화 구성</a></li><li class="toc-ch"><a href="25-duplex-tools.html"><span class="hn">25장</span> 이중화 점검 도구</a></li></ol></li><li class="toc-part"><span>제7부 도구와 문제 해결</span><ol><li class="toc-ch"><a href="26-tools.html"><span class="hn">26장</span> 운영 도구</a></li><li class="toc-ch"><a href="27-remote.html"><span class="hn">27장</span> 여러 서버 운영 스크립트</a></li><li class="toc-ch"><a href="28-troubleshooting.html"><span class="hn">28장</span> 문제 해결</a></li></ol></li><li class="toc-part"><span>부록</span><ol><li class="toc-ch"><a href="a-config-keys.html"><span class="hn">부록 A</span> 설정 키 목록</a></li><li class="toc-ch"><a href="b-commands.html"><span class="hn">부록 B</span> 명령·도구 요약</a></li><li class="toc-ch"><a href="c-files.html"><span class="hn">부록 C</span> 디렉터리와 파일</a></li><li class="toc-ch"><a href="d-messages.html"><span class="hn">부록 D</span> 주요 로그 메시지</a></li><li class="toc-ch"><a href="e-glossary.html"><span class="hn">부록 E</span> 용어집</a></li></ol></li></ol>
+    </details>
+  </aside>
+  <article class="man-body">
+    <div class="man-top"><nav class="man-crumbs" aria-label="위치"><a href="../../">문서</a> <span aria-hidden="true">›</span> <a href="../../#user">사용자 매뉴얼</a> <span aria-hidden="true">›</span> <a href="./">tems</a> <span aria-hidden="true">›</span> <span>17장</span></nav><span class="man-tools"><span class="man-ver">tems v2.7.16 기준</span><span class="man-pdfpage">PDF 82쪽</span><a class="man-pdf" href="tems-user-manual-ko.pdf" download><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 19h16"/></svg>PDF 받기 <small>A4 · 143쪽 · 6.2MB</small></a></span></div>
+    <!-- pages: 12 -->
+<h1 id="ch-17"><span class="hn">17장</span> Modbus 슬레이브 (amods)<a class="hlink" href="#ch-17" aria-label="이 제목의 링크">#</a></h1>
+<h2 id="ms-concept"><span class="hn">17.1</span> 개요<a class="hlink" href="#ms-concept" aria-label="이 제목의 링크">#</a></h2>
+<p><code>amods</code> 는 tems 를 <strong>Modbus 슬레이브(서버)</strong> 로 보이게 합니다. 상위 시스템(PMS, SCADA, 전력거래 단말 …)이 마스터로 붙어 tems 의 값을 읽고 제어를 씁니다.</p>
+<div class="hl"><pre><span></span>상위 PMS (마스터) --읽기 0x03/0x04/0x01--&gt; amods --&gt; smapin 의 대응 --&gt; drepo, algo, sod ... 의 값
+                  --쓰기 0x06/0x10/0x05/0x0F--&gt; amods --&gt; smapout 의 대응 --&gt; 응용 (control_appid)
+</pre></div>
+
+<table>
+<thead>
+<tr>
+<th>무엇</th>
+<th>어디서 정함</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>띄울지, copyno</td>
+<td><code>temsslave.xml</code> (<a href="18-slave-service.html#sl-xml">18장</a>)</td>
+</tr>
+<tr>
+<td>상위에 보일 주소와 값</td>
+<td><code>temsslavemap.xml</code> (이 장)</td>
+</tr>
+<tr>
+<td>포트, 장치 번호, 바이트 순서, 제어 전달</td>
+<td><code>amods.conf</code> (이 장)</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>마스터 여러 대가 동시에 TCP 로 붙을 수 있습니다. 접속마다 따로 처리합니다.</li>
+<li>받는 기능 코드: <code>0x01</code>, <code>0x03</code>, <code>0x04</code>, <code>0x05</code>, <code>0x06</code>, <code>0x0F</code>, <code>0x10</code>. 그 밖의 코드에는 예외 1 로 답합니다.</li>
+</ul>
+<h2 id="ms-conf"><span class="hn">17.2</span> amods.conf<a class="hlink" href="#ms-conf" aria-label="이 제목의 링크">#</a></h2>
+<table>
+<thead>
+<tr>
+<th>이름</th>
+<th>기본</th>
+<th>설명</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>devid</code></td>
+<td></td>
+<td>이름 (로그·이벤트용)</td>
+</tr>
+<tr>
+<td><code>slave_id</code></td>
+<td>1</td>
+<td>이 슬레이브의 장치 번호. 요청의 장치 번호가 이것이나 0 일 때만 답함</td>
+</tr>
+<tr>
+<td><code>control_appid</code></td>
+<td></td>
+<td>받은 제어를 넘길 응용의 <code>appid</code> (<a href="#ms-control">상위 제어 받기</a>)</td>
+</tr>
+<tr>
+<td><code>opt_wordswap</code>, <code>opt_byteswap</code></td>
+<td>false</td>
+<td>4바이트 이상 값의 순서 (<a href="16-modbus-master.html#mm-swap">16장</a>과 같음)</td>
+</tr>
+<tr>
+<td><code>commtype</code></td>
+<td></td>
+<td><code>tcp</code> 또는 <code>serial</code></td>
+</tr>
+<tr>
+<td><code>tcp_slave_portno</code></td>
+<td>502</td>
+<td>마스터의 접속을 받을 포트</td>
+</tr>
+<tr>
+<td><code>tcp_xmit_timeoutmsec</code></td>
+<td>200</td>
+<td>송수신 제한 시간(ms)</td>
+</tr>
+<tr>
+<td><code>serial_comport</code>, <code>serial_baudrate</code>, <code>serial_databit</code>, <code>serial_stopbit</code>, <code>serial_parity</code>, <code>serial_xmit_timeoutmsec</code></td>
+<td></td>
+<td>RTU. 뜻과 기본값은 <a href="16-modbus-master.html#mm-conf">16장</a>과 같음</td>
+</tr>
+</tbody>
+</table>
+<div class="admonition note">
+<p class="admonition-title">502 포트와 권한</p>
+<p>1024 보다 작은 포트를 열려면 권한이 필요합니다. <code>amods</code> 는 setuid 로 설치된 <code>temscslv</code> 의 권한을 물려받아 502 를 엽니다(<a href="02-install.html#in-setuid">권한과 setuid</a>). 배포로 실행 파일을 바꾸면 setuid 가 풀리므로 다시 설정합니다. 로그에 <code>Fail to listen socket</code> 이 나오면 이 권한과, 다른 프로그램이 같은 포트를 쓰는지 봅니다.</p>
+</div>
+<h2 id="ms-smapin"><span class="hn">17.3</span> 응답 맵 (smapin)<a class="hlink" href="#ms-smapin" aria-label="이 제목의 링크">#</a></h2>
+<p>상위가 <strong>읽는</strong> 값은 <code>temsslavemap.xml</code> 의 <code>&lt;smapin&gt;</code> 에 적습니다. <strong><code>pointno</code> 가 곧 주소</strong>입니다: Modbus 주소(0 부터) = <code>pointno - 1</code>.</p>
+<div class="hl"><pre><span></span><span class="cp">&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;</span>
+<span class="nt">&lt;ns_config&gt;</span>
+<span class="nt">&lt;smapin&gt;</span>
+<span class="nt">&lt;map</span> <span class="na">pointno=</span><span class="s">&quot;1&quot;</span>  <span class="na">eventactive=</span><span class="s">&quot;&quot;</span> <span class="na">datatype=</span><span class="s">&quot;AI&quot;</span> <span class="na">tpoolid=</span><span class="s">&quot;drepo&quot;</span> <span class="na">datapno=</span><span class="s">&quot;100&quot;</span> <span class="na">fieldname=</span><span class="s">&quot;value&quot;</span> <span class="na">length=</span><span class="s">&quot;2&quot;</span> <span class="na">valuetype=</span><span class="s">&quot;int&quot;</span>   <span class="na">unit=</span><span class="s">&quot;V&quot;</span>  <span class="na">scale=</span><span class="s">&quot;1&quot;</span>     <span class="na">min=</span><span class="s">&quot;&quot;</span> <span class="na">max=</span><span class="s">&quot;&quot;</span> <span class="na">description=</span><span class="s">&quot;PCS1 Vbatt (0.1V)&quot;</span> <span class="nt">/&gt;</span>
+<span class="nt">&lt;map</span> <span class="na">pointno=</span><span class="s">&quot;2&quot;</span>  <span class="na">eventactive=</span><span class="s">&quot;&quot;</span> <span class="na">datatype=</span><span class="s">&quot;AI&quot;</span> <span class="na">tpoolid=</span><span class="s">&quot;drepo&quot;</span> <span class="na">datapno=</span><span class="s">&quot;101&quot;</span> <span class="na">fieldname=</span><span class="s">&quot;value&quot;</span> <span class="na">length=</span><span class="s">&quot;4&quot;</span> <span class="na">valuetype=</span><span class="s">&quot;float&quot;</span> <span class="na">unit=</span><span class="s">&quot;kW&quot;</span> <span class="na">scale=</span><span class="s">&quot;0.001&quot;</span> <span class="na">min=</span><span class="s">&quot;&quot;</span> <span class="na">max=</span><span class="s">&quot;&quot;</span> <span class="na">description=</span><span class="s">&quot;PCS1 P&quot;</span> <span class="nt">/&gt;</span>
+<span class="nt">&lt;map</span> <span class="na">pointno=</span><span class="s">&quot;4&quot;</span>  <span class="na">eventactive=</span><span class="s">&quot;&quot;</span> <span class="na">datatype=</span><span class="s">&quot;AI&quot;</span> <span class="na">tpoolid=</span><span class="s">&quot;algo&quot;</span>  <span class="na">datapno=</span><span class="s">&quot;151&quot;</span> <span class="na">fieldname=</span><span class="s">&quot;value&quot;</span> <span class="na">length=</span><span class="s">&quot;2&quot;</span> <span class="na">valuetype=</span><span class="s">&quot;uint&quot;</span>  <span class="na">unit=</span><span class="s">&quot;%&quot;</span>  <span class="na">scale=</span><span class="s">&quot;10&quot;</span>    <span class="na">min=</span><span class="s">&quot;&quot;</span> <span class="na">max=</span><span class="s">&quot;&quot;</span> <span class="na">description=</span><span class="s">&quot;SOC (0.1%)&quot;</span> <span class="nt">/&gt;</span>
+<span class="nt">&lt;map</span> <span class="na">pointno=</span><span class="s">&quot;5&quot;</span>  <span class="na">eventactive=</span><span class="s">&quot;&quot;</span> <span class="na">datatype=</span><span class="s">&quot;DI&quot;</span> <span class="na">tpoolid=</span><span class="s">&quot;sod&quot;</span>   <span class="na">datapno=</span><span class="s">&quot;21&quot;</span>  <span class="na">fieldname=</span><span class="s">&quot;sts.runflag&quot;</span> <span class="na">length=</span><span class="s">&quot;2&quot;</span> <span class="na">valuetype=</span><span class="s">&quot;uint&quot;</span> <span class="na">unit=</span><span class="s">&quot;&quot;</span> <span class="na">scale=</span><span class="s">&quot;&quot;</span> <span class="na">min=</span><span class="s">&quot;&quot;</span> <span class="na">max=</span><span class="s">&quot;&quot;</span> <span class="na">description=</span><span class="s">&quot;PCS1 comm&quot;</span> <span class="nt">/&gt;</span>
+<span class="nt">&lt;map</span> <span class="na">pointno=</span><span class="s">&quot;6&quot;</span>  <span class="na">eventactive=</span><span class="s">&quot;&quot;</span> <span class="na">datatype=</span><span class="s">&quot;DI&quot;</span> <span class="na">tpoolid=</span><span class="s">&quot;coilin&quot;</span> <span class="na">datapno=</span><span class="s">&quot;1&quot;</span> <span class="na">fieldname=</span><span class="s">&quot;value&quot;</span> <span class="na">length=</span><span class="s">&quot;2&quot;</span> <span class="na">valuetype=</span><span class="s">&quot;uint&quot;</span> <span class="na">unit=</span><span class="s">&quot;&quot;</span> <span class="na">scale=</span><span class="s">&quot;&quot;</span> <span class="na">min=</span><span class="s">&quot;&quot;</span> <span class="na">max=</span><span class="s">&quot;&quot;</span> <span class="na">description=</span><span class="s">&quot;PCS1 status bits&quot;</span> <span class="nt">/&gt;</span>
+<span class="nt">&lt;/smapin&gt;</span>
+<span class="nt">&lt;/ns_config&gt;</span>
+</pre></div>
+
+<table>
+<thead>
+<tr>
+<th>속성</th>
+<th>뜻</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>pointno</code></td>
+<td>레지스터 번호. 주소 = <code>pointno - 1</code>. 4바이트 값은 두 칸을 차지하므로 다음 줄은 <code>pointno + 2</code></td>
+</tr>
+<tr>
+<td><code>tpoolid</code>, <code>datapno</code></td>
+<td>가져올 풀과 포인트 (<code>drepo</code>, <code>algo</code>, <code>sod</code>, <code>ops</code>, <code>coilin</code> …)</td>
+</tr>
+<tr>
+<td><code>fieldname</code></td>
+<td>가져올 항목. <code>drepo</code>/<code>algo</code> 는 <code>value</code> 또는 <code>flag</code>, <code>sod</code> 는 <code>sts.runflag</code> (1 online, 0 offline) 등</td>
+</tr>
+<tr>
+<td><code>length</code>, <code>valuetype</code></td>
+<td>상위에 보낼 형식 (<a href="16-modbus-master.html#mm-value">16장</a>)</td>
+</tr>
+<tr>
+<td><code>scale</code></td>
+<td>보낼 값에 곱할 값 (아래 <a href="#ms-scale">배율 계산</a>)</td>
+</tr>
+<tr>
+<td><code>datatype</code>, <code>unit</code>, <code>min</code>, <code>max</code>, <code>description</code></td>
+<td>설명 (표시용)</td>
+</tr>
+</tbody>
+</table>
+<h3 id="ms-scale"><span class="hn">17.3.1</span> 배율 계산<a class="hlink" href="#ms-scale" aria-label="이 제목의 링크">#</a></h3>
+<p>보낼 값은 가져온 값의 종류에 따라 다르게 계산합니다.</p>
+<table>
+<thead>
+<tr>
+<th>가져오는 값</th>
+<th>보낼 값</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>drepo</code> 의 <code>value</code> 이고 그 포인트가 데이터 맵에 있음</td>
+<td><strong>장비에서 읽은 원래 값</strong> × smapin <code>scale</code></td>
+</tr>
+<tr>
+<td>그 밖의 값 (<code>algo</code>, 데이터 맵에 없는 <code>drepo</code>, <code>sod</code> …)</td>
+<td>풀의 값 × smapin <code>scale</code></td>
+</tr>
+</tbody>
+</table>
+<p><code>drepo</code> 계측값은 데이터 맵의 <code>scale</code> 을 되돌린 값(장비의 원래 값)에서 시작한다는 점에 주의합니다. 예를 들어 장비가 0.1 V 단위로 주는 전압(원래 값 3805)을 맵에서 <code>scale="0.1"</code> 로 380.5 V 로 쓰고 있다면, 상위에 0.1 V 단위로 그대로 보낼 때 smapin <code>scale</code> 은 1, V 단위 실수(<code>float</code>)로 보낼 때는 0.1 입니다.</p>
+<ul>
+<li>주소 사이의 빈칸(설정하지 않은 <code>pointno</code>)을 읽으면, 그 앞까지만 응답합니다. 상위가 읽는 구간은 빈칸 없이 채웁니다.</li>
+<li>값이 형식의 범위를 넘으면 끝값으로 보냅니다(예: <code>uint</code> 에 -5 → 0). 음수가 있는 값은 <code>int</code> 로 둡니다.</li>
+<li><code>0x03</code> 과 <code>0x04</code> 는 같은 표를 읽습니다.</li>
+<li><code>0x01</code>(코일 읽기)은 레지스터 표를 비트로 보여 줍니다: 코일 N = 레지스터 <code>N / 16</code> 의 비트 <code>N % 16</code>.</li>
+</ul>
+<h3 id="s-17-3-2"><span class="hn">17.3.2</span> 비트 묶기 (coilin)<a class="hlink" href="#s-17-3-2" aria-label="이 제목의 링크">#</a></h3>
+<p>여러 상태 포인트(0/1)를 레지스터 하나의 비트로 묶어 보낼 때 <code>&lt;coilin&gt;</code> 을 씁니다. <code>smapin</code> 에서 <code>tpoolid="coilin" datapno="K"</code> 로 가리키면, <code>addressno="K"</code> 인 <code>coilin</code> 줄들이 비트로 모입니다.</p>
+<div class="hl"><pre><span></span><span class="nt">&lt;coilin&gt;</span>
+<span class="nt">&lt;map</span> <span class="na">pointno=</span><span class="s">&quot;1&quot;</span> <span class="na">addressno=</span><span class="s">&quot;1&quot;</span> <span class="na">startbit=</span><span class="s">&quot;0&quot;</span> <span class="na">length=</span><span class="s">&quot;1&quot;</span> <span class="na">tpoolid=</span><span class="s">&quot;drepo&quot;</span> <span class="na">datapno=</span><span class="s">&quot;110&quot;</span> <span class="na">description=</span><span class="s">&quot;PCS1 ready&quot;</span> <span class="nt">/&gt;</span>
+<span class="nt">&lt;map</span> <span class="na">pointno=</span><span class="s">&quot;2&quot;</span> <span class="na">addressno=</span><span class="s">&quot;1&quot;</span> <span class="na">startbit=</span><span class="s">&quot;1&quot;</span> <span class="na">length=</span><span class="s">&quot;1&quot;</span> <span class="na">tpoolid=</span><span class="s">&quot;drepo&quot;</span> <span class="na">datapno=</span><span class="s">&quot;111&quot;</span> <span class="na">description=</span><span class="s">&quot;PCS1 running&quot;</span> <span class="nt">/&gt;</span>
+<span class="nt">&lt;map</span> <span class="na">pointno=</span><span class="s">&quot;3&quot;</span> <span class="na">addressno=</span><span class="s">&quot;1&quot;</span> <span class="na">startbit=</span><span class="s">&quot;6&quot;</span> <span class="na">length=</span><span class="s">&quot;1&quot;</span> <span class="na">tpoolid=</span><span class="s">&quot;drepo&quot;</span> <span class="na">datapno=</span><span class="s">&quot;112&quot;</span> <span class="na">description=</span><span class="s">&quot;PCS1 trip&quot;</span> <span class="nt">/&gt;</span>
+<span class="nt">&lt;/coilin&gt;</span>
+</pre></div>
+
+<table>
+<thead>
+<tr>
+<th>속성</th>
+<th>뜻</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>pointno</code></td>
+<td>coilin 줄 번호 (겹치지 않게)</td>
+</tr>
+<tr>
+<td><code>addressno</code></td>
+<td>묶음 번호 (<code>smapin</code> 의 <code>datapno</code>)</td>
+</tr>
+<tr>
+<td><code>startbit</code>, <code>length</code></td>
+<td>넣을 비트 위치와 비트 수</td>
+</tr>
+<tr>
+<td><code>tpoolid</code>, <code>datapno</code></td>
+<td>비트 값을 가져올 포인트</td>
+</tr>
+</tbody>
+</table>
+<h2 id="ms-control"><span class="hn">17.4</span> 상위 제어 받기 (smapout)<a class="hlink" href="#ms-control" aria-label="이 제목의 링크">#</a></h2>
+<p>상위가 <strong>쓰는</strong> 주소는 <code>&lt;smapout&gt;</code> 에 적습니다. 주소 = <code>pointno - 1</code> 은 같습니다. <code>smapin</code> 과 <code>smapout</code> 은 따로이므로 같은 주소를 읽기용과 쓰기용으로 다르게 정할 수 있습니다.</p>
+<div class="hl"><pre><span></span><span class="nt">&lt;smapout&gt;</span>
+<span class="nt">&lt;map</span> <span class="na">pointno=</span><span class="s">&quot;101&quot;</span> <span class="na">eventactive=</span><span class="s">&quot;true&quot;</span> <span class="na">eventview=</span><span class="s">&quot;0&quot;</span> <span class="na">datatype=</span><span class="s">&quot;DO&quot;</span> <span class="na">indexno=</span><span class="s">&quot;1001&quot;</span> <span class="na">length=</span><span class="s">&quot;2&quot;</span> <span class="na">valuetype=</span><span class="s">&quot;uint&quot;</span> <span class="na">unit=</span><span class="s">&quot;&quot;</span>   <span class="na">scale=</span><span class="s">&quot;&quot;</span>    <span class="na">min=</span><span class="s">&quot;0&quot;</span>    <span class="na">max=</span><span class="s">&quot;1&quot;</span>    <span class="na">description=</span><span class="s">&quot;ESS run/stop&quot;</span> <span class="nt">/&gt;</span>
+<span class="nt">&lt;map</span> <span class="na">pointno=</span><span class="s">&quot;102&quot;</span> <span class="na">eventactive=</span><span class="s">&quot;true&quot;</span> <span class="na">eventview=</span><span class="s">&quot;0&quot;</span> <span class="na">datatype=</span><span class="s">&quot;AO&quot;</span> <span class="na">indexno=</span><span class="s">&quot;1002&quot;</span> <span class="na">length=</span><span class="s">&quot;2&quot;</span> <span class="na">valuetype=</span><span class="s">&quot;int&quot;</span>  <span class="na">unit=</span><span class="s">&quot;kW&quot;</span> <span class="na">scale=</span><span class="s">&quot;0.1&quot;</span> <span class="na">min=</span><span class="s">&quot;-5000&quot;</span> <span class="na">max=</span><span class="s">&quot;5000&quot;</span> <span class="na">description=</span><span class="s">&quot;P command (0.1kW)&quot;</span> <span class="nt">/&gt;</span>
+<span class="nt">&lt;/smapout&gt;</span>
+</pre></div>
+
+<table>
+<thead>
+<tr>
+<th>속성</th>
+<th>뜻</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>pointno</code></td>
+<td>레지스터(코일) 번호. 주소 = <code>pointno - 1</code>. 최대 1,000</td>
+</tr>
+<tr>
+<td><code>indexno</code></td>
+<td>응용에 넘길 <strong>제어 번호</strong>. 번호의 뜻은 응용이 정함</td>
+</tr>
+<tr>
+<td><code>length</code>, <code>valuetype</code></td>
+<td>상위가 보내는 형식</td>
+</tr>
+<tr>
+<td><code>scale</code></td>
+<td><strong>제어 값 = 받은 값 × scale</strong>. 0.1 kW 단위 정수를 kW 로 바꾸려면 0.1</td>
+</tr>
+<tr>
+<td><code>eventactive</code>, <code>eventview</code></td>
+<td>받은 제어를 이벤트로 남길지, 등급</td>
+</tr>
+</tbody>
+</table>
+<p>받은 제어는 <code>amods.conf</code> 의 <code>control_appid</code> 로 정한 <strong>응용</strong>에 넘어갑니다. 응용이 제어 번호를 보고 판단해(운전 조건, 한계값 확인) 장비에 제어합니다(<a href="15-app-framework.html">15장</a>).</p>
+<div class="admonition warning">
+<p class="admonition-title">control_appid 를 꼭 적습니다</p>
+<p>상위 제어를 받는 현장은 반드시 응용의 <code>appid</code> 를 적습니다. <code>control_appid</code> 가 비어 있거나 <code>temsapp.xml</code> 에 없는 이름이면 제어를 넘기지 않고 예외 <code>0x19</code> 로 답합니다.</p>
+<p>v2.7.15 는 <code>control_appid</code> 가 비어 있으면 제어를 <code>cdev</code> 에 보냈는데, <code>cdev</code> 는 이 제어를 처리하지 않습니다. 그래서 마스터는 정상 응답을 받는데 아무 일도 일어나지 않았습니다.</p>
+</div>
+<p>쓰기 요청의 검사는 <strong>모두 통과해야</strong> 제어를 넘깁니다. 하나라도 틀리면 아무것도 넘기지 않고 예외로 답합니다.</p>
+<table>
+<thead>
+<tr>
+<th>상황</th>
+<th>예외</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>수량이 0 이거나 123 을 넘음, byte count 가 맞지 않음</td>
+<td><code>0x03</code></td>
+</tr>
+<tr>
+<td>설정되지 않은 주소, 포인트의 중간부터 쓰기, 포인트가 요청 끝을 넘음</td>
+<td><code>0x02</code></td>
+</tr>
+<tr>
+<td>값을 형식으로 바꿀 수 없음, 형식의 범위를 넘음</td>
+<td><code>0x03</code></td>
+</tr>
+<tr>
+<td>응용에 넘기지 못함 (<code>control_appid</code> 가 비었거나 틀림, 응용이 없음)</td>
+<td><code>0x19</code></td>
+</tr>
+<tr>
+<td>지원하지 않는 기능 코드</td>
+<td><code>0x01</code></td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><code>0x05</code>/<code>0x0F</code>(코일 쓰기)는 코일 N 을 <code>smapout</code> 의 <code>pointno = N + 1</code> 로 봅니다. 코일 값 0/1 을 그대로(배율 없이) 넘깁니다.</li>
+<li><code>0x06</code> 은 <code>length="2"</code> 인 포인트만 쓸 수 있습니다.</li>
+</ul>
+<h2 id="ms-value"><span class="hn">17.5</span> 값 형식과 순서<a class="hlink" href="#ms-value" aria-label="이 제목의 링크">#</a></h2>
+<p>값 형식과 바이트 순서는 <code>amodm</code> 과 같습니다(<a href="16-modbus-master.html#mm-value">16장</a>). 상위 시스템이 쓰는 표기(ABCD, CDAB …)를 받아 <code>opt_wordswap</code>·<code>opt_byteswap</code> 를 정합니다. 한 <code>amods</code> 의 모든 값에 같은 순서가 적용되므로, 순서가 다른 상위 시스템이 둘이면 <code>amods</code> 를 둘 띄웁니다.</p>
+<h2 id="ms-log"><span class="hn">17.6</span> 로그 읽기<a class="hlink" href="#ms-log" aria-label="이 제목의 링크">#</a></h2>
+<p>로그는 <code>log/temsamods_&lt;copyno&gt;.log</code> 입니다.</p>
+<table>
+<thead>
+<tr>
+<th>문구</th>
+<th>뜻</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>accepted from [192.168.10.5]</code></td>
+<td>마스터가 접속함</td>
+</tr>
+<tr>
+<td><code>received slaveid(2) is not matched with send's(1)</code></td>
+<td>장치 번호가 다른 요청 (답하지 않음)</td>
+</tr>
+<tr>
+<td><code>received unsupported fc (0x02) from modbus_master.</code></td>
+<td>지원하지 않는 기능 코드</td>
+</tr>
+<tr>
+<td><code>requested address range(…) is out of smapout range …</code></td>
+<td>쓰기 주소가 범위 밖</td>
+</tr>
+<tr>
+<td><code>pno(…) is not defined in tpool_smapout …</code></td>
+<td>설정하지 않은 주소에 쓰기</td>
+</tr>
+<tr>
+<td><code>control_appid is not defined in the config. can't pass N control(s).</code></td>
+<td><code>control_appid</code> 가 비어 있음. 예외 <code>0x19</code> 로 답함</td>
+</tr>
+<tr>
+<td><code>appid(…) for control is found in tpool.app …</code></td>
+<td>제어를 응용에 넘김</td>
+</tr>
+<tr>
+<td><code>Fail to listen socket</code></td>
+<td>포트를 열 수 없음</td>
+</tr>
+</tbody>
+</table>
+<h2 id="ms-example"><span class="hn">17.7</span> 설정 예<a class="hlink" href="#ms-example" aria-label="이 제목의 링크">#</a></h2>
+<p>상위 PMS 가 <code>192.168.10.5</code> 에서 Modbus TCP 로 붙어, 주소 0 ~ 9 를 <code>0x03</code> 으로 읽고 주소 100 ~ 101 에 제어를 쓰는 예입니다. 상위의 바이트 순서는 CDAB 입니다.</p>
+<p><code>cfg/amods.conf</code> :</p>
+<div class="hl"><pre><span></span><span class="na">log_level</span><span class="o">=</span><span class="s">err</span><span class="w"></span>
+<span class="na">log_basedir</span><span class="o">=</span><span class="s">log</span><span class="w"></span>
+<span class="na">log_mode</span><span class="o">=</span><span class="s">unify</span><span class="w"></span>
+
+<span class="na">devid</span><span class="o">=</span><span class="s">PMS</span><span class="w"></span>
+<span class="na">slave_id</span><span class="o">=</span><span class="s">1</span><span class="w"></span>
+<span class="na">control_appid</span><span class="o">=</span><span class="s">essctrl</span><span class="w"></span>
+<span class="na">opt_wordswap</span><span class="o">=</span><span class="s">true</span><span class="w"></span>
+<span class="na">opt_byteswap</span><span class="o">=</span><span class="s">false</span><span class="w"></span>
+
+<span class="na">commtype</span><span class="o">=</span><span class="s">tcp</span><span class="w"></span>
+<span class="na">tcp_slave_portno</span><span class="o">=</span><span class="s">502</span><span class="w"></span>
+<span class="na">tcp_xmit_timeoutmsec</span><span class="o">=</span><span class="s">500</span><span class="w"></span>
+</pre></div>
+
+<p><code>cfg/temsslavemap.xml</code> :</p>
+<div class="hl"><pre><span></span><span class="cp">&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;</span>
+<span class="nt">&lt;ns_config&gt;</span>
+<span class="nt">&lt;smapin&gt;</span>
+<span class="nt">&lt;map</span> <span class="na">pointno=</span><span class="s">&quot;1&quot;</span>  <span class="na">datatype=</span><span class="s">&quot;AI&quot;</span> <span class="na">tpoolid=</span><span class="s">&quot;drepo&quot;</span> <span class="na">datapno=</span><span class="s">&quot;100&quot;</span> <span class="na">fieldname=</span><span class="s">&quot;value&quot;</span> <span class="na">length=</span><span class="s">&quot;2&quot;</span> <span class="na">valuetype=</span><span class="s">&quot;int&quot;</span>   <span class="na">scale=</span><span class="s">&quot;1&quot;</span>     <span class="na">description=</span><span class="s">&quot;PCS1 Vbatt 0.1V&quot;</span> <span class="nt">/&gt;</span>
+<span class="nt">&lt;map</span> <span class="na">pointno=</span><span class="s">&quot;2&quot;</span>  <span class="na">datatype=</span><span class="s">&quot;AI&quot;</span> <span class="na">tpoolid=</span><span class="s">&quot;drepo&quot;</span> <span class="na">datapno=</span><span class="s">&quot;101&quot;</span> <span class="na">fieldname=</span><span class="s">&quot;value&quot;</span> <span class="na">length=</span><span class="s">&quot;4&quot;</span> <span class="na">valuetype=</span><span class="s">&quot;float&quot;</span> <span class="na">scale=</span><span class="s">&quot;0.001&quot;</span> <span class="na">description=</span><span class="s">&quot;PCS1 P kW&quot;</span> <span class="nt">/&gt;</span>
+<span class="nt">&lt;map</span> <span class="na">pointno=</span><span class="s">&quot;4&quot;</span>  <span class="na">datatype=</span><span class="s">&quot;AI&quot;</span> <span class="na">tpoolid=</span><span class="s">&quot;algo&quot;</span>  <span class="na">datapno=</span><span class="s">&quot;151&quot;</span> <span class="na">fieldname=</span><span class="s">&quot;value&quot;</span> <span class="na">length=</span><span class="s">&quot;2&quot;</span> <span class="na">valuetype=</span><span class="s">&quot;uint&quot;</span>  <span class="na">scale=</span><span class="s">&quot;10&quot;</span> <span class="na">description=</span><span class="s">&quot;SOC x10&quot;</span> <span class="nt">/&gt;</span>
+<span class="nt">&lt;map</span> <span class="na">pointno=</span><span class="s">&quot;5&quot;</span>  <span class="na">datatype=</span><span class="s">&quot;DI&quot;</span> <span class="na">tpoolid=</span><span class="s">&quot;sod&quot;</span>   <span class="na">datapno=</span><span class="s">&quot;21&quot;</span>  <span class="na">fieldname=</span><span class="s">&quot;sts.runflag&quot;</span> <span class="na">length=</span><span class="s">&quot;2&quot;</span> <span class="na">valuetype=</span><span class="s">&quot;uint&quot;</span> <span class="na">scale=</span><span class="s">&quot;&quot;</span> <span class="na">description=</span><span class="s">&quot;PCS1 comm&quot;</span> <span class="nt">/&gt;</span>
+<span class="nt">&lt;map</span> <span class="na">pointno=</span><span class="s">&quot;6&quot;</span>  <span class="na">datatype=</span><span class="s">&quot;DI&quot;</span> <span class="na">tpoolid=</span><span class="s">&quot;coilin&quot;</span> <span class="na">datapno=</span><span class="s">&quot;1&quot;</span>  <span class="na">fieldname=</span><span class="s">&quot;value&quot;</span> <span class="na">length=</span><span class="s">&quot;2&quot;</span> <span class="na">valuetype=</span><span class="s">&quot;uint&quot;</span> <span class="na">scale=</span><span class="s">&quot;&quot;</span> <span class="na">description=</span><span class="s">&quot;PCS1 bits&quot;</span> <span class="nt">/&gt;</span>
+<span class="nt">&lt;map</span> <span class="na">pointno=</span><span class="s">&quot;7&quot;</span>  <span class="na">datatype=</span><span class="s">&quot;AI&quot;</span> <span class="na">tpoolid=</span><span class="s">&quot;drepo&quot;</span> <span class="na">datapno=</span><span class="s">&quot;30001&quot;</span> <span class="na">fieldname=</span><span class="s">&quot;value&quot;</span> <span class="na">length=</span><span class="s">&quot;4&quot;</span> <span class="na">valuetype=</span><span class="s">&quot;float&quot;</span> <span class="na">scale=</span><span class="s">&quot;1&quot;</span> <span class="na">description=</span><span class="s">&quot;POI P kW&quot;</span> <span class="nt">/&gt;</span>
+<span class="nt">&lt;map</span> <span class="na">pointno=</span><span class="s">&quot;9&quot;</span>  <span class="na">datatype=</span><span class="s">&quot;AI&quot;</span> <span class="na">tpoolid=</span><span class="s">&quot;drepo&quot;</span> <span class="na">datapno=</span><span class="s">&quot;30002&quot;</span> <span class="na">fieldname=</span><span class="s">&quot;value&quot;</span> <span class="na">length=</span><span class="s">&quot;4&quot;</span> <span class="na">valuetype=</span><span class="s">&quot;float&quot;</span> <span class="na">scale=</span><span class="s">&quot;1&quot;</span> <span class="na">description=</span><span class="s">&quot;POI Q kvar&quot;</span> <span class="nt">/&gt;</span>
+<span class="nt">&lt;/smapin&gt;</span>
+<span class="nt">&lt;smapout&gt;</span>
+<span class="nt">&lt;map</span> <span class="na">pointno=</span><span class="s">&quot;101&quot;</span> <span class="na">eventactive=</span><span class="s">&quot;true&quot;</span> <span class="na">eventview=</span><span class="s">&quot;0&quot;</span> <span class="na">datatype=</span><span class="s">&quot;DO&quot;</span> <span class="na">indexno=</span><span class="s">&quot;1001&quot;</span> <span class="na">length=</span><span class="s">&quot;2&quot;</span> <span class="na">valuetype=</span><span class="s">&quot;uint&quot;</span> <span class="na">scale=</span><span class="s">&quot;&quot;</span>    <span class="na">min=</span><span class="s">&quot;0&quot;</span> <span class="na">max=</span><span class="s">&quot;1&quot;</span> <span class="na">description=</span><span class="s">&quot;ESS run/stop&quot;</span> <span class="nt">/&gt;</span>
+<span class="nt">&lt;map</span> <span class="na">pointno=</span><span class="s">&quot;102&quot;</span> <span class="na">eventactive=</span><span class="s">&quot;true&quot;</span> <span class="na">eventview=</span><span class="s">&quot;0&quot;</span> <span class="na">datatype=</span><span class="s">&quot;AO&quot;</span> <span class="na">indexno=</span><span class="s">&quot;1002&quot;</span> <span class="na">length=</span><span class="s">&quot;2&quot;</span> <span class="na">valuetype=</span><span class="s">&quot;int&quot;</span>  <span class="na">scale=</span><span class="s">&quot;0.1&quot;</span> <span class="na">min=</span><span class="s">&quot;-5000&quot;</span> <span class="na">max=</span><span class="s">&quot;5000&quot;</span> <span class="na">description=</span><span class="s">&quot;P command x10&quot;</span> <span class="nt">/&gt;</span>
+<span class="nt">&lt;/smapout&gt;</span>
+<span class="nt">&lt;coilin&gt;</span>
+<span class="nt">&lt;map</span> <span class="na">pointno=</span><span class="s">&quot;1&quot;</span> <span class="na">addressno=</span><span class="s">&quot;1&quot;</span> <span class="na">startbit=</span><span class="s">&quot;0&quot;</span> <span class="na">length=</span><span class="s">&quot;1&quot;</span> <span class="na">tpoolid=</span><span class="s">&quot;drepo&quot;</span> <span class="na">datapno=</span><span class="s">&quot;110&quot;</span> <span class="na">description=</span><span class="s">&quot;PCS1 ready&quot;</span> <span class="nt">/&gt;</span>
+<span class="nt">&lt;map</span> <span class="na">pointno=</span><span class="s">&quot;2&quot;</span> <span class="na">addressno=</span><span class="s">&quot;1&quot;</span> <span class="na">startbit=</span><span class="s">&quot;1&quot;</span> <span class="na">length=</span><span class="s">&quot;1&quot;</span> <span class="na">tpoolid=</span><span class="s">&quot;drepo&quot;</span> <span class="na">datapno=</span><span class="s">&quot;111&quot;</span> <span class="na">description=</span><span class="s">&quot;PCS1 running&quot;</span> <span class="nt">/&gt;</span>
+<span class="nt">&lt;map</span> <span class="na">pointno=</span><span class="s">&quot;3&quot;</span> <span class="na">addressno=</span><span class="s">&quot;1&quot;</span> <span class="na">startbit=</span><span class="s">&quot;6&quot;</span> <span class="na">length=</span><span class="s">&quot;1&quot;</span> <span class="na">tpoolid=</span><span class="s">&quot;drepo&quot;</span> <span class="na">datapno=</span><span class="s">&quot;112&quot;</span> <span class="na">description=</span><span class="s">&quot;PCS1 trip&quot;</span> <span class="nt">/&gt;</span>
+<span class="nt">&lt;/coilin&gt;</span>
+<span class="nt">&lt;/ns_config&gt;</span>
+</pre></div>
+
+<p>PCS1 의 전압(100)과 유효전력(101)은 <a href="11-devices.html#dv-add">11장의 예</a>처럼 장비가 0.1 V, W 단위로 주는 값입니다. 그래서 전압은 <code>scale="1"</code>(0.1 V 단위 그대로), 유효전력은 <code>scale="0.001"</code>(W → kW)입니다. 계량기 값(30001, 30002)은 데이터 맵에서 배율 없이 kW, kvar 로 읽는다고 봅니다.</p>
+<p>상위에 줄 <strong>주소표</strong>는 이 파일에서 만듭니다.</p>
+<table>
+<thead>
+<tr>
+<th>주소</th>
+<th>내용</th>
+<th>형식</th>
+<th>배율</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>PCS1 배터리 전압</td>
+<td>int16</td>
+<td>0.1 V</td>
+</tr>
+<tr>
+<td>1 ~ 2</td>
+<td>PCS1 유효전력</td>
+<td>float32, CDAB</td>
+<td>kW</td>
+</tr>
+<tr>
+<td>3</td>
+<td>SOC</td>
+<td>uint16</td>
+<td>0.1 %</td>
+</tr>
+<tr>
+<td>4</td>
+<td>PCS1 통신 (1 정상)</td>
+<td>uint16</td>
+<td></td>
+</tr>
+<tr>
+<td>5</td>
+<td>PCS1 상태 비트 (bit0 준비, bit1 운전, bit6 트립)</td>
+<td>uint16</td>
+<td></td>
+</tr>
+<tr>
+<td>6 ~ 7, 8 ~ 9</td>
+<td>POI 유효·무효전력</td>
+<td>float32, CDAB</td>
+<td>kW, kvar</td>
+</tr>
+<tr>
+<td>100 (쓰기)</td>
+<td>운전/정지</td>
+<td>uint16</td>
+<td>0/1</td>
+</tr>
+<tr>
+<td>101 (쓰기)</td>
+<td>유효전력 지령</td>
+<td>int16</td>
+<td>0.1 kW</td>
+</tr>
+</tbody>
+</table>
+<p>확인은 PC 의 Modbus 시험 도구를 마스터로 붙여 위 주소를 읽어 보고, <code>temstpool</code> 의 값과 비교합니다. 제어는 응용 로그에 제어 번호(1001, 1002)가 들어오는지 봅니다. 맵을 고친 뒤에는 <code>tems - reload_smap</code> 으로 반영합니다.</p>
+    <nav class="man-pager" aria-label="앞뒤 장"><a class="prev" href="16-modbus-master.html"><small>이전</small>16장 Modbus 마스터 (amodm)</a><a class="next" href="18-slave-service.html"><small>다음</small>18장 슬레이브 관리 (cslv, temsslave.xml)</a></nav>
+  </article>
+  <nav class="man-onpage" aria-label="이 장의 내용"><b>이 장의 내용</b><ol><li class="lv2"><a href="#ms-concept"><span class="hn">17.1</span> 개요</a></li><li class="lv2"><a href="#ms-conf"><span class="hn">17.2</span> amods.conf</a></li><li class="lv2"><a href="#ms-smapin"><span class="hn">17.3</span> 응답 맵 (smapin)</a></li><li class="lv3"><a href="#ms-scale"><span class="hn">17.3.1</span> 배율 계산</a></li><li class="lv3"><a href="#s-17-3-2"><span class="hn">17.3.2</span> 비트 묶기 (coilin)</a></li><li class="lv2"><a href="#ms-control"><span class="hn">17.4</span> 상위 제어 받기 (smapout)</a></li><li class="lv2"><a href="#ms-value"><span class="hn">17.5</span> 값 형식과 순서</a></li><li class="lv2"><a href="#ms-log"><span class="hn">17.6</span> 로그 읽기</a></li><li class="lv2"><a href="#ms-example"><span class="hn">17.7</span> 설정 예</a></li></ol></nav>
+</div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="top">
+      <div>
+        <a class="brand" href="../../../"><img src="../../../assets/logo.png" alt="bronto"></a>
+        <p>브론토는 에너지 설비 제어 엔진 tems, 원격 운영 도구 tOps, 배포·라이센스 플랫폼 tVault 를 개발합니다.</p>
+      </div>
+      <div>
+        <h4>제품</h4>
+        <ul>
+          <li><a href="../../../tems/">tems</a></li>
+          <li><a href="../../../tops/">tOps</a></li>
+          <li><a href="../../../tvault/">tVault</a></li>
+          <li><a href="../../../#together">함께 쓰기</a></li>
+          <li><a href="../../../trial/">tdoctor 무료 평가판</a></li>
+          <li><a href="../../">문서</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>문의</h4>
+        <ul>
+          <li><a href="../../../contact/">문의</a></li>
+          <li><a href="mailto:contact@bronto.co.kr">contact@bronto.co.kr</a></li>
+          <li><a href="../../../privacy/">개인정보 처리방침</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="bottom">
+      <span>© <span id="year">2026</span> 브론토 bronto. All rights reserved.</span>
+      <span>bronto.co.kr</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../../../assets/main.js"></script>
+</body>
+</html>

@@ -477,3 +477,46 @@ html:lang(ja) h1, html:lang(ja) h2, html:lang(ja) h3 { word-break: auto-phrase; 
 .trial-band.together .kicker { color: var(--brand-light); }
 .trial-band.together { background: radial-gradient(600px 300px at 100% 0, rgba(47, 120, 224, .28), transparent 60%), var(--navy-800); }
 @media (min-width: 860px) { .trial-band.together { grid-template-columns: 1fr; } }
+
+/* ---------- 문서 메뉴·매뉴얼 (2026-12-21) ---------- */
+/* 머리글 "문서": 누르면 사용자 매뉴얼 / 유지보수 매뉴얼 두 묶음과 제품 목록 */
+.nav-menu { position: relative; }
+.nav-menu summary {
+  list-style: none; cursor: pointer; display: flex; align-items: center; gap: 4px;
+  color: #c9d4e3; font-size: 15px; font-weight: 500; padding: 8px 14px; border-radius: 8px;
+}
+.nav-menu summary::-webkit-details-marker { display: none; }
+.nav-menu summary::after { content: ""; width: 6px; height: 6px; border: solid currentColor; border-width: 0 1.5px 1.5px 0; transform: rotate(45deg) translateY(-2px); margin-left: 4px; }
+.nav-menu summary:hover, .nav-menu[open] summary, .nav-menu[data-current] summary { color: #fff; background: rgba(255, 255, 255, .07); }
+.nav-menu .nav-panel {
+  position: absolute; left: 50%; transform: translateX(-50%); top: calc(100% + 6px); min-width: 360px;
+  background: var(--navy-900); border: 1px solid rgba(255, 255, 255, .12); border-radius: 12px;
+  padding: 10px; display: grid; grid-template-columns: 1fr 1fr; gap: 4px 10px; box-shadow: var(--shadow-br-dark);
+}
+.nav-menu .nav-group { display: flex; flex-direction: column; }
+.nav .nav-menu .nav-group a { padding: 7px 12px; font-size: 14px; }
+.nav .nav-menu a.nav-group-title { color: var(--brand-light); font-size: 13px; font-weight: 700; letter-spacing: .02em; }
+.nav .nav-menu a.nav-soon { color: #7f8da3; }
+.nav .nav-menu a.nav-soon small { font-size: 11px; margin-left: 4px; color: #66748a; }
+.nav .nav-menu a.nav-panel-all { grid-column: 1 / -1; font-size: 13px; padding: 8px 12px; border-top: 1px solid rgba(255, 255, 255, .08); border-radius: 0 0 8px 8px; }
+.nav .nav-menu a[aria-current="page"] { color: #fff; background: rgba(255, 255, 255, .07); }
+@media (min-width: 761px) and (max-width: 1000px) { .nav-menu summary { padding: 8px 9px; font-size: 14px; } }
+@media (max-width: 760px) {
+  .nav-menu summary { padding: 12px; }
+  .nav-menu .nav-panel { position: static; transform: none; min-width: 0; box-shadow: none; border: 0; background: none; padding: 0 0 0 12px; }
+}
+
+/* 문서 목록 페이지 */
+.doc-groups { display: grid; gap: 24px; }
+@media (min-width: 860px) { .doc-groups { grid-template-columns: 1fr 1fr; } }
+.doc-group h2 { font-size: 22px; }
+.doc-group > p { color: var(--ink-2); }
+.doc-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.doc-list li { display: flex; align-items: center; gap: 12px; padding: 14px 18px; border: 1px solid var(--line); border-radius: 12px; background: #fff; }
+.doc-list li > a:first-child { font-weight: 700; font-size: 17px; color: var(--brand-600); }
+.doc-list li .doc-desc { flex: 1; color: var(--ink-2); font-size: 14px; }
+.doc-list li .doc-pdf { font-size: 13px; font-weight: 600; color: var(--ink-2); border: 1px solid var(--line); border-radius: 8px; padding: 4px 10px; white-space: nowrap; }
+.doc-list li .doc-pdf:hover { border-color: var(--brand); color: var(--brand-600); }
+.doc-list li.soon > a:first-child { color: var(--ink-3); }
+.doc-note { margin-top: 32px; color: var(--ink-3); font-size: 14px; }
+.doc-note a { color: var(--brand-600); text-decoration: underline; }

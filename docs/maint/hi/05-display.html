@@ -1,0 +1,408 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>5장 화면 정의 바꾸기 - HI 유지보수 매뉴얼 | 브론토</title>
+<meta name="description" content="HI 유지보수 매뉴얼 5장 화면 정의 바꾸기">
+<meta property="og:title" content="5장 화면 정의 바꾸기 - HI 유지보수 매뉴얼">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.bronto.co.kr/docs/maint/hi/05-display.html">
+<meta property="og:site_name" content="브론토 bronto">
+<meta property="og:locale" content="ko_KR">
+<link rel="canonical" href="https://www.bronto.co.kr/docs/maint/hi/05-display.html">
+<meta name="theme-color" content="#0b1626">
+<link rel="icon" href="../../../favicon.ico" sizes="any">
+<link rel="icon" href="../../../assets/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<link rel="stylesheet" href="../../../assets/manual.css">
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../../../" aria-label="브론토 홈"><img src="../../../assets/logo.png" alt="bronto"></a>
+    <button class="menu-btn" aria-label="메뉴" aria-expanded="false" aria-controls="nav">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav class="nav" id="nav">
+      <a href="../../../tems/">tems</a>
+      <a href="../../../tops/">tOps</a>
+      <a href="../../../tvault/">tVault</a>
+      <a href="../../../#solutions">적용 분야</a>
+      <a href="../../../#together">함께 쓰기</a>
+      <details class="nav-menu" data-current>
+        <summary>문서</summary>
+        <div class="nav-panel">
+          <div class="nav-group">
+            <a class="nav-group-title" href="../../#user">사용자 매뉴얼</a>
+            <a href="../../user/tems/">tems</a>
+            <a class="nav-soon" href="../../user/tops/">tOps <small>준비 중</small></a>
+            <a class="nav-soon" href="../../user/tvault/">tVault <small>준비 중</small></a>
+            <a class="nav-soon" href="../../user/hi/">HI <small>준비 중</small></a>
+          </div>
+          <div class="nav-group">
+            <a class="nav-group-title" href="../../#maint">유지보수 매뉴얼</a>
+            <a class="nav-soon" href="../tems/">tems <small>준비 중</small></a>
+            <a class="nav-soon" href="../tops/">tOps <small>준비 중</small></a>
+            <a class="nav-soon" href="../tvault/">tVault <small>준비 중</small></a>
+            <a href="./" aria-current="page">HI</a>
+          </div>
+          <a class="nav-panel-all" href="../../">전체 문서 보기</a>
+        </div>
+      </details>
+      <a class="nav-trial" href="../../../trial/">무료 평가판</a>
+      <a href="../../../contact/">문의</a>
+      
+<details class="lang-menu">
+        <summary><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg><span>한국어</span></summary>
+        <div class="lang-list"><a href="../../" hreflang="ko" lang="ko" data-lang="ko" aria-current="true">한국어</a><a href="../../../en/docs/" hreflang="en" lang="en" data-lang="en">English</a><a href="../../../ja/docs/" hreflang="ja" lang="ja" data-lang="ja">日本語</a><a href="../../../zh/docs/" hreflang="zh-CN" lang="zh-CN" data-lang="zh">简体中文</a></div>
+      </details>
+
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="man">
+<div class="wrap man-layout">
+  <aside class="man-side">
+    <details class="man-side-box" open>
+      <summary><a href="./">HI 유지보수 매뉴얼</a></summary>
+      <ol class="man-toc"><li class="toc-part"><ol><li class="toc-ch"><a href="00-preface.html"><span class="hn"></span> 이 매뉴얼에 대하여</a></li></ol></li><li class="toc-part"><ol><li class="toc-ch"><a href="01-overview.html"><span class="hn">1장</span> HI 개요</a></li><li class="toc-ch"><a href="02-install.html"><span class="hn">2장</span> 설치와 업데이트</a></li><li class="toc-ch"><a href="03-config.html"><span class="hn">3장</span> 설정</a></li><li class="toc-ch"><a href="04-operation.html"><span class="hn">4장</span> 운영과 정기 점검</a></li><li class="toc-ch current"><a href="05-display.html" aria-current="page"><span class="hn">5장</span> 화면 정의 바꾸기</a><ol><li><a href="05-display.html#hi-xml-structure"><span class="hn">5.1</span> 파일의 위치와 구조</a></li><li><a href="05-display.html#hi-xml-cycle"><span class="hn">5.2</span> 고치고 반영하는 순서</a></li><li><a href="05-display.html#hi-xml-rules"><span class="hn">5.3</span> 꼭 지킬 여섯 가지</a></li><li><a href="05-display.html#hi-xml-examples"><span class="hn">5.4</span> 자주 하는 수정</a></li><li><a href="05-display.html#hi-xml-trouble"><span class="hn">5.5</span> 화면 정의 문제와 로그</a></li></ol></li><li class="toc-ch"><a href="06-troubleshooting.html"><span class="hn">6장</span> 장애 대처</a></li></ol></li><li class="toc-part"><span>부록</span><ol><li class="toc-ch"><a href="a-checklist.html"><span class="hn">부록 A</span> 점검표와 문의 자료</a></li></ol></li></ol>
+    </details>
+  </aside>
+  <article class="man-body">
+    <div class="man-top"><nav class="man-crumbs" aria-label="위치"><a href="../../">문서</a> <span aria-hidden="true">›</span> <a href="../../#maint">유지보수 매뉴얼</a> <span aria-hidden="true">›</span> <a href="./">HI</a> <span aria-hidden="true">›</span> <span>5장</span></nav><span class="man-tools"><span class="man-ver">HI v2.10.6 기준</span><span class="man-pdfpage">PDF 23쪽</span><a class="man-pdf" href="hi-maintenance-manual-ko.pdf" download><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 19h16"/></svg>PDF 받기 <small>A4 · 34쪽 · 1.7MB</small></a></span></div>
+    <!-- pages: 6 -->
+<h1 id="ch-5"><span class="hn">5장</span> 화면 정의 바꾸기<a class="hlink" href="#ch-5" aria-label="이 제목의 링크">#</a></h1>
+<p>HI 화면에 무엇을 어디에 어떤 글자와 색으로 보일지는 화면 정의 파일 <strong><code>temshidisplay.xml</code></strong> 하나가 정합니다. 칸 이름이나 단위, 상태 글자, 메뉴 이름처럼 현장에서 자주 바꾸는 것은 이 파일의 <strong>속성 값 몇 개</strong>를 고치면 됩니다. 이 장은 그 기본 방법을 다룹니다.</p>
+<div class="admonition warning">
+<p class="admonition-title">제어 명령 번호는 바꾸지 않습니다</p>
+<p>버튼과 입력 칸에는 tems 에 보낼 명령 번호(<code>ctrlindex</code>)와 대상(<code>targetApp</code>), 값(<code>ctrlvalue…</code>)이 들어 있습니다. 이 값을 잘못 바꾸면 <strong>다른 장비에 다른 명령이 갈 수 있습니다</strong>. 명령 관련 속성은 공급사와 확인한 뒤에만 바꿉니다.</p>
+</div>
+<h2 id="hi-xml-structure"><span class="hn">5.1</span> 파일의 위치와 구조<a class="hlink" href="#hi-xml-structure" aria-label="이 제목의 링크">#</a></h2>
+<p>파일 위치는 <code>hi.conf</code> 의 <code>display_filepath</code> 로 정합니다. 보통 <code>~/tems/runtime/cfg/temshidisplay.xml</code> 입니다.</p>
+<p>파일은 <code>&lt;ns_config&gt;</code> 안에 세 종류의 덩어리로 되어 있습니다.</p>
+<table>
+<thead>
+<tr>
+<th>덩어리</th>
+<th>역할</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>&lt;system&gt;</code></td>
+<td>vPCS 개수(<code>&lt;dcbranch count&gt;</code>), 화면 언어(<code>&lt;multilingual id&gt;</code>) 같은 전체 설정</td>
+</tr>
+<tr>
+<td><code>&lt;korean&gt;</code>, <code>&lt;english&gt;</code>, …</td>
+<td>확인창 버튼 글자, 접속 안내 같은 <strong>언어별 문구</strong>(<code>&lt;phrase&gt;</code>)</td>
+</tr>
+<tr>
+<td><code>&lt;hmi&gt;</code></td>
+<td>화면 자체. 기본 색, 메뉴(<code>&lt;frames&gt;</code>), 공통 영역(<code>&lt;common&gt;</code>), 화면별 내용(<code>&lt;frame_…&gt;</code>), 보조 창</td>
+</tr>
+</tbody>
+</table>
+<div class="hl"><pre><span></span><span class="cp">&lt;?xml version=&quot;1.0&quot; encoding=&quot;utf-8&quot;?&gt;</span>
+<span class="nt">&lt;ns_config&gt;</span>
+  <span class="nt">&lt;system&gt;</span>
+    <span class="nt">&lt;dcbranch</span> <span class="na">count=</span><span class="s">&quot;5&quot;</span> <span class="na">description=</span><span class="s">&quot;vPCS 갯수&quot;</span> <span class="nt">/&gt;</span>
+    <span class="nt">&lt;multilingual</span> <span class="na">id=</span><span class="s">&quot;korean&quot;</span> <span class="nt">/&gt;</span>
+  <span class="nt">&lt;/system&gt;</span>
+  <span class="nt">&lt;korean&gt;</span>  <span class="nt">&lt;phrase</span> <span class="na">id=</span><span class="s">&quot;HI_BUTTON_YES&quot;</span> <span class="na">trans=</span><span class="s">&quot;네&quot;</span> <span class="nt">/&gt;</span> ... <span class="nt">&lt;/korean&gt;</span>
+  <span class="nt">&lt;hmi</span> <span class="na">textColor=</span><span class="s">&quot;white&quot;</span> <span class="na">backgroundColor=</span><span class="s">&quot;darkGray&quot;</span> <span class="err">...</span><span class="nt">&gt;</span>
+    <span class="nt">&lt;frames&gt;</span>
+      <span class="nt">&lt;frame</span> <span class="na">type=</span><span class="s">&quot;MAINPCS&quot;</span> <span class="na">visible=</span><span class="s">&quot;true&quot;</span> <span class="na">name=</span><span class="s">&quot;메인&quot;</span> <span class="na">id=</span><span class="s">&quot;frame_mainpcs_ko&quot;</span> <span class="err">...</span> <span class="nt">/&gt;</span>
+      ...
+    <span class="nt">&lt;/frames&gt;</span>
+    <span class="nt">&lt;common&gt;</span> ... <span class="nt">&lt;/common&gt;</span>
+    <span class="nt">&lt;frame_mainpcs_ko&gt;</span> ... <span class="nt">&lt;/frame_mainpcs_ko&gt;</span>      <span class="cm">&lt;!-- 메인 화면 내용 --&gt;</span>
+    ...
+  <span class="nt">&lt;/hmi&gt;</span>
+<span class="nt">&lt;/ns_config&gt;</span>
+</pre></div>
+
+<p><code>&lt;frames&gt;</code> 의 <code>&lt;frame id="frame_mainpcs_ko"&gt;</code> 가 메뉴 버튼을 만들고, 같은 이름의 요소 <code>&lt;frame_mainpcs_ko&gt;</code> 가 그 화면의 내용입니다. 둘의 이름이 다르면 메뉴 버튼이 생기지 않습니다.</p>
+<p>화면의 한 칸은 보통 <code>&lt;data&gt;</code> 요소 하나입니다.</p>
+<div class="hl"><pre><span></span><span class="nt">&lt;data</span> <span class="na">tpool=</span><span class="s">&quot;drepo&quot;</span> <span class="na">pointno=</span><span class="s">&quot;327&quot;</span> <span class="na">name=</span><span class="s">&quot;유효전력 P&quot;</span> <span class="na">unit=</span><span class="s">&quot;kW&quot;</span> <span class="na">precision=</span><span class="s">&quot;1&quot;</span><span class="nt">/&gt;</span>
+</pre></div>
+
+<table>
+<thead>
+<tr>
+<th>속성</th>
+<th>뜻</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>tpool</code>, <code>pointno</code></td>
+<td>값을 가져올 tems 데이터 풀과 포인트 번호</td>
+</tr>
+<tr>
+<td><code>name</code></td>
+<td>칸 이름</td>
+</tr>
+<tr>
+<td><code>unit</code>, <code>precision</code>, <code>scale</code></td>
+<td>단위, 소수 자릿수, 곱할 값</td>
+</tr>
+<tr>
+<td><code>enum</code></td>
+<td>값에 따른 상태 글자(<code>트립/과도/대기/…</code>, 0 부터 차례로)</td>
+</tr>
+</tbody>
+</table>
+<h2 id="hi-xml-cycle"><span class="hn">5.2</span> 고치고 반영하는 순서<a class="hlink" href="#hi-xml-cycle" aria-label="이 제목의 링크">#</a></h2>
+<ol>
+<li>
+<p><strong>백업</strong> : 날짜를 붙여 복사합니다.</p>
+<div class="hl"><pre><span></span><span class="nb">cd</span> ~/tems/runtime/cfg
+cp temshidisplay.xml temshidisplay.xml.before-<span class="k">$(</span>date +%Y%m%d<span class="k">)</span>
+</pre></div>
+
+</li>
+<li>
+<p><strong>수정</strong> : UTF-8 로 저장할 수 있는 편집기(Visual Studio Code, Notepad++, <code>nano</code>, <code>vi</code>)로 고칩니다. 워드프로세서로 열어 저장하지 않습니다. <strong>한 번에 조금씩</strong> 고칩니다.</p>
+</li>
+<li>
+<p><strong>문법 검사</strong> : 아무것도 출력하지 않으면 문법이 맞습니다.</p>
+<div class="hl"><pre><span></span>xmllint --noout temshidisplay.xml
+<span class="c1"># xmllint 가 없으면</span>
+python3 -c <span class="s2">&quot;import xml.dom.minidom,sys; xml.dom.minidom.parse(sys.argv[1]); print(&#39;OK&#39;)&quot;</span> temshidisplay.xml
+</pre></div>
+
+</li>
+<li>
+<p><strong>HI 다시 시작</strong> : HI 는 시작할 때만 이 파일을 읽습니다. tems 는 다시 시작하지 않아도 됩니다.</p>
+</li>
+<li><strong>화면 확인</strong> : 고친 곳과 함께 <strong>고치지 않은 다른 화면도</strong> 한 번씩 열어 봅니다. 버튼을 고쳤다면 확인창이 바르게 뜨는지 보고 <strong>아니오</strong>로 닫습니다.</li>
+</ol>
+<p>화면이 이상하면 백업한 파일을 다시 복사하고 HI 를 다시 시작합니다.</p>
+<h2 id="hi-xml-rules"><span class="hn">5.3</span> 꼭 지킬 여섯 가지<a class="hlink" href="#hi-xml-rules" aria-label="이 제목의 링크">#</a></h2>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>규칙</th>
+<th>지키지 않으면</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>고치기 전에 <strong>백업</strong>한다</td>
+<td>되돌릴 수 없다</td>
+</tr>
+<tr>
+<td>2</td>
+<td>값은 <strong>큰따옴표</strong> 안에, 여는 태그와 닫는 태그는 <strong>짝</strong>을 맞춘다</td>
+<td>파일을 읽지 못해 화면이 빈다</td>
+</tr>
+<tr>
+<td>3</td>
+<td>요소·속성 이름은 <strong>철자와 대소문자</strong>를 정확히</td>
+<td>그 속성이 조용히 무시된다</td>
+</tr>
+<tr>
+<td>4</td>
+<td>칸·블록의 <strong>순서</strong>가 곧 화면의 위치다. 지우거나 순서를 바꾸지 않는다</td>
+<td>칸이 한 칸씩 밀린다</td>
+</tr>
+<tr>
+<td>5</td>
+<td>비어 있는 속성(<code>tpool=""</code>)이라도 <strong>지우지 않는다</strong></td>
+<td>칸이 건너뛰어져 밀린다</td>
+</tr>
+<tr>
+<td>6</td>
+<td>고친 뒤 HI 를 <strong>다시 시작</strong>하고 화면을 <strong>직접 확인</strong>한다</td>
+<td>바뀐 줄 알았는데 그대로다</td>
+</tr>
+</tbody>
+</table>
+<p>칸을 숨기고 싶으면 지우지 말고 <code>visible="false"</code> 를 줍니다.</p>
+<h2 id="hi-xml-examples"><span class="hn">5.4</span> 자주 하는 수정<a class="hlink" href="#hi-xml-examples" aria-label="이 제목의 링크">#</a></h2>
+<h3 id="s-5-4-1"><span class="hn">5.4.1</span> 칸 이름 바꾸기<a class="hlink" href="#s-5-4-1" aria-label="이 제목의 링크">#</a></h3>
+<p>메인 화면 "PCS 전체" 블록의 "유효전력 P" 를 "출력" 으로 바꿉니다. <code>name</code> 값만 바꾸고 따옴표는 그대로 둡니다.</p>
+<div class="hl"><pre><span></span><span class="nt">&lt;data</span> <span class="na">tpool=</span><span class="s">&quot;drepo&quot;</span> <span class="na">pointno=</span><span class="s">&quot;327&quot;</span> <span class="na">name=</span><span class="s">&quot;출력&quot;</span> <span class="na">unit=</span><span class="s">&quot;kW&quot;</span> <span class="na">precision=</span><span class="s">&quot;1&quot;</span><span class="nt">/&gt;</span>
+</pre></div>
+
+<p>vPCS 이름(예 <code>name="vPCS:1"</code> → <code>name="1호기"</code>)도 같은 방법으로 바꿉니다. 같은 vPCS 가 메인 화면 가운데 목록, 오른쪽 블록, 제어 화면 선택 버튼에 나오므로 함께 바꿉니다.</p>
+<h3 id="s-5-4-2"><span class="hn">5.4.2</span> 단위를 kW 에서 MW 로<a class="hlink" href="#s-5-4-2" aria-label="이 제목의 링크">#</a></h3>
+<div class="hl"><pre><span></span><span class="cm">&lt;!-- 고치기 전 --&gt;</span>
+<span class="nt">&lt;data</span> <span class="na">tpool=</span><span class="s">&quot;algo&quot;</span> <span class="na">pointno=</span><span class="s">&quot;161&quot;</span> <span class="na">name=</span><span class="s">&quot;vPCS1 P&quot;</span> <span class="na">unit=</span><span class="s">&quot;kW&quot;</span> <span class="na">precision=</span><span class="s">&quot;1&quot;</span><span class="nt">/&gt;</span>
+<span class="cm">&lt;!-- 고친 뒤 : 0.001 을 곱하고 소수 3자리 --&gt;</span>
+<span class="nt">&lt;data</span> <span class="na">tpool=</span><span class="s">&quot;algo&quot;</span> <span class="na">pointno=</span><span class="s">&quot;161&quot;</span> <span class="na">name=</span><span class="s">&quot;vPCS1 P&quot;</span> <span class="na">scale=</span><span class="s">&quot;0.001&quot;</span> <span class="na">unit=</span><span class="s">&quot;MW&quot;</span> <span class="na">precision=</span><span class="s">&quot;3&quot;</span><span class="nt">/&gt;</span>
+</pre></div>
+
+<p>tems 의 값이 이미 MW 라면 <code>scale</code> 은 쓰지 않고 <code>unit</code> 만 바꿉니다.</p>
+<h3 id="s-5-4-3"><span class="hn">5.4.3</span> 상태 글자 바꾸기<a class="hlink" href="#s-5-4-3" aria-label="이 제목의 링크">#</a></h3>
+<p><code>enum</code> 이 있는 <strong>모든 곳</strong>을 편집기의 "모두 바꾸기"로 한 번에 바꿉니다. 글자의 <strong>순서와 개수는 그대로</strong> 둡니다(0 번째 글자가 값 0).</p>
+<div class="hl"><pre><span></span>enum=&quot;트립/과도/대기/준비/운전/이상&quot;            <span class="cm">&lt;!-- 고치기 전 --&gt;</span>
+enum=&quot;트립/과도/대기/운전 준비/운전 중/이상&quot;    <span class="cm">&lt;!-- 고친 뒤 --&gt;</span>
+</pre></div>
+
+<h3 id="s-5-4-4"><span class="hn">5.4.4</span> 메뉴 이름 바꾸기, 메뉴 숨기기<a class="hlink" href="#s-5-4-4" aria-label="이 제목의 링크">#</a></h3>
+<p><code>&lt;frames&gt;</code> 의 <code>&lt;frame&gt;</code> 에서 <code>name</code> 을 바꾸면 메뉴 버튼 글자가 바뀌고, <code>visible="false"</code> 로 하면 그 메뉴가 사라집니다.</p>
+<h3 id="s-5-4-5"><span class="hn">5.4.5</span> 화면 언어 바꾸기<a class="hlink" href="#s-5-4-5" aria-label="이 제목의 링크">#</a></h3>
+<p>화면 글자는 <strong>언어별 문구</strong>(<code>&lt;korean&gt;</code> 등)와 <strong>화면 내용</strong>(<code>&lt;frame_…_ko&gt;</code> 등) 두 곳에 있습니다. 영어 화면 내용을 따로 한 벌(<code>&lt;frame_mainpcs_en&gt;</code> …) 두었다면 다음 두 곳만 바꾸면 됩니다.</p>
+<div class="hl"><pre><span></span><span class="nt">&lt;system&gt;</span>
+  <span class="nt">&lt;_multilingual</span> <span class="na">id=</span><span class="s">&quot;korean&quot;</span> <span class="nt">/&gt;</span>      <span class="cm">&lt;!-- 앞에 _ 를 붙여 꺼 둠 --&gt;</span>
+  <span class="nt">&lt;multilingual</span> <span class="na">id=</span><span class="s">&quot;english&quot;</span> <span class="nt">/&gt;</span>
+<span class="nt">&lt;/system&gt;</span>
+<span class="nt">&lt;frames&gt;</span>
+  <span class="nt">&lt;frame</span> <span class="na">type=</span><span class="s">&quot;MAINPCS&quot;</span> <span class="na">visible=</span><span class="s">&quot;true&quot;</span> <span class="na">name=</span><span class="s">&quot;Main&quot;</span> <span class="na">id=</span><span class="s">&quot;frame_mainpcs_en&quot;</span> <span class="err">...</span> <span class="nt">/&gt;</span>
+  ...
+<span class="nt">&lt;/frames&gt;</span>
+</pre></div>
+
+<p>헤더 날짜의 요일 표기는 <code>hi.conf</code> 의 <code>locale</code> 을 따릅니다(<code>locale=en_US</code> 면 영어 요일).</p>
+<h2 id="hi-xml-trouble"><span class="hn">5.5</span> 화면 정의 문제와 로그<a class="hlink" href="#hi-xml-trouble" aria-label="이 제목의 링크">#</a></h2>
+<p>고친 뒤 화면이 이상하면 먼저 <strong>백업 파일로 되돌려</strong> 정상으로 돌아오는지 봅니다. 돌아오면 원인은 고친 곳에 있습니다.</p>
+<table>
+<thead>
+<tr>
+<th>증상</th>
+<th>원인 후보</th>
+<th>조치</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>화면이 하얗고 "TextLabel", "PushButton" 같은 글자만 보인다</td>
+<td>XML 문법 오류, 맨 바깥 요소 이름 틀림</td>
+<td>문법 검사가 알려 준 줄과 <strong>그 바로 앞</strong>을 봄</td>
+</tr>
+<tr>
+<td>칸 이름과 값이 엉뚱한 자리에 있다</td>
+<td><code>&lt;data&gt;</code> 나 <code>tpool</code>·<code>pointno</code> 속성을 지움</td>
+<td>백업과 비교(<code>diff</code>)해 되살림</td>
+</tr>
+<tr>
+<td>값이 0 이거나 다른 칸의 값이 보인다</td>
+<td>포인트 번호 틀림</td>
+<td>tems 포인트 목록에서 번호 확인</td>
+</tr>
+<tr>
+<td>메뉴 버튼이 사라졌다</td>
+<td><code>&lt;frame id&gt;</code> 와 내용 요소 이름이 다름, <code>type</code> 철자, <code>visible="false"</code>, 앞에 <code>_</code></td>
+<td>둘의 이름을 같게, <code>type</code> 은 대문자</td>
+</tr>
+<tr>
+<td>쉼표(1,230.0)를 없앴는데 그대로다</td>
+<td>메인·제어 화면은 <strong>대문자 <code>Currency</code></strong> 만 읽음</td>
+<td><code>Currency="false"</code></td>
+</tr>
+<tr>
+<td>확인창이나 창의 글자가 비었다</td>
+<td><code>&lt;phrase&gt;</code> 를 지웠거나 언어 묶음 이름이 <code>&lt;multilingual id&gt;</code> 와 다름</td>
+<td>문구를 되살리고 이름을 대소문자까지 같게</td>
+</tr>
+<tr>
+<td>제어 화면 제목이 빨갛다</td>
+<td>vPCS 개수, <code>&lt;select&gt;</code> 수, <code>pebbcount</code> 합, PEBB 수가 맞지 않음</td>
+<td>공급사에 확인</td>
+</tr>
+<tr>
+<td>색이 이상하다</td>
+<td>색 이름 철자, 밝기 값</td>
+<td>백업과 비교</td>
+</tr>
+<tr>
+<td>HI 가 아예 시작하지 않는다</td>
+<td>파일 이름·경로가 <code>display_filepath</code> 와 다름, 읽기 권한</td>
+<td><code>ls -l</code> 로 경로·권한 확인</td>
+</tr>
+</tbody>
+</table>
+<figure class="pair"><img src="img/ctrl_err.png" alt="제어 화면 제목이 빨간 경우"><img src="img/phrase_missing.png" alt="확인창 문구가 빠진 경우"><figcaption>vPCS·PEBB 수가 맞지 않을 때(왼쪽), 확인창 문구가 빠졌을 때(오른쪽)</figcaption></figure>
+
+<p>HI 는 화면 정의를 읽으며 생긴 문제를 로그에 남깁니다.</p>
+<table>
+<thead>
+<tr>
+<th>로그 문구</th>
+<th>뜻</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>Document(…) not parsed successfully</code></td>
+<td>XML 문법 오류</td>
+</tr>
+<tr>
+<td><code>document of the wrong type, root node != ns_config</code></td>
+<td>맨 바깥 요소 이름이 <code>ns_config</code> 가 아님</td>
+</tr>
+<tr>
+<td><code>dcbranch count … is out of range</code></td>
+<td>vPCS 개수가 1 ~ 10 밖</td>
+</tr>
+<tr>
+<td><code>vPCS_N has no select</code></td>
+<td><code>&lt;select&gt;</code> 가 모자람</td>
+</tr>
+<tr>
+<td><code>pebbcount sum … &lt; PEBB …</code></td>
+<td><code>pebbcount</code> 합이 PEBB 수보다 작음</td>
+</tr>
+<tr>
+<td><code>PEBB … &gt; max 20</code></td>
+<td>PEBB 가 20 개를 넘음</td>
+</tr>
+</tbody>
+</table>
+<div class="admonition note">
+<p class="admonition-title">더 자세한 안내</p>
+<p>모든 요소·속성, 색 이름, 문구 ID 목록과 따라 하기 예제는 별도의 <strong>HI 화면 정의 XML 사용 안내</strong>에 있습니다. 필요하면 공급사에 요청합니다.</p>
+</div>
+    <nav class="man-pager" aria-label="앞뒤 장"><a class="prev" href="04-operation.html"><small>이전</small>4장 운영과 정기 점검</a><a class="next" href="06-troubleshooting.html"><small>다음</small>6장 장애 대처</a></nav>
+  </article>
+  <nav class="man-onpage" aria-label="이 장의 내용"><b>이 장의 내용</b><ol><li class="lv2"><a href="#hi-xml-structure"><span class="hn">5.1</span> 파일의 위치와 구조</a></li><li class="lv2"><a href="#hi-xml-cycle"><span class="hn">5.2</span> 고치고 반영하는 순서</a></li><li class="lv2"><a href="#hi-xml-rules"><span class="hn">5.3</span> 꼭 지킬 여섯 가지</a></li><li class="lv2"><a href="#hi-xml-examples"><span class="hn">5.4</span> 자주 하는 수정</a></li><li class="lv3"><a href="#s-5-4-1"><span class="hn">5.4.1</span> 칸 이름 바꾸기</a></li><li class="lv3"><a href="#s-5-4-2"><span class="hn">5.4.2</span> 단위를 kW 에서 MW 로</a></li><li class="lv3"><a href="#s-5-4-3"><span class="hn">5.4.3</span> 상태 글자 바꾸기</a></li><li class="lv3"><a href="#s-5-4-4"><span class="hn">5.4.4</span> 메뉴 이름 바꾸기, 메뉴 숨기기</a></li><li class="lv3"><a href="#s-5-4-5"><span class="hn">5.4.5</span> 화면 언어 바꾸기</a></li><li class="lv2"><a href="#hi-xml-trouble"><span class="hn">5.5</span> 화면 정의 문제와 로그</a></li></ol></nav>
+</div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="top">
+      <div>
+        <a class="brand" href="../../../"><img src="../../../assets/logo.png" alt="bronto"></a>
+        <p>브론토는 에너지 설비 제어 엔진 tems, 원격 운영 도구 tOps, 배포·라이센스 플랫폼 tVault 를 개발합니다.</p>
+      </div>
+      <div>
+        <h4>제품</h4>
+        <ul>
+          <li><a href="../../../tems/">tems</a></li>
+          <li><a href="../../../tops/">tOps</a></li>
+          <li><a href="../../../tvault/">tVault</a></li>
+          <li><a href="../../../#together">함께 쓰기</a></li>
+          <li><a href="../../../trial/">tdoctor 무료 평가판</a></li>
+          <li><a href="../../">문서</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>문의</h4>
+        <ul>
+          <li><a href="../../../contact/">문의</a></li>
+          <li><a href="mailto:contact@bronto.co.kr">contact@bronto.co.kr</a></li>
+          <li><a href="../../../privacy/">개인정보 처리방침</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="bottom">
+      <span>© <span id="year">2026</span> 브론토 bronto. All rights reserved.</span>
+      <span>bronto.co.kr</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../../../assets/main.js"></script>
+</body>
+</html>

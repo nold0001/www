@@ -1,0 +1,508 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2장 설치 - tems 사용자 매뉴얼 | 브론토</title>
+<meta name="description" content="tems 사용자 매뉴얼 2장 설치">
+<meta property="og:title" content="2장 설치 - tems 사용자 매뉴얼">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.bronto.co.kr/docs/user/tems/02-install.html">
+<meta property="og:site_name" content="브론토 bronto">
+<meta property="og:locale" content="ko_KR">
+<link rel="canonical" href="https://www.bronto.co.kr/docs/user/tems/02-install.html">
+<meta name="theme-color" content="#0b1626">
+<link rel="icon" href="../../../favicon.ico" sizes="any">
+<link rel="icon" href="../../../assets/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<link rel="stylesheet" href="../../../assets/manual.css">
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../../../" aria-label="브론토 홈"><img src="../../../assets/logo.png" alt="bronto"></a>
+    <button class="menu-btn" aria-label="메뉴" aria-expanded="false" aria-controls="nav">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav class="nav" id="nav">
+      <a href="../../../tems/">tems</a>
+      <a href="../../../tops/">tOps</a>
+      <a href="../../../tvault/">tVault</a>
+      <a href="../../../#solutions">적용 분야</a>
+      <a href="../../../#together">함께 쓰기</a>
+      <details class="nav-menu" data-current>
+        <summary>문서</summary>
+        <div class="nav-panel">
+          <div class="nav-group">
+            <a class="nav-group-title" href="../../#user">사용자 매뉴얼</a>
+            <a href="./" aria-current="page">tems</a>
+            <a class="nav-soon" href="../tops/">tOps <small>준비 중</small></a>
+            <a class="nav-soon" href="../tvault/">tVault <small>준비 중</small></a>
+            <a class="nav-soon" href="../hi/">HI <small>준비 중</small></a>
+          </div>
+          <div class="nav-group">
+            <a class="nav-group-title" href="../../#maint">유지보수 매뉴얼</a>
+            <a class="nav-soon" href="../../maint/tems/">tems <small>준비 중</small></a>
+            <a class="nav-soon" href="../../maint/tops/">tOps <small>준비 중</small></a>
+            <a class="nav-soon" href="../../maint/tvault/">tVault <small>준비 중</small></a>
+            <a href="../../maint/hi/">HI</a>
+          </div>
+          <a class="nav-panel-all" href="../../">전체 문서 보기</a>
+        </div>
+      </details>
+      <a class="nav-trial" href="../../../trial/">무료 평가판</a>
+      <a href="../../../contact/">문의</a>
+      
+<details class="lang-menu">
+        <summary><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg><span>한국어</span></summary>
+        <div class="lang-list"><a href="../../" hreflang="ko" lang="ko" data-lang="ko" aria-current="true">한국어</a><a href="../../../en/docs/" hreflang="en" lang="en" data-lang="en">English</a><a href="../../../ja/docs/" hreflang="ja" lang="ja" data-lang="ja">日本語</a><a href="../../../zh/docs/" hreflang="zh-CN" lang="zh-CN" data-lang="zh">简体中文</a></div>
+      </details>
+
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="man">
+<div class="wrap man-layout">
+  <aside class="man-side">
+    <details class="man-side-box" open>
+      <summary><a href="./">tems 사용자 매뉴얼</a></summary>
+      <ol class="man-toc"><li class="toc-part"><ol><li class="toc-ch"><a href="00-preface.html"><span class="hn"></span> 이 매뉴얼에 대하여</a></li></ol></li><li class="toc-part"><span>제1부 시작하기</span><ol><li class="toc-ch"><a href="01-overview.html"><span class="hn">1장</span> tems 개요</a></li><li class="toc-ch current"><a href="02-install.html" aria-current="page"><span class="hn">2장</span> 설치</a><ol><li><a href="02-install.html#in-env"><span class="hn">2.1</span> 지원 환경</a></li><li><a href="02-install.html#in-files"><span class="hn">2.2</span> 설치 묶음의 구성</a></li><li><a href="02-install.html#in-steps"><span class="hn">2.3</span> 설치 절차</a></li><li><a href="02-install.html#in-setuid"><span class="hn">2.4</span> 권한과 setuid</a></li><li><a href="02-install.html#in-license"><span class="hn">2.5</span> 라이선스</a></li><li><a href="02-install.html#in-check"><span class="hn">2.6</span> 설치 확인</a></li><li><a href="02-install.html#in-update"><span class="hn">2.7</span> 업데이트와 되돌리기</a></li><li><a href="02-install.html#in-remove"><span class="hn">2.8</span> 제거</a></li></ol></li><li class="toc-ch"><a href="03-quickstart.html"><span class="hn">3장</span> 빠른 시작</a></li></ol></li><li class="toc-part"><span>제2부 운전과 관리</span><ol><li class="toc-ch"><a href="04-commands.html"><span class="hn">4장</span> tems 명령</a></li><li class="toc-ch"><a href="05-processes.html"><span class="hn">5장</span> 프로세스 구성 (temsconfig.xml)</a></li><li class="toc-ch"><a href="06-service.html"><span class="hn">6장</span> 서비스로 운전하기</a></li><li class="toc-ch"><a href="07-config-basics.html"><span class="hn">7장</span> 설정 파일 공통 규칙</a></li><li class="toc-ch"><a href="08-logs.html"><span class="hn">8장</span> 로그</a></li></ol></li><li class="toc-part"><span>제3부 시스템과 데이터</span><ol><li class="toc-ch"><a href="09-node.html"><span class="hn">9장</span> 노드와 시스템 (bnode, temsnode.xml)</a></li><li class="toc-ch"><a href="10-datapool.html"><span class="hn">10장</span> 데이터 풀과 데이터 포인트</a></li><li class="toc-ch"><a href="11-devices.html"><span class="hn">11장</span> 장비와 데이터 맵 (cdev, temsdev.xml, temsdatamap.xml)</a></li><li class="toc-ch"><a href="12-events.html"><span class="hn">12장</span> 이벤트 (cevt)</a></li><li class="toc-ch"><a href="13-history.html"><span class="hn">13장</span> 이력 집계 (chist)</a></li><li class="toc-ch"><a href="14-asset-time.html"><span class="hn">14장</span> 시각과 시스템 정보</a></li><li class="toc-ch"><a href="15-app-framework.html"><span class="hn">15장</span> 응용 프로세스 (capp, temsapp.xml)</a></li></ol></li><li class="toc-part"><span>제4부 통신</span><ol><li class="toc-ch"><a href="16-modbus-master.html"><span class="hn">16장</span> Modbus 마스터 (amodm)</a></li><li class="toc-ch"><a href="17-modbus-slave.html"><span class="hn">17장</span> Modbus 슬레이브 (amods)</a></li><li class="toc-ch"><a href="18-slave-service.html"><span class="hn">18장</span> 슬레이브 관리 (cslv, temsslave.xml)</a></li><li class="toc-ch"><a href="19-pcs.html"><span class="hn">19장</span> PCS 연계 (apcsr)</a></li><li class="toc-ch"><a href="20-other-io.html"><span class="hn">20장</span> HI 접속과 그 밖의 입출력 (chmi, aterm, aadvgpio)</a></li></ol></li><li class="toc-part"><span>제5부 데이터 처리</span><ol><li class="toc-ch"><a href="21-amass.html"><span class="hn">21장</span> 실시간 데이터 저장 (aamass)</a></li><li class="toc-ch"><a href="22-clean.html"><span class="hn">22장</span> 파일 정리 (aclean)</a></li><li class="toc-ch"><a href="23-simulator.html"><span class="hn">23장</span> 시뮬레이터 (asim)</a></li></ol></li><li class="toc-part"><span>제6부 이중화</span><ol><li class="toc-ch"><a href="24-duplex.html"><span class="hn">24장</span> 이중화 구성</a></li><li class="toc-ch"><a href="25-duplex-tools.html"><span class="hn">25장</span> 이중화 점검 도구</a></li></ol></li><li class="toc-part"><span>제7부 도구와 문제 해결</span><ol><li class="toc-ch"><a href="26-tools.html"><span class="hn">26장</span> 운영 도구</a></li><li class="toc-ch"><a href="27-remote.html"><span class="hn">27장</span> 여러 서버 운영 스크립트</a></li><li class="toc-ch"><a href="28-troubleshooting.html"><span class="hn">28장</span> 문제 해결</a></li></ol></li><li class="toc-part"><span>부록</span><ol><li class="toc-ch"><a href="a-config-keys.html"><span class="hn">부록 A</span> 설정 키 목록</a></li><li class="toc-ch"><a href="b-commands.html"><span class="hn">부록 B</span> 명령·도구 요약</a></li><li class="toc-ch"><a href="c-files.html"><span class="hn">부록 C</span> 디렉터리와 파일</a></li><li class="toc-ch"><a href="d-messages.html"><span class="hn">부록 D</span> 주요 로그 메시지</a></li><li class="toc-ch"><a href="e-glossary.html"><span class="hn">부록 E</span> 용어집</a></li></ol></li></ol>
+    </details>
+  </aside>
+  <article class="man-body">
+    <div class="man-top"><nav class="man-crumbs" aria-label="위치"><a href="../../">문서</a> <span aria-hidden="true">›</span> <a href="../../#user">사용자 매뉴얼</a> <span aria-hidden="true">›</span> <a href="./">tems</a> <span aria-hidden="true">›</span> <span>2장</span></nav><span class="man-tools"><span class="man-ver">tems v2.7.16 기준</span><span class="man-pdfpage">PDF 15쪽</span><a class="man-pdf" href="tems-user-manual-ko.pdf" download><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 19h16"/></svg>PDF 받기 <small>A4 · 143쪽 · 6.2MB</small></a></span></div>
+    <!-- pages: 13 -->
+<h1 id="ch-2"><span class="hn">2장</span> 설치<a class="hlink" href="#ch-2" aria-label="이 제목의 링크">#</a></h1>
+<h2 id="in-env"><span class="hn">2.1</span> 지원 환경<a class="hlink" href="#in-env" aria-label="이 제목의 링크">#</a></h2>
+<table>
+<thead>
+<tr>
+<th>구분</th>
+<th>조건</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>x64 서버·PC</td>
+<td>64비트 리눅스, <strong>Ubuntu 22.04 이상</strong> 또는 glibc 2.35 이상인 배포판</td>
+</tr>
+<tr>
+<td>ARM64 보드</td>
+<td>64비트 ARM 리눅스 (예: Raspberry Pi 5, TI AM65x 계열 보드). 공급받은 ARM64 묶음을 씀</td>
+</tr>
+<tr>
+<td>메모리</td>
+<td>512 MB 이상 (장비 수와 포인트 수에 따라 늘림)</td>
+</tr>
+<tr>
+<td>디스크</td>
+<td>설치 약 200 MB + 로그·이벤트·저장 데이터. 데이터 저장(aamass)을 쓰면 보관 기간에 맞춰 여유를 둠</td>
+</tr>
+<tr>
+<td>시각</td>
+<td>NTP 또는 tems 의 NTP 기능으로 맞춤. 이중화는 두 노드 시각이 맞아야 기록을 비교하기 쉬움</td>
+</tr>
+<tr>
+<td>네트워크</td>
+<td>장비·상위 시스템과 통신할 인터페이스. HI 와 원격 접속에 TCP 9300(기본), 이중화에 29300(기본)</td>
+</tr>
+</tbody>
+</table>
+<div class="admonition warning">
+<p class="admonition-title">Ubuntu 18.04·20.04 는 지원하지 않습니다</p>
+<p>x64 실행 파일은 glibc 2.34 이상을 씁니다. 오래된 배포판에서는 <code>version 'GLIBC_2.34' not found</code> 오류로 실행되지 않습니다. 이런 환경이 꼭 필요하면 공급사와 상의합니다.</p>
+</div>
+<p>tems 는 일반 사용자 계정으로 실행합니다. 이 매뉴얼은 계정 이름을 <code>tems</code>, 설치 폴더를 <code>~/tems/runtime</code>(= <code>/home/tems/tems/runtime</code>)으로 예를 듭니다.</p>
+<h2 id="in-files"><span class="hn">2.2</span> 설치 묶음의 구성<a class="hlink" href="#in-files" aria-label="이 제목의 링크">#</a></h2>
+<p>공급받은 설치 묶음을 풀면 <code>runtime</code> 폴더가 생깁니다.</p>
+<table>
+<thead>
+<tr>
+<th>폴더·파일</th>
+<th>내용</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>bin/</code></td>
+<td>실행 파일. <code>tems</code>(관리 명령), <code>temsbomni</code> … <code>temsamodm</code>, 도구(<code>temstpool</code>, <code>temsdupstat</code> …), <code>hi</code></td>
+</tr>
+<tr>
+<td><code>lib/</code></td>
+<td>tems 공용 라이브러리 (<code>libtems*.so</code>)</td>
+</tr>
+<tr>
+<td><code>lib_sys/</code></td>
+<td>함께 배포하는 시스템 라이브러리, Qt(HI 용), 글꼴, ARM64 의 glibc</td>
+</tr>
+<tr>
+<td><code>cfg/</code></td>
+<td>설정 파일 (<code>temsconfig.xml</code>, <code>*.conf</code>, <code>*.xml</code>)</td>
+</tr>
+<tr>
+<td><code>script/</code></td>
+<td>설치·운영 스크립트 (<code>tems-setup.sh</code>, <code>deploy.sh</code>, <code>cmdall.sh</code> …)</td>
+</tr>
+<tr>
+<td><code>data/</code></td>
+<td>데이터 풀 백업, 이력 파일, 시뮬레이터 데이터</td>
+</tr>
+<tr>
+<td><code>event/</code></td>
+<td>이벤트 파일 (<code>tems_event.csv</code>)</td>
+</tr>
+<tr>
+<td><code>log/</code></td>
+<td>로그 (실행하면 생김)</td>
+</tr>
+<tr>
+<td><code>amass/</code></td>
+<td>실시간 데이터 저장 파일 (aamass 를 쓸 때)</td>
+</tr>
+<tr>
+<td><code>brontolic.bin</code></td>
+<td>라이선스 파일</td>
+</tr>
+</tbody>
+</table>
+<h2 id="in-steps"><span class="hn">2.3</span> 설치 절차<a class="hlink" href="#in-steps" aria-label="이 제목의 링크">#</a></h2>
+<ol>
+<li>
+<p><strong>계정 준비</strong> : tems 를 실행할 일반 사용자 계정을 만들거나 정합니다.</p>
+<div class="hl"><pre><span></span>sudo adduser tems          <span class="c1"># 이미 있으면 건너뜀</span>
+</pre></div>
+
+</li>
+<li>
+<p><strong>파일 풀기</strong> : 그 계정으로 로그인해 설치 묶음을 <code>~/tems</code> 아래에 풉니다.</p>
+<div class="hl"><pre><span></span>mkdir -p ~/tems <span class="o">&amp;&amp;</span> <span class="nb">cd</span> ~/tems
+tar xzf /path/to/tems-runtime-&lt;버전&gt;.tar.gz     <span class="c1"># runtime/ 이 생김</span>
+ls runtime
+</pre></div>
+
+</li>
+<li>
+<p><strong>환경 파일</strong> : 공급받은 <code>~/.temsrc</code> 를 홈 폴더에 두고 로그인할 때 읽도록 <code>~/.bashrc</code> 끝에 한 줄을 넣습니다.</p>
+<div class="hl"><pre><span></span><span class="nb">echo</span> <span class="s1">&#39;[ -f ~/.temsrc ] &amp;&amp; . ~/.temsrc&#39;</span> &gt;&gt; ~/.bashrc
+. ~/.temsrc
+<span class="nb">echo</span> <span class="nv">$RUNTIME_HOME</span>          <span class="c1"># /home/tems/tems/runtime</span>
+</pre></div>
+
+</li>
+<li>
+<p><strong>라이선스</strong> : 공급받은 <code>brontolic.bin</code> 을 <code>~/tems/runtime/</code> 에 둡니다(<a href="#in-license">라이선스</a>).</p>
+</li>
+<li><strong>현장 설정</strong> : 공급받은 현장 설정(<code>cfg/</code>)을 넣습니다. 처음 시험이라면 기본 설정 그대로 둡니다.</li>
+<li>
+<p><strong>서비스 등록</strong> : <code>tems-setup.sh run</code> 으로 부팅 때 자동 시작과 권한을 설정합니다(<a href="06-service.html">서비스로 운전하기</a>).</p>
+<div class="hl"><pre><span></span><span class="nb">cd</span> ~/tems/runtime/script
+./tems-setup.sh run
+</pre></div>
+
+</li>
+<li>
+<p><strong>확인</strong> : <a href="#in-check">설치 확인</a>의 항목을 봅니다.</p>
+</li>
+</ol>
+<h3 id="in-envvars"><span class="hn">2.3.1</span> 환경 변수<a class="hlink" href="#in-envvars" aria-label="이 제목의 링크">#</a></h3>
+<p><code>~/.temsrc</code> 가 정하는 주요 환경 변수는 다음과 같습니다. 모든 tems 프로그램과 스크립트가 이 값을 씁니다.</p>
+<table>
+<thead>
+<tr>
+<th>이름</th>
+<th>예</th>
+<th>뜻</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>RUNTIME_HOME</code></td>
+<td><code>/home/tems/tems/runtime</code></td>
+<td>설치 폴더. 프로세스는 시작할 때 이 폴더로 이동하고, 설정의 상대 경로는 여기가 기준</td>
+</tr>
+<tr>
+<td><code>BRONTO_PRODUCT_PREFIX</code></td>
+<td><code>tems</code></td>
+<td>제품 접두어. 실행 파일·로그 이름에 쓰임</td>
+</tr>
+<tr>
+<td><code>tmsg_portno</code></td>
+<td><code>9300</code></td>
+<td>기본 포트 번호. 명령에서 portno 자리에 <code>-</code> 를 쓰면 이 값</td>
+</tr>
+<tr>
+<td><code>PATH</code></td>
+<td><code>…:$RUNTIME_HOME/bin:$RUNTIME_HOME/script</code></td>
+<td>명령을 어디서든 실행</td>
+</tr>
+<tr>
+<td><code>LD_LIBRARY_PATH</code></td>
+<td><code>$RUNTIME_HOME/lib:$RUNTIME_HOME/lib_sys</code></td>
+<td>tems 라이브러리</td>
+</tr>
+<tr>
+<td><code>BRONTO_NETWORK_INTERFACE</code></td>
+<td><code>eth0</code></td>
+<td>노드의 대표 네트워크 인터페이스</td>
+</tr>
+</tbody>
+</table>
+<p><code>~/.temsrc</code> 는 자주 쓰는 단축 명령도 정의합니다.</p>
+<table>
+<thead>
+<tr>
+<th>단축</th>
+<th>하는 일</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>tstart</code>, <code>tstop</code></td>
+<td><code>tems - start</code>, <code>tems - stop</code> (서비스로 등록돼 있으면 서비스로)</td>
+</tr>
+<tr>
+<td><code>tpool</code></td>
+<td><code>temstpool</code></td>
+</tr>
+<tr>
+<td><code>cdrun</code>, <code>cdcfg</code>, <code>cdlog</code>, <code>cdbin</code></td>
+<td>설치 폴더, <code>cfg</code>, <code>log</code>, <code>bin</code> 으로 이동</td>
+</tr>
+</tbody>
+</table>
+<h2 id="in-setuid"><span class="hn">2.4</span> 권한과 setuid<a class="hlink" href="#in-setuid" aria-label="이 제목의 링크">#</a></h2>
+<p>tems 는 일반 사용자로 돌지만, 두 프로그램은 관리자 권한이 필요한 일을 합니다.</p>
+<table>
+<thead>
+<tr>
+<th>실행 파일</th>
+<th>왜 필요한가</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>temsbomni</code></td>
+<td>시각 맞춤(NTP), 프로세스 우선순위 같은 시스템 설정</td>
+</tr>
+<tr>
+<td><code>temscslv</code></td>
+<td>1024 보다 작은 포트(Modbus TCP 기본 502)를 여는 슬레이브 프로세스를 띄움</td>
+</tr>
+</tbody>
+</table>
+<p><code>tems-setup.sh run</code> 의 "setuid 설정" 단계가 두 파일을 root 소유와 setuid 로 바꿉니다. 이렇게 해도 tems 프로세스는 <strong>실행한 사용자 권한으로</strong> 돌고 필요한 권한만 가집니다. 로그와 데이터 파일도 그 사용자 소유로 만들어집니다.</p>
+<div class="admonition warning">
+<p class="admonition-title">새 실행 파일을 넣으면 setuid 가 풀립니다</p>
+<p><code>temsbomni</code>, <code>temscslv</code> 를 새 파일로 바꾸면 일반 권한으로 돌아갑니다. 업데이트한 뒤에는 <code>tems-setup.sh run</code> 의 setuid 단계를 다시 하거나 다음처럼 직접 설정합니다.</p>
+<div class="hl"><pre><span></span><span class="nb">cd</span> ~/tems/runtime/bin
+sudo chown root temsbomni temscslv <span class="o">&amp;&amp;</span> sudo chmod u+s temsbomni temscslv
+ls -l temsbomni temscslv        <span class="c1"># -rwsr-xr-x root ...</span>
+</pre></div>
+
+</div>
+<h2 id="in-license"><span class="hn">2.5</span> 라이선스<a class="hlink" href="#in-license" aria-label="이 제목의 링크">#</a></h2>
+<p>라이선스 파일 <code>brontolic.bin</code> 은 설치 폴더(<code>$RUNTIME_HOME</code>) 바로 아래에 둡니다. <code>bomni</code> 가 시작할 때 읽습니다.</p>
+<table>
+<thead>
+<tr>
+<th>상황</th>
+<th>동작</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>정식(영구) 라이선스</td>
+<td>메시지 없이 시작</td>
+</tr>
+<tr>
+<td>기간 라이선스</td>
+<td>시작할 때 <code>License expires on YYYY-MM-DD</code> 를 보임. 만료가 가까우면 이벤트 <code>LICENSE</code> 와 터미널 알림</td>
+</tr>
+<tr>
+<td>라이선스 파일이 없음</td>
+<td>30일 임시 라이선스를 만들고 <code>You have a 30-day license. License expires on …</code> 를 보임</td>
+</tr>
+<tr>
+<td>만료</td>
+<td><code>bomni</code> 로그에 <code>!!!! LICENSE IS EXPIRED !!!!</code> 를 남기고 tems 가 정지</td>
+</tr>
+<tr>
+<td>버전이 맞지 않음</td>
+<td>시작하지 않음. 라이선스의 주·부 버전과 실행 파일의 주·부 버전이 같아야 함</td>
+</tr>
+</tbody>
+</table>
+<p>라이선스는 노드마다 하나씩 필요합니다. 발급과 갱신은 공급사(또는 tVault)를 통해 받습니다.</p>
+<p>라이선스 내용은 <code>bomni</code> 가 시작할 때 자기 로그(<code>log/temsbomni_00.log</code>)에 남깁니다.</p>
+<div class="hl"><pre><span></span>License Info :
+  version    = 2.7.0 (20260716)
+  gen date   = 2026-12-11 12:49:09
+  lic kind   = Evaluation
+  exp date   = 2027-01-10 12:49:09
+  capa dev   = 10
+  capa slv   = 1
+  capa app   = 10
+  capa asset = 1
+</pre></div>
+
+<table>
+<thead>
+<tr>
+<th>항목</th>
+<th>뜻</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>version</code></td>
+<td>라이선스가 맞는 tems 버전(주·부)</td>
+</tr>
+<tr>
+<td><code>lic kind</code></td>
+<td><code>Permanent</code>(영구) 또는 <code>Evaluation</code>(기간)</td>
+</tr>
+<tr>
+<td><code>exp date</code></td>
+<td>만료 시각 (기간 라이선스)</td>
+</tr>
+<tr>
+<td><code>capa dev</code>, <code>capa slv</code>, <code>capa app</code>, <code>capa asset</code></td>
+<td>계약한 장비 통신·슬레이브·응용·자산 정보 수량</td>
+</tr>
+</tbody>
+</table>
+<h2 id="in-check"><span class="hn">2.6</span> 설치 확인<a class="hlink" href="#in-check" aria-label="이 제목의 링크">#</a></h2>
+<table>
+<thead>
+<tr>
+<th>확인</th>
+<th>명령</th>
+<th>정상</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>환경</td>
+<td><code>echo $RUNTIME_HOME $tmsg_portno</code></td>
+<td>설치 폴더와 9300</td>
+</tr>
+<tr>
+<td>버전</td>
+<td><code>tems -v</code></td>
+<td>기준 버전 (예: v2.7.16)</td>
+</tr>
+<tr>
+<td>라이브러리</td>
+<td><code>ldd $RUNTIME_HOME/bin/temsbomni \| grep 'not found'</code></td>
+<td>아무것도 나오지 않음</td>
+</tr>
+<tr>
+<td>권한</td>
+<td><code>ls -l $RUNTIME_HOME/bin/temsbomni $RUNTIME_HOME/bin/temscslv</code></td>
+<td><code>-rwsr-xr-x root</code></td>
+</tr>
+<tr>
+<td>서비스</td>
+<td><code>systemctl is-enabled tems@tems.service</code></td>
+<td><code>enabled</code></td>
+</tr>
+<tr>
+<td>시작</td>
+<td><code>tstart</code> 또는 <code>sudo systemctl start tems@tems</code></td>
+<td><code>system started. N processes are running.</code></td>
+</tr>
+<tr>
+<td>상태</td>
+<td><code>tems - ps</code></td>
+<td>설정한 프로세스가 모두 보임</td>
+</tr>
+<tr>
+<td>로그</td>
+<td><code>grep -a -l '[0-9] [ SAB@]E ' $RUNTIME_HOME/log/*.log</code></td>
+<td>오류 줄이 있는 로그가 없음 (<a href="08-logs.html">로그 읽기</a>)</td>
+</tr>
+</tbody>
+</table>
+<h2 id="in-update"><span class="hn">2.7</span> 업데이트와 되돌리기<a class="hlink" href="#in-update" aria-label="이 제목의 링크">#</a></h2>
+<p>새 버전은 <strong>실행 파일과 라이브러리</strong>(<code>bin</code>, <code>lib</code>, <code>lib_sys</code>, <code>script</code>)만 바꾸고, 현장 설정(<code>cfg</code>)과 데이터(<code>data</code>, <code>event</code>)는 그대로 둡니다.</p>
+<ol>
+<li>
+<p>지금 것을 날짜를 붙여 보관합니다.</p>
+<div class="hl"><pre><span></span><span class="nb">cd</span> ~/tems
+tar czf runtime-backup-<span class="k">$(</span>date +%Y%m%d<span class="k">)</span>.tar.gz runtime/bin runtime/lib runtime/lib_sys runtime/script runtime/cfg
+</pre></div>
+
+</li>
+<li>
+<p>tems 를 정지합니다: <code>tstop</code> (또는 <code>sudo systemctl stop tems@tems</code>).</p>
+</li>
+<li>
+<p>새 묶음의 <code>bin</code>, <code>lib</code>, <code>lib_sys</code>, <code>script</code> 로 바꿉니다.</p>
+<div class="admonition tip">
+<p class="admonition-title">실행 중인 라이브러리는 덮어쓰지 말고 바꿔 넣기</p>
+<p><code>cp</code> 로 실행 중인 <code>.so</code> 를 덮어쓰면 그 파일을 쓰는 프로그램이 죽을 수 있습니다. 새 파일을 같은 폴더에 다른 이름으로 복사한 뒤 <code>mv</code> 로 바꾸면 안전합니다. 여러 노드를 한 번에 바꿀 때는 <a href="27-remote.html#rm-deploy"><code>deploy.sh</code></a>가 이렇게 처리합니다.</p>
+</div>
+</li>
+<li>
+<p>setuid 를 다시 설정합니다(<a href="#in-setuid">권한과 setuid</a>).</p>
+</li>
+<li>새 버전의 릴리스 안내에 설정 변경이 있으면 <code>cfg</code> 에 반영합니다.</li>
+<li>tems 를 시작하고 <a href="#in-check">설치 확인</a>을 합니다.</li>
+</ol>
+<p>되돌릴 때는 tems 를 정지하고, 보관한 묶음을 풀어 <code>bin</code>, <code>lib</code>, <code>lib_sys</code>, <code>script</code> 를 되돌린 뒤 setuid 를 설정하고 시작합니다.</p>
+<h2 id="in-remove"><span class="hn">2.8</span> 제거<a class="hlink" href="#in-remove" aria-label="이 제목의 링크">#</a></h2>
+<div class="hl"><pre><span></span>tstop                                          <span class="c1"># 정지</span>
+<span class="nb">cd</span> ~/tems/runtime/script <span class="o">&amp;&amp;</span> ./tems-setup.sh uninstall   <span class="c1"># 서비스/setuid 되돌림</span>
+rm -rf ~/tems/runtime                          <span class="c1"># 필요한 데이터는 먼저 보관</span>
+</pre></div>
+
+<p><code>tems-setup.sh uninstall</code> 은 서비스 파일 삭제, crontab 되돌림, setuid 해제를 단계마다 물어 가며 합니다.</p>
+    <nav class="man-pager" aria-label="앞뒤 장"><a class="prev" href="01-overview.html"><small>이전</small>1장 tems 개요</a><a class="next" href="03-quickstart.html"><small>다음</small>3장 빠른 시작</a></nav>
+  </article>
+  <nav class="man-onpage" aria-label="이 장의 내용"><b>이 장의 내용</b><ol><li class="lv2"><a href="#in-env"><span class="hn">2.1</span> 지원 환경</a></li><li class="lv2"><a href="#in-files"><span class="hn">2.2</span> 설치 묶음의 구성</a></li><li class="lv2"><a href="#in-steps"><span class="hn">2.3</span> 설치 절차</a></li><li class="lv3"><a href="#in-envvars"><span class="hn">2.3.1</span> 환경 변수</a></li><li class="lv2"><a href="#in-setuid"><span class="hn">2.4</span> 권한과 setuid</a></li><li class="lv2"><a href="#in-license"><span class="hn">2.5</span> 라이선스</a></li><li class="lv2"><a href="#in-check"><span class="hn">2.6</span> 설치 확인</a></li><li class="lv2"><a href="#in-update"><span class="hn">2.7</span> 업데이트와 되돌리기</a></li><li class="lv2"><a href="#in-remove"><span class="hn">2.8</span> 제거</a></li></ol></nav>
+</div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="top">
+      <div>
+        <a class="brand" href="../../../"><img src="../../../assets/logo.png" alt="bronto"></a>
+        <p>브론토는 에너지 설비 제어 엔진 tems, 원격 운영 도구 tOps, 배포·라이센스 플랫폼 tVault 를 개발합니다.</p>
+      </div>
+      <div>
+        <h4>제품</h4>
+        <ul>
+          <li><a href="../../../tems/">tems</a></li>
+          <li><a href="../../../tops/">tOps</a></li>
+          <li><a href="../../../tvault/">tVault</a></li>
+          <li><a href="../../../#together">함께 쓰기</a></li>
+          <li><a href="../../../trial/">tdoctor 무료 평가판</a></li>
+          <li><a href="../../">문서</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>문의</h4>
+        <ul>
+          <li><a href="../../../contact/">문의</a></li>
+          <li><a href="mailto:contact@bronto.co.kr">contact@bronto.co.kr</a></li>
+          <li><a href="../../../privacy/">개인정보 처리방침</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="bottom">
+      <span>© <span id="year">2026</span> 브론토 bronto. All rights reserved.</span>
+      <span>bronto.co.kr</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../../../assets/main.js"></script>
+</body>
+</html>

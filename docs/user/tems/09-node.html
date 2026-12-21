@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>9장 노드와 시스템 (bnode, temsnode.xml) - tems 사용자 매뉴얼 | 브론토</title>
+<meta name="description" content="tems 사용자 매뉴얼 9장 노드와 시스템 (bnode, temsnode.xml)">
+<meta property="og:title" content="9장 노드와 시스템 (bnode, temsnode.xml) - tems 사용자 매뉴얼">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.bronto.co.kr/docs/user/tems/09-node.html">
+<meta property="og:site_name" content="브론토 bronto">
+<meta property="og:locale" content="ko_KR">
+<link rel="canonical" href="https://www.bronto.co.kr/docs/user/tems/09-node.html">
+<meta name="theme-color" content="#0b1626">
+<link rel="icon" href="../../../favicon.ico" sizes="any">
+<link rel="icon" href="../../../assets/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<link rel="stylesheet" href="../../../assets/manual.css">
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../../../" aria-label="브론토 홈"><img src="../../../assets/logo.png" alt="bronto"></a>
+    <button class="menu-btn" aria-label="메뉴" aria-expanded="false" aria-controls="nav">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav class="nav" id="nav">
+      <a href="../../../tems/">tems</a>
+      <a href="../../../tops/">tOps</a>
+      <a href="../../../tvault/">tVault</a>
+      <a href="../../../#solutions">적용 분야</a>
+      <a href="../../../#together">함께 쓰기</a>
+      <details class="nav-menu" data-current>
+        <summary>문서</summary>
+        <div class="nav-panel">
+          <div class="nav-group">
+            <a class="nav-group-title" href="../../#user">사용자 매뉴얼</a>
+            <a href="./" aria-current="page">tems</a>
+            <a class="nav-soon" href="../tops/">tOps <small>준비 중</small></a>
+            <a class="nav-soon" href="../tvault/">tVault <small>준비 중</small></a>
+            <a class="nav-soon" href="../hi/">HI <small>준비 중</small></a>
+          </div>
+          <div class="nav-group">
+            <a class="nav-group-title" href="../../#maint">유지보수 매뉴얼</a>
+            <a class="nav-soon" href="../../maint/tems/">tems <small>준비 중</small></a>
+            <a class="nav-soon" href="../../maint/tops/">tOps <small>준비 중</small></a>
+            <a class="nav-soon" href="../../maint/tvault/">tVault <small>준비 중</small></a>
+            <a href="../../maint/hi/">HI</a>
+          </div>
+          <a class="nav-panel-all" href="../../">전체 문서 보기</a>
+        </div>
+      </details>
+      <a class="nav-trial" href="../../../trial/">무료 평가판</a>
+      <a href="../../../contact/">문의</a>
+      
+<details class="lang-menu">
+        <summary><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg><span>한국어</span></summary>
+        <div class="lang-list"><a href="../../" hreflang="ko" lang="ko" data-lang="ko" aria-current="true">한국어</a><a href="../../../en/docs/" hreflang="en" lang="en" data-lang="en">English</a><a href="../../../ja/docs/" hreflang="ja" lang="ja" data-lang="ja">日本語</a><a href="../../../zh/docs/" hreflang="zh-CN" lang="zh-CN" data-lang="zh">简体中文</a></div>
+      </details>
+
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="man">
+<div class="wrap man-layout">
+  <aside class="man-side">
+    <details class="man-side-box" open>
+      <summary><a href="./">tems 사용자 매뉴얼</a></summary>
+      <ol class="man-toc"><li class="toc-part"><ol><li class="toc-ch"><a href="00-preface.html"><span class="hn"></span> 이 매뉴얼에 대하여</a></li></ol></li><li class="toc-part"><span>제1부 시작하기</span><ol><li class="toc-ch"><a href="01-overview.html"><span class="hn">1장</span> tems 개요</a></li><li class="toc-ch"><a href="02-install.html"><span class="hn">2장</span> 설치</a></li><li class="toc-ch"><a href="03-quickstart.html"><span class="hn">3장</span> 빠른 시작</a></li></ol></li><li class="toc-part"><span>제2부 운전과 관리</span><ol><li class="toc-ch"><a href="04-commands.html"><span class="hn">4장</span> tems 명령</a></li><li class="toc-ch"><a href="05-processes.html"><span class="hn">5장</span> 프로세스 구성 (temsconfig.xml)</a></li><li class="toc-ch"><a href="06-service.html"><span class="hn">6장</span> 서비스로 운전하기</a></li><li class="toc-ch"><a href="07-config-basics.html"><span class="hn">7장</span> 설정 파일 공통 규칙</a></li><li class="toc-ch"><a href="08-logs.html"><span class="hn">8장</span> 로그</a></li></ol></li><li class="toc-part"><span>제3부 시스템과 데이터</span><ol><li class="toc-ch current"><a href="09-node.html" aria-current="page"><span class="hn">9장</span> 노드와 시스템 (bnode, temsnode.xml)</a><ol><li><a href="09-node.html#nd-def"><span class="hn">9.1</span> 노드 정의</a></li><li><a href="09-node.html#nd-bnode"><span class="hn">9.2</span> bnode 설정</a></li><li><a href="09-node.html#nd-status"><span class="hn">9.3</span> 노드 상태 보기</a></li><li><a href="09-node.html#nd-host"><span class="hn">9.4</span> 호스트 이름과 주소</a></li><li><a href="09-node.html#nd-cfgdiff"><span class="hn">9.5</span> 설정 차이 점검</a></li></ol></li><li class="toc-ch"><a href="10-datapool.html"><span class="hn">10장</span> 데이터 풀과 데이터 포인트</a></li><li class="toc-ch"><a href="11-devices.html"><span class="hn">11장</span> 장비와 데이터 맵 (cdev, temsdev.xml, temsdatamap.xml)</a></li><li class="toc-ch"><a href="12-events.html"><span class="hn">12장</span> 이벤트 (cevt)</a></li><li class="toc-ch"><a href="13-history.html"><span class="hn">13장</span> 이력 집계 (chist)</a></li><li class="toc-ch"><a href="14-asset-time.html"><span class="hn">14장</span> 시각과 시스템 정보</a></li><li class="toc-ch"><a href="15-app-framework.html"><span class="hn">15장</span> 응용 프로세스 (capp, temsapp.xml)</a></li></ol></li><li class="toc-part"><span>제4부 통신</span><ol><li class="toc-ch"><a href="16-modbus-master.html"><span class="hn">16장</span> Modbus 마스터 (amodm)</a></li><li class="toc-ch"><a href="17-modbus-slave.html"><span class="hn">17장</span> Modbus 슬레이브 (amods)</a></li><li class="toc-ch"><a href="18-slave-service.html"><span class="hn">18장</span> 슬레이브 관리 (cslv, temsslave.xml)</a></li><li class="toc-ch"><a href="19-pcs.html"><span class="hn">19장</span> PCS 연계 (apcsr)</a></li><li class="toc-ch"><a href="20-other-io.html"><span class="hn">20장</span> HI 접속과 그 밖의 입출력 (chmi, aterm, aadvgpio)</a></li></ol></li><li class="toc-part"><span>제5부 데이터 처리</span><ol><li class="toc-ch"><a href="21-amass.html"><span class="hn">21장</span> 실시간 데이터 저장 (aamass)</a></li><li class="toc-ch"><a href="22-clean.html"><span class="hn">22장</span> 파일 정리 (aclean)</a></li><li class="toc-ch"><a href="23-simulator.html"><span class="hn">23장</span> 시뮬레이터 (asim)</a></li></ol></li><li class="toc-part"><span>제6부 이중화</span><ol><li class="toc-ch"><a href="24-duplex.html"><span class="hn">24장</span> 이중화 구성</a></li><li class="toc-ch"><a href="25-duplex-tools.html"><span class="hn">25장</span> 이중화 점검 도구</a></li></ol></li><li class="toc-part"><span>제7부 도구와 문제 해결</span><ol><li class="toc-ch"><a href="26-tools.html"><span class="hn">26장</span> 운영 도구</a></li><li class="toc-ch"><a href="27-remote.html"><span class="hn">27장</span> 여러 서버 운영 스크립트</a></li><li class="toc-ch"><a href="28-troubleshooting.html"><span class="hn">28장</span> 문제 해결</a></li></ol></li><li class="toc-part"><span>부록</span><ol><li class="toc-ch"><a href="a-config-keys.html"><span class="hn">부록 A</span> 설정 키 목록</a></li><li class="toc-ch"><a href="b-commands.html"><span class="hn">부록 B</span> 명령·도구 요약</a></li><li class="toc-ch"><a href="c-files.html"><span class="hn">부록 C</span> 디렉터리와 파일</a></li><li class="toc-ch"><a href="d-messages.html"><span class="hn">부록 D</span> 주요 로그 메시지</a></li><li class="toc-ch"><a href="e-glossary.html"><span class="hn">부록 E</span> 용어집</a></li></ol></li></ol>
+    </details>
+  </aside>
+  <article class="man-body">
+    <div class="man-top"><nav class="man-crumbs" aria-label="위치"><a href="../../">문서</a> <span aria-hidden="true">›</span> <a href="../../#user">사용자 매뉴얼</a> <span aria-hidden="true">›</span> <a href="./">tems</a> <span aria-hidden="true">›</span> <span>9장</span></nav><span class="man-tools"><span class="man-ver">tems v2.7.16 기준</span><span class="man-pdfpage">PDF 47쪽</span><a class="man-pdf" href="tems-user-manual-ko.pdf" download><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 19h16"/></svg>PDF 받기 <small>A4 · 143쪽 · 6.2MB</small></a></span></div>
+    <!-- pages: 5 -->
+<h1 id="ch-9"><span class="hn">9장</span> 노드와 시스템 (bnode, temsnode.xml)<a class="hlink" href="#ch-9" aria-label="이 제목의 링크">#</a></h1>
+<h2 id="nd-def"><span class="hn">9.1</span> 노드 정의<a class="hlink" href="#nd-def" aria-label="이 제목의 링크">#</a></h2>
+<p>노드는 tems 를 실행하는 컴퓨터 한 대입니다. <code>bnode</code> 가 시작할 때 <code>cfg/temsnode.xml</code> 을 읽어 이 노드가 혼자 도는지(standalone), 짝을 이뤄 도는지(duplex) 정합니다.</p>
+<div class="hl"><pre><span></span><span class="cp">&lt;?xml version=&quot;1.0&quot; encoding=&quot;utf-8&quot;?&gt;</span>
+<span class="nt">&lt;ns_config&gt;</span>
+ <span class="nt">&lt;nodes&gt;</span>
+  <span class="nt">&lt;node</span> <span class="na">mode=</span><span class="s">&quot;standalone&quot;</span> <span class="na">portno=</span><span class="s">&quot;&quot;</span> <span class="na">primary_hostname=</span><span class="s">&quot;192.168.10.10&quot;</span> <span class="na">secondary_hostname=</span><span class="s">&quot;&quot;</span><span class="nt">/&gt;</span>
+ <span class="nt">&lt;/nodes&gt;</span>
+<span class="nt">&lt;/ns_config&gt;</span>
+</pre></div>
+
+<table>
+<thead>
+<tr>
+<th>속성</th>
+<th>뜻</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>mode</code></td>
+<td><code>standalone</code> 또는 <code>duplex</code></td>
+</tr>
+<tr>
+<td><code>primary_hostname</code></td>
+<td>Primary 노드의 주소(또는 호스트 이름)</td>
+</tr>
+<tr>
+<td><code>secondary_hostname</code></td>
+<td>Secondary 노드의 주소. standalone 이면 비움</td>
+</tr>
+<tr>
+<td><code>portno</code></td>
+<td>이중화 통신 포트. 비우면 29300 (duplex 에서만 씀)</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><code>&lt;node&gt;</code> 가 여러 줄이면 <strong>첫 줄</strong>만 씁니다. 다른 구성을 남겨 둘 때는 주석으로 막아 둡니다.</li>
+<li>duplex 에서는 이 노드의 주소가 <code>primary_hostname</code> 또는 <code>secondary_hostname</code> 중 하나와 같아야 합니다. 어느 쪽에도 없으면 standalone 으로 시작하고 경고를 남깁니다.</li>
+<li>duplex 의 다른 속성(VIP, heartbeat 두 번째 경로, witness …)은 <a href="24-duplex.html#dx-config">24장</a>에서 다룹니다.</li>
+</ul>
+<p><code>temsnode.xml</code> 을 바꾸면 tems 를 다시 시작해야 반영됩니다.</p>
+<h2 id="nd-bnode"><span class="hn">9.2</span> bnode 설정<a class="hlink" href="#nd-bnode" aria-label="이 제목의 링크">#</a></h2>
+<p><code>cfg/bnode.conf</code> 의 고유 항목은 다음과 같습니다(공통 키는 <a href="07-config-basics.html#cf-common">7장</a>).</p>
+<table>
+<thead>
+<tr>
+<th>이름</th>
+<th>기본</th>
+<th>설명</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>nodefilepath</code></td>
+<td><code>cfg/temsnode.xml</code></td>
+<td>노드 정의 파일</td>
+</tr>
+<tr>
+<td><code>node_sync_timeoutmsec</code></td>
+<td></td>
+<td>이중화 동기화 응답 제한 시간(ms). 보통 쓰지 않음</td>
+</tr>
+</tbody>
+</table>
+<h2 id="nd-status"><span class="hn">9.3</span> 노드 상태 보기<a class="hlink" href="#nd-status" aria-label="이 제목의 링크">#</a></h2>
+<p>노드 상태는 데이터 풀 <code>node</code> 에 있습니다. <code>temstpool</code> 에서 <code>node</code> 풀을 고르면 다음 항목이 보입니다. 맨 위 줄에도 노드 상태(<code>standalone</code>, <code>active</code>, <code>standby</code> …)가 나옵니다.</p>
+<table>
+<thead>
+<tr>
+<th>항목</th>
+<th>값</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>mode</code></td>
+<td>standalone / duplex</td>
+</tr>
+<tr>
+<td><code>portno</code></td>
+<td>이중화 통신 포트</td>
+</tr>
+<tr>
+<td><code>priority</code></td>
+<td>이 노드가 primary 인지 secondary 인지</td>
+</tr>
+<tr>
+<td><code>p_hostname</code>, <code>s_hostname</code></td>
+<td>두 노드의 주소</td>
+</tr>
+<tr>
+<td><code>p_node</code>, <code>s_node</code></td>
+<td>각 노드의 역할: active / standby</td>
+</tr>
+<tr>
+<td><code>p_sts</code>, <code>s_sts</code></td>
+<td>각 노드의 실행 상태: online / offline</td>
+</tr>
+<tr>
+<td><code>epoch</code> 부터 오른쪽</td>
+<td>이중화 상세 (전환 이유, witness, heartbeat …). <a href="24-duplex.html">24장</a></td>
+</tr>
+</tbody>
+</table>
+<p>이중화 노드는 <a href="25-duplex-tools.html#dt-stat"><code>temsdupstat</code></a>으로 한 줄 요약을 보는 편이 편합니다. 로그 줄의 둘째 칸(<code>S</code>, <code>A</code>, <code>B</code>, <code>@</code>)도 노드 상태를 보여 줍니다(<a href="08-logs.html#log-format">로그 읽는 법</a>).</p>
+<h2 id="nd-host"><span class="hn">9.4</span> 호스트 이름과 주소<a class="hlink" href="#nd-host" aria-label="이 제목의 링크">#</a></h2>
+<p>tems 의 프로세스는 메시지를 주고받을 때 자기 호스트 이름을 씁니다. 다음을 지키면 문제가 적습니다.</p>
+<ul>
+<li>노드마다 호스트 이름을 다르게 합니다(<code>hostname</code> 명령으로 확인).</li>
+<li><code>/etc/hosts</code> 에 자기 호스트 이름이 <code>127.0.1.1</code> 또는 실제 주소로 적혀 있어야 합니다. 이름을 풀지 못하면 메시지 등록이 늦어지거나 실패합니다.</li>
+<li><code>temsnode.xml</code> 의 주소에는 가능하면 <strong>IP 주소</strong>를 씁니다. 이름을 쓰면 DNS 가 안 될 때 이중화가 상대를 찾지 못합니다.</li>
+</ul>
+<h2 id="nd-cfgdiff"><span class="hn">9.5</span> 설정 차이 점검<a class="hlink" href="#nd-cfgdiff" aria-label="이 제목의 링크">#</a></h2>
+<p>이중화에서 두 노드의 설정이 다르면 전환한 뒤 동작이 달라집니다. <code>bnode</code> 는 두 노드가 <strong>실제로 쓰는 설정 파일</strong>(<code>temsconfig.xml</code> 에서 시작해 거기 적힌 <code>.conf</code>, <code>.xml</code> 을 따라감)을 비교해, 다르면 경고를 냅니다.</p>
+<ul>
+<li>주석, 빈 줄, 공백, 줄 끝(CRLF/LF) 차이는 무시합니다. 그 밖의 값은 <code>log_level</code> 하나만 달라도 차이로 봅니다.</li>
+<li>시작 5초 뒤, 그 뒤 5분마다, 상대가 다시 보이면 2초 뒤에 비교합니다.</li>
+<li>차이가 있으면 시스템 이벤트(<code>DUPLEX</code>, 레벨 W)와 <code>bnode</code> 로그에 파일 목록이 남습니다. 모두 같아지면 <code>Cleared - …</code> 이벤트가 납니다.</li>
+<li>다른 파일 목록은 <a href="25-duplex-tools.html#dt-check"><code>temsdupcheck</code></a>로도 볼 수 있습니다.</li>
+</ul>
+<p><code>temsnode.xml</code> 은 노드마다 같아야 하지만 비교 대상에서는 빠지고 따로 점검합니다.</p>
+    <nav class="man-pager" aria-label="앞뒤 장"><a class="prev" href="08-logs.html"><small>이전</small>8장 로그</a><a class="next" href="10-datapool.html"><small>다음</small>10장 데이터 풀과 데이터 포인트</a></nav>
+  </article>
+  <nav class="man-onpage" aria-label="이 장의 내용"><b>이 장의 내용</b><ol><li class="lv2"><a href="#nd-def"><span class="hn">9.1</span> 노드 정의</a></li><li class="lv2"><a href="#nd-bnode"><span class="hn">9.2</span> bnode 설정</a></li><li class="lv2"><a href="#nd-status"><span class="hn">9.3</span> 노드 상태 보기</a></li><li class="lv2"><a href="#nd-host"><span class="hn">9.4</span> 호스트 이름과 주소</a></li><li class="lv2"><a href="#nd-cfgdiff"><span class="hn">9.5</span> 설정 차이 점검</a></li></ol></nav>
+</div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="top">
+      <div>
+        <a class="brand" href="../../../"><img src="../../../assets/logo.png" alt="bronto"></a>
+        <p>브론토는 에너지 설비 제어 엔진 tems, 원격 운영 도구 tOps, 배포·라이센스 플랫폼 tVault 를 개발합니다.</p>
+      </div>
+      <div>
+        <h4>제품</h4>
+        <ul>
+          <li><a href="../../../tems/">tems</a></li>
+          <li><a href="../../../tops/">tOps</a></li>
+          <li><a href="../../../tvault/">tVault</a></li>
+          <li><a href="../../../#together">함께 쓰기</a></li>
+          <li><a href="../../../trial/">tdoctor 무료 평가판</a></li>
+          <li><a href="../../">문서</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>문의</h4>
+        <ul>
+          <li><a href="../../../contact/">문의</a></li>
+          <li><a href="mailto:contact@bronto.co.kr">contact@bronto.co.kr</a></li>
+          <li><a href="../../../privacy/">개인정보 처리방침</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="bottom">
+      <span>© <span id="year">2026</span> 브론토 bronto. All rights reserved.</span>
+      <span>bronto.co.kr</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../../../assets/main.js"></script>
+</body>
+</html>

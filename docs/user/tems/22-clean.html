@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>22장 파일 정리 (aclean) - tems 사용자 매뉴얼 | 브론토</title>
+<meta name="description" content="tems 사용자 매뉴얼 22장 파일 정리 (aclean)">
+<meta property="og:title" content="22장 파일 정리 (aclean) - tems 사용자 매뉴얼">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.bronto.co.kr/docs/user/tems/22-clean.html">
+<meta property="og:site_name" content="브론토 bronto">
+<meta property="og:locale" content="ko_KR">
+<link rel="canonical" href="https://www.bronto.co.kr/docs/user/tems/22-clean.html">
+<meta name="theme-color" content="#0b1626">
+<link rel="icon" href="../../../favicon.ico" sizes="any">
+<link rel="icon" href="../../../assets/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<link rel="stylesheet" href="../../../assets/manual.css">
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../../../" aria-label="브론토 홈"><img src="../../../assets/logo.png" alt="bronto"></a>
+    <button class="menu-btn" aria-label="메뉴" aria-expanded="false" aria-controls="nav">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav class="nav" id="nav">
+      <a href="../../../tems/">tems</a>
+      <a href="../../../tops/">tOps</a>
+      <a href="../../../tvault/">tVault</a>
+      <a href="../../../#solutions">적용 분야</a>
+      <a href="../../../#together">함께 쓰기</a>
+      <details class="nav-menu" data-current>
+        <summary>문서</summary>
+        <div class="nav-panel">
+          <div class="nav-group">
+            <a class="nav-group-title" href="../../#user">사용자 매뉴얼</a>
+            <a href="./" aria-current="page">tems</a>
+            <a class="nav-soon" href="../tops/">tOps <small>준비 중</small></a>
+            <a class="nav-soon" href="../tvault/">tVault <small>준비 중</small></a>
+            <a class="nav-soon" href="../hi/">HI <small>준비 중</small></a>
+          </div>
+          <div class="nav-group">
+            <a class="nav-group-title" href="../../#maint">유지보수 매뉴얼</a>
+            <a class="nav-soon" href="../../maint/tems/">tems <small>준비 중</small></a>
+            <a class="nav-soon" href="../../maint/tops/">tOps <small>준비 중</small></a>
+            <a class="nav-soon" href="../../maint/tvault/">tVault <small>준비 중</small></a>
+            <a href="../../maint/hi/">HI</a>
+          </div>
+          <a class="nav-panel-all" href="../../">전체 문서 보기</a>
+        </div>
+      </details>
+      <a class="nav-trial" href="../../../trial/">무료 평가판</a>
+      <a href="../../../contact/">문의</a>
+      
+<details class="lang-menu">
+        <summary><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg><span>한국어</span></summary>
+        <div class="lang-list"><a href="../../" hreflang="ko" lang="ko" data-lang="ko" aria-current="true">한국어</a><a href="../../../en/docs/" hreflang="en" lang="en" data-lang="en">English</a><a href="../../../ja/docs/" hreflang="ja" lang="ja" data-lang="ja">日本語</a><a href="../../../zh/docs/" hreflang="zh-CN" lang="zh-CN" data-lang="zh">简体中文</a></div>
+      </details>
+
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="man">
+<div class="wrap man-layout">
+  <aside class="man-side">
+    <details class="man-side-box" open>
+      <summary><a href="./">tems 사용자 매뉴얼</a></summary>
+      <ol class="man-toc"><li class="toc-part"><ol><li class="toc-ch"><a href="00-preface.html"><span class="hn"></span> 이 매뉴얼에 대하여</a></li></ol></li><li class="toc-part"><span>제1부 시작하기</span><ol><li class="toc-ch"><a href="01-overview.html"><span class="hn">1장</span> tems 개요</a></li><li class="toc-ch"><a href="02-install.html"><span class="hn">2장</span> 설치</a></li><li class="toc-ch"><a href="03-quickstart.html"><span class="hn">3장</span> 빠른 시작</a></li></ol></li><li class="toc-part"><span>제2부 운전과 관리</span><ol><li class="toc-ch"><a href="04-commands.html"><span class="hn">4장</span> tems 명령</a></li><li class="toc-ch"><a href="05-processes.html"><span class="hn">5장</span> 프로세스 구성 (temsconfig.xml)</a></li><li class="toc-ch"><a href="06-service.html"><span class="hn">6장</span> 서비스로 운전하기</a></li><li class="toc-ch"><a href="07-config-basics.html"><span class="hn">7장</span> 설정 파일 공통 규칙</a></li><li class="toc-ch"><a href="08-logs.html"><span class="hn">8장</span> 로그</a></li></ol></li><li class="toc-part"><span>제3부 시스템과 데이터</span><ol><li class="toc-ch"><a href="09-node.html"><span class="hn">9장</span> 노드와 시스템 (bnode, temsnode.xml)</a></li><li class="toc-ch"><a href="10-datapool.html"><span class="hn">10장</span> 데이터 풀과 데이터 포인트</a></li><li class="toc-ch"><a href="11-devices.html"><span class="hn">11장</span> 장비와 데이터 맵 (cdev, temsdev.xml, temsdatamap.xml)</a></li><li class="toc-ch"><a href="12-events.html"><span class="hn">12장</span> 이벤트 (cevt)</a></li><li class="toc-ch"><a href="13-history.html"><span class="hn">13장</span> 이력 집계 (chist)</a></li><li class="toc-ch"><a href="14-asset-time.html"><span class="hn">14장</span> 시각과 시스템 정보</a></li><li class="toc-ch"><a href="15-app-framework.html"><span class="hn">15장</span> 응용 프로세스 (capp, temsapp.xml)</a></li></ol></li><li class="toc-part"><span>제4부 통신</span><ol><li class="toc-ch"><a href="16-modbus-master.html"><span class="hn">16장</span> Modbus 마스터 (amodm)</a></li><li class="toc-ch"><a href="17-modbus-slave.html"><span class="hn">17장</span> Modbus 슬레이브 (amods)</a></li><li class="toc-ch"><a href="18-slave-service.html"><span class="hn">18장</span> 슬레이브 관리 (cslv, temsslave.xml)</a></li><li class="toc-ch"><a href="19-pcs.html"><span class="hn">19장</span> PCS 연계 (apcsr)</a></li><li class="toc-ch"><a href="20-other-io.html"><span class="hn">20장</span> HI 접속과 그 밖의 입출력 (chmi, aterm, aadvgpio)</a></li></ol></li><li class="toc-part"><span>제5부 데이터 처리</span><ol><li class="toc-ch"><a href="21-amass.html"><span class="hn">21장</span> 실시간 데이터 저장 (aamass)</a></li><li class="toc-ch current"><a href="22-clean.html" aria-current="page"><span class="hn">22장</span> 파일 정리 (aclean)</a><ol><li><a href="22-clean.html#cl-concept"><span class="hn">22.1</span> 개요</a></li><li><a href="22-clean.html#cl-xml"><span class="hn">22.2</span> temsclean.xml</a></li><li><a href="22-clean.html#cl-test"><span class="hn">22.3</span> 규칙 시험</a></li><li><a href="22-clean.html#cl-disk"><span class="hn">22.4</span> 디스크 관리</a></li></ol></li><li class="toc-ch"><a href="23-simulator.html"><span class="hn">23장</span> 시뮬레이터 (asim)</a></li></ol></li><li class="toc-part"><span>제6부 이중화</span><ol><li class="toc-ch"><a href="24-duplex.html"><span class="hn">24장</span> 이중화 구성</a></li><li class="toc-ch"><a href="25-duplex-tools.html"><span class="hn">25장</span> 이중화 점검 도구</a></li></ol></li><li class="toc-part"><span>제7부 도구와 문제 해결</span><ol><li class="toc-ch"><a href="26-tools.html"><span class="hn">26장</span> 운영 도구</a></li><li class="toc-ch"><a href="27-remote.html"><span class="hn">27장</span> 여러 서버 운영 스크립트</a></li><li class="toc-ch"><a href="28-troubleshooting.html"><span class="hn">28장</span> 문제 해결</a></li></ol></li><li class="toc-part"><span>부록</span><ol><li class="toc-ch"><a href="a-config-keys.html"><span class="hn">부록 A</span> 설정 키 목록</a></li><li class="toc-ch"><a href="b-commands.html"><span class="hn">부록 B</span> 명령·도구 요약</a></li><li class="toc-ch"><a href="c-files.html"><span class="hn">부록 C</span> 디렉터리와 파일</a></li><li class="toc-ch"><a href="d-messages.html"><span class="hn">부록 D</span> 주요 로그 메시지</a></li><li class="toc-ch"><a href="e-glossary.html"><span class="hn">부록 E</span> 용어집</a></li></ol></li></ol>
+    </details>
+  </aside>
+  <article class="man-body">
+    <div class="man-top"><nav class="man-crumbs" aria-label="위치"><a href="../../">문서</a> <span aria-hidden="true">›</span> <a href="../../#user">사용자 매뉴얼</a> <span aria-hidden="true">›</span> <a href="./">tems</a> <span aria-hidden="true">›</span> <span>22장</span></nav><span class="man-tools"><span class="man-ver">tems v2.7.16 기준</span><span class="man-pdfpage">PDF 99쪽</span><a class="man-pdf" href="tems-user-manual-ko.pdf" download><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 19h16"/></svg>PDF 받기 <small>A4 · 143쪽 · 6.2MB</small></a></span></div>
+    <!-- pages: 4 -->
+<h1 id="ch-22"><span class="hn">22장</span> 파일 정리 (aclean)<a class="hlink" href="#ch-22" aria-label="이 제목의 링크">#</a></h1>
+<h2 id="cl-concept"><span class="hn">22.1</span> 개요<a class="hlink" href="#cl-concept" aria-label="이 제목의 링크">#</a></h2>
+<p><code>aclean</code> 은 매일 정한 시각에 오래된 파일(로그, 실시간 저장 파일 …)을 지웁니다. 파일 이름 안의 <strong>날짜</strong>를 보고 판단합니다.</p>
+<table>
+<thead>
+<tr>
+<th><code>aclean.conf</code> 항목</th>
+<th>기본</th>
+<th>설명</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>config_clean</code></td>
+<td></td>
+<td>정리 규칙 파일 (<code>cfg/temsclean.xml</code>)</td>
+</tr>
+<tr>
+<td><code>TEST_MODE</code></td>
+<td>N</td>
+<td><code>Y</code> 면 지우지 않고 지울 파일을 로그에만 남김</td>
+</tr>
+</tbody>
+</table>
+<div class="admonition warning">
+<p class="admonition-title">TEST_MODE 를 확인합니다</p>
+<p>샘플 <code>aclean.conf</code> 에는 <code>TEST_MODE=Y</code> 가 들어 있습니다. 이 상태에서는 아무 파일도 지우지 않습니다. 규칙을 확인한 뒤 <code>TEST_MODE=N</code> 으로 바꿉니다.</p>
+</div>
+<h2 id="cl-xml"><span class="hn">22.2</span> temsclean.xml<a class="hlink" href="#cl-xml" aria-label="이 제목의 링크">#</a></h2>
+<div class="hl"><pre><span></span><span class="cp">&lt;?xml version=&quot;1.0&quot; encoding=&quot;utf-8&quot;?&gt;</span>
+<span class="nt">&lt;ns_config&gt;</span>
+ <span class="nt">&lt;acleans&gt;</span>
+  <span class="nt">&lt;aclean</span> <span class="na">runhhmm=</span><span class="s">&quot;03:05&quot;</span> <span class="na">remove=</span><span class="s">&quot;true&quot;</span> <span class="na">dir=</span><span class="s">&quot;amass&quot;</span> <span class="na">recursive=</span><span class="s">&quot;false&quot;</span> <span class="na">thedaybefore=</span><span class="s">&quot;35&quot;</span> <span class="na">compare=</span><span class="s">&quot;le&quot;</span> <span class="na">pattern=</span><span class="s">&quot;*YYYY-MM-DD*&quot;</span>     <span class="na">description=</span><span class="s">&quot;실시간 저장 파일&quot;</span> <span class="nt">/&gt;</span>
+  <span class="nt">&lt;aclean</span> <span class="na">runhhmm=</span><span class="s">&quot;03:10&quot;</span> <span class="na">remove=</span><span class="s">&quot;true&quot;</span> <span class="na">dir=</span><span class="s">&quot;log&quot;</span>   <span class="na">recursive=</span><span class="s">&quot;true&quot;</span>  <span class="na">thedaybefore=</span><span class="s">&quot;30&quot;</span> <span class="na">compare=</span><span class="s">&quot;lt&quot;</span> <span class="na">pattern=</span><span class="s">&quot;*YYYY-MM-DD*.log&quot;</span> <span class="na">description=</span><span class="s">&quot;날짜별 로그&quot;</span> <span class="nt">/&gt;</span>
+ <span class="nt">&lt;/acleans&gt;</span>
+<span class="nt">&lt;/ns_config&gt;</span>
+</pre></div>
+
+<table>
+<thead>
+<tr>
+<th>속성</th>
+<th>뜻</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>runhhmm</code></td>
+<td>매일 실행할 시각 <code>hh:mm</code></td>
+</tr>
+<tr>
+<td><code>remove</code></td>
+<td><code>true</code> 면 지움</td>
+</tr>
+<tr>
+<td><code>dir</code></td>
+<td>대상 디렉터리 (<code>RUNTIME_HOME</code> 기준)</td>
+</tr>
+<tr>
+<td><code>recursive</code></td>
+<td><code>true</code> 면 하위 디렉터리까지</td>
+</tr>
+<tr>
+<td><code>pattern</code></td>
+<td>파일 이름 형식. <code>YYYY</code>, <code>MM</code>, <code>DD</code> 자리에서 날짜를 읽음. <code>*</code> 는 아무 글자</td>
+</tr>
+<tr>
+<td><code>thedaybefore</code></td>
+<td>기준일 = 오늘 - 이 날수</td>
+</tr>
+<tr>
+<td><code>compare</code></td>
+<td>파일 날짜와 기준일의 비교: <code>lt</code>(이전), <code>le</code>(같거나 이전), <code>eq</code>, <code>ne</code>, <code>ge</code>, <code>gt</code></td>
+</tr>
+<tr>
+<td><code>description</code></td>
+<td>설명 (로그용)</td>
+</tr>
+</tbody>
+</table>
+<p>예를 들어 <code>thedaybefore="35" compare="le"</code> 는 "35일 전이거나 그보다 오래된 날짜의 파일" 을 지웁니다.</p>
+<ul>
+<li>이름에 날짜가 없는 파일은 패턴에 맞지 않으므로 지우지 않습니다. <code>unify</code> 모드의 로그(<code>temsamodm_01.log</code>)는 크기로 돌려 쓰므로 정리할 필요가 없습니다(<a href="08-logs.html#log-rotate">로그 돌려쓰기</a>).</li>
+<li>규칙이나 <code>aclean.conf</code> 를 바꾼 뒤에는 <code>tems - reload_config aclean 0</code> 으로 반영합니다. <code>aclean.conf</code> 와 규칙 파일을 함께 다시 읽고, 정리 시각을 새 규칙으로 다시 잡습니다. 규칙 파일을 읽지 못하면(파일 없음, XML 오류) 예전 규칙을 그대로 쓰고 로그에 <code>fail to reload clean rules.</code> 를 남깁니다. 성공하면 <code>clean rules reloaded. N rule(s).</code> 가 남습니다.</li>
+<li>v2.7.15 의 <code>reload_config</code> 는 <code>aclean.conf</code> 만 다시 읽습니다. 규칙을 바꿨다면 <code>tems - procstop aclean 0</code> 으로 다시 띄웁니다.</li>
+</ul>
+<h2 id="cl-test"><span class="hn">22.3</span> 규칙 시험<a class="hlink" href="#cl-test" aria-label="이 제목의 링크">#</a></h2>
+<ol>
+<li><code>TEST_MODE=Y</code> 로 두고 <code>runhhmm</code> 을 몇 분 뒤로 맞춥니다.</li>
+<li>그 시각이 지나면 <code>log/temsaclean_00.log</code> 에 지울 파일 목록이 남습니다(<code>log_level=debug</code> 일 때 <code>will delete file (…)</code>).</li>
+<li>목록이 맞으면 <code>TEST_MODE=N</code>, <code>runhhmm</code> 을 원래 시각으로 돌리고 <code>procstop aclean 0</code> 으로 다시 띄웁니다.</li>
+</ol>
+<h2 id="cl-disk"><span class="hn">22.4</span> 디스크 관리<a class="hlink" href="#cl-disk" aria-label="이 제목의 링크">#</a></h2>
+<table>
+<thead>
+<tr>
+<th>디렉터리</th>
+<th>늘어나는 것</th>
+<th>정리</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>log/</code></td>
+<td>로그 (<code>unify</code> 는 프로세스마다 최대 2개 파일)</td>
+<td>날짜 모드라면 aclean</td>
+</tr>
+<tr>
+<td><code>amass/</code></td>
+<td>실시간 저장</td>
+<td>aclean</td>
+</tr>
+<tr>
+<td><code>event/</code></td>
+<td>이벤트 파일 1개</td>
+<td>개수·날수 제한 (<a href="12-events.html#ev-file">12장</a>)</td>
+</tr>
+<tr>
+<td><code>data/</code></td>
+<td>백업, 이력</td>
+<td>크기 고정</td>
+</tr>
+</tbody>
+</table>
+<p><code>df -h $RUNTIME_HOME</code> 으로 남은 용량을 보고, 80% 를 넘으면 보관 기간을 줄이거나 저장 주기를 늘립니다. overlay 루트를 쓰는 보드는 <code>log</code>, <code>amass</code> 가 RAM 에 있을 수 있으므로 더 짧게 둡니다(<a href="06-service.html#sv-overlay">overlay 보드</a>).</p>
+    <nav class="man-pager" aria-label="앞뒤 장"><a class="prev" href="21-amass.html"><small>이전</small>21장 실시간 데이터 저장 (aamass)</a><a class="next" href="23-simulator.html"><small>다음</small>23장 시뮬레이터 (asim)</a></nav>
+  </article>
+  <nav class="man-onpage" aria-label="이 장의 내용"><b>이 장의 내용</b><ol><li class="lv2"><a href="#cl-concept"><span class="hn">22.1</span> 개요</a></li><li class="lv2"><a href="#cl-xml"><span class="hn">22.2</span> temsclean.xml</a></li><li class="lv2"><a href="#cl-test"><span class="hn">22.3</span> 규칙 시험</a></li><li class="lv2"><a href="#cl-disk"><span class="hn">22.4</span> 디스크 관리</a></li></ol></nav>
+</div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="top">
+      <div>
+        <a class="brand" href="../../../"><img src="../../../assets/logo.png" alt="bronto"></a>
+        <p>브론토는 에너지 설비 제어 엔진 tems, 원격 운영 도구 tOps, 배포·라이센스 플랫폼 tVault 를 개발합니다.</p>
+      </div>
+      <div>
+        <h4>제품</h4>
+        <ul>
+          <li><a href="../../../tems/">tems</a></li>
+          <li><a href="../../../tops/">tOps</a></li>
+          <li><a href="../../../tvault/">tVault</a></li>
+          <li><a href="../../../#together">함께 쓰기</a></li>
+          <li><a href="../../../trial/">tdoctor 무료 평가판</a></li>
+          <li><a href="../../">문서</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>문의</h4>
+        <ul>
+          <li><a href="../../../contact/">문의</a></li>
+          <li><a href="mailto:contact@bronto.co.kr">contact@bronto.co.kr</a></li>
+          <li><a href="../../../privacy/">개인정보 처리방침</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="bottom">
+      <span>© <span id="year">2026</span> 브론토 bronto. All rights reserved.</span>
+      <span>bronto.co.kr</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../../../assets/main.js"></script>
+</body>
+</html>

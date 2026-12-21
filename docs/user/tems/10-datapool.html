@@ -1,0 +1,596 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>10장 데이터 풀과 데이터 포인트 - tems 사용자 매뉴얼 | 브론토</title>
+<meta name="description" content="tems 사용자 매뉴얼 10장 데이터 풀과 데이터 포인트">
+<meta property="og:title" content="10장 데이터 풀과 데이터 포인트 - tems 사용자 매뉴얼">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.bronto.co.kr/docs/user/tems/10-datapool.html">
+<meta property="og:site_name" content="브론토 bronto">
+<meta property="og:locale" content="ko_KR">
+<link rel="canonical" href="https://www.bronto.co.kr/docs/user/tems/10-datapool.html">
+<meta name="theme-color" content="#0b1626">
+<link rel="icon" href="../../../favicon.ico" sizes="any">
+<link rel="icon" href="../../../assets/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<link rel="stylesheet" href="../../../assets/manual.css">
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../../../" aria-label="브론토 홈"><img src="../../../assets/logo.png" alt="bronto"></a>
+    <button class="menu-btn" aria-label="메뉴" aria-expanded="false" aria-controls="nav">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav class="nav" id="nav">
+      <a href="../../../tems/">tems</a>
+      <a href="../../../tops/">tOps</a>
+      <a href="../../../tvault/">tVault</a>
+      <a href="../../../#solutions">적용 분야</a>
+      <a href="../../../#together">함께 쓰기</a>
+      <details class="nav-menu" data-current>
+        <summary>문서</summary>
+        <div class="nav-panel">
+          <div class="nav-group">
+            <a class="nav-group-title" href="../../#user">사용자 매뉴얼</a>
+            <a href="./" aria-current="page">tems</a>
+            <a class="nav-soon" href="../tops/">tOps <small>준비 중</small></a>
+            <a class="nav-soon" href="../tvault/">tVault <small>준비 중</small></a>
+            <a class="nav-soon" href="../hi/">HI <small>준비 중</small></a>
+          </div>
+          <div class="nav-group">
+            <a class="nav-group-title" href="../../#maint">유지보수 매뉴얼</a>
+            <a class="nav-soon" href="../../maint/tems/">tems <small>준비 중</small></a>
+            <a class="nav-soon" href="../../maint/tops/">tOps <small>준비 중</small></a>
+            <a class="nav-soon" href="../../maint/tvault/">tVault <small>준비 중</small></a>
+            <a href="../../maint/hi/">HI</a>
+          </div>
+          <a class="nav-panel-all" href="../../">전체 문서 보기</a>
+        </div>
+      </details>
+      <a class="nav-trial" href="../../../trial/">무료 평가판</a>
+      <a href="../../../contact/">문의</a>
+      
+<details class="lang-menu">
+        <summary><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg><span>한국어</span></summary>
+        <div class="lang-list"><a href="../../" hreflang="ko" lang="ko" data-lang="ko" aria-current="true">한국어</a><a href="../../../en/docs/" hreflang="en" lang="en" data-lang="en">English</a><a href="../../../ja/docs/" hreflang="ja" lang="ja" data-lang="ja">日本語</a><a href="../../../zh/docs/" hreflang="zh-CN" lang="zh-CN" data-lang="zh">简体中文</a></div>
+      </details>
+
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="man">
+<div class="wrap man-layout">
+  <aside class="man-side">
+    <details class="man-side-box" open>
+      <summary><a href="./">tems 사용자 매뉴얼</a></summary>
+      <ol class="man-toc"><li class="toc-part"><ol><li class="toc-ch"><a href="00-preface.html"><span class="hn"></span> 이 매뉴얼에 대하여</a></li></ol></li><li class="toc-part"><span>제1부 시작하기</span><ol><li class="toc-ch"><a href="01-overview.html"><span class="hn">1장</span> tems 개요</a></li><li class="toc-ch"><a href="02-install.html"><span class="hn">2장</span> 설치</a></li><li class="toc-ch"><a href="03-quickstart.html"><span class="hn">3장</span> 빠른 시작</a></li></ol></li><li class="toc-part"><span>제2부 운전과 관리</span><ol><li class="toc-ch"><a href="04-commands.html"><span class="hn">4장</span> tems 명령</a></li><li class="toc-ch"><a href="05-processes.html"><span class="hn">5장</span> 프로세스 구성 (temsconfig.xml)</a></li><li class="toc-ch"><a href="06-service.html"><span class="hn">6장</span> 서비스로 운전하기</a></li><li class="toc-ch"><a href="07-config-basics.html"><span class="hn">7장</span> 설정 파일 공통 규칙</a></li><li class="toc-ch"><a href="08-logs.html"><span class="hn">8장</span> 로그</a></li></ol></li><li class="toc-part"><span>제3부 시스템과 데이터</span><ol><li class="toc-ch"><a href="09-node.html"><span class="hn">9장</span> 노드와 시스템 (bnode, temsnode.xml)</a></li><li class="toc-ch current"><a href="10-datapool.html" aria-current="page"><span class="hn">10장</span> 데이터 풀과 데이터 포인트</a><ol><li><a href="10-datapool.html#dp-concept"><span class="hn">10.1</span> 데이터 풀(tpool) 개념</a></li><li><a href="10-datapool.html#dp-flag"><span class="hn">10.2</span> 값과 품질</a></li><li><a href="10-datapool.html#dp-io"><span class="hn">10.3</span> 계측과 제어 포인트</a></li><li><a href="10-datapool.html#dp-backup"><span class="hn">10.4</span> 백업과 복원</a></li><li><a href="10-datapool.html#dp-viewer"><span class="hn">10.5</span> temstpool 로 보기</a></li><li><a href="10-datapool.html#dp-link"><span class="hn">10.6</span> link : 응용의 고정 번호 잇기</a></li><li><a href="10-datapool.html#dp-design"><span class="hn">10.7</span> 포인트 설계 예</a></li></ol></li><li class="toc-ch"><a href="11-devices.html"><span class="hn">11장</span> 장비와 데이터 맵 (cdev, temsdev.xml, temsdatamap.xml)</a></li><li class="toc-ch"><a href="12-events.html"><span class="hn">12장</span> 이벤트 (cevt)</a></li><li class="toc-ch"><a href="13-history.html"><span class="hn">13장</span> 이력 집계 (chist)</a></li><li class="toc-ch"><a href="14-asset-time.html"><span class="hn">14장</span> 시각과 시스템 정보</a></li><li class="toc-ch"><a href="15-app-framework.html"><span class="hn">15장</span> 응용 프로세스 (capp, temsapp.xml)</a></li></ol></li><li class="toc-part"><span>제4부 통신</span><ol><li class="toc-ch"><a href="16-modbus-master.html"><span class="hn">16장</span> Modbus 마스터 (amodm)</a></li><li class="toc-ch"><a href="17-modbus-slave.html"><span class="hn">17장</span> Modbus 슬레이브 (amods)</a></li><li class="toc-ch"><a href="18-slave-service.html"><span class="hn">18장</span> 슬레이브 관리 (cslv, temsslave.xml)</a></li><li class="toc-ch"><a href="19-pcs.html"><span class="hn">19장</span> PCS 연계 (apcsr)</a></li><li class="toc-ch"><a href="20-other-io.html"><span class="hn">20장</span> HI 접속과 그 밖의 입출력 (chmi, aterm, aadvgpio)</a></li></ol></li><li class="toc-part"><span>제5부 데이터 처리</span><ol><li class="toc-ch"><a href="21-amass.html"><span class="hn">21장</span> 실시간 데이터 저장 (aamass)</a></li><li class="toc-ch"><a href="22-clean.html"><span class="hn">22장</span> 파일 정리 (aclean)</a></li><li class="toc-ch"><a href="23-simulator.html"><span class="hn">23장</span> 시뮬레이터 (asim)</a></li></ol></li><li class="toc-part"><span>제6부 이중화</span><ol><li class="toc-ch"><a href="24-duplex.html"><span class="hn">24장</span> 이중화 구성</a></li><li class="toc-ch"><a href="25-duplex-tools.html"><span class="hn">25장</span> 이중화 점검 도구</a></li></ol></li><li class="toc-part"><span>제7부 도구와 문제 해결</span><ol><li class="toc-ch"><a href="26-tools.html"><span class="hn">26장</span> 운영 도구</a></li><li class="toc-ch"><a href="27-remote.html"><span class="hn">27장</span> 여러 서버 운영 스크립트</a></li><li class="toc-ch"><a href="28-troubleshooting.html"><span class="hn">28장</span> 문제 해결</a></li></ol></li><li class="toc-part"><span>부록</span><ol><li class="toc-ch"><a href="a-config-keys.html"><span class="hn">부록 A</span> 설정 키 목록</a></li><li class="toc-ch"><a href="b-commands.html"><span class="hn">부록 B</span> 명령·도구 요약</a></li><li class="toc-ch"><a href="c-files.html"><span class="hn">부록 C</span> 디렉터리와 파일</a></li><li class="toc-ch"><a href="d-messages.html"><span class="hn">부록 D</span> 주요 로그 메시지</a></li><li class="toc-ch"><a href="e-glossary.html"><span class="hn">부록 E</span> 용어집</a></li></ol></li></ol>
+    </details>
+  </aside>
+  <article class="man-body">
+    <div class="man-top"><nav class="man-crumbs" aria-label="위치"><a href="../../">문서</a> <span aria-hidden="true">›</span> <a href="../../#user">사용자 매뉴얼</a> <span aria-hidden="true">›</span> <a href="./">tems</a> <span aria-hidden="true">›</span> <span>10장</span></nav><span class="man-tools"><span class="man-ver">tems v2.7.16 기준</span><span class="man-pdfpage">PDF 49쪽</span><a class="man-pdf" href="tems-user-manual-ko.pdf" download><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 19h16"/></svg>PDF 받기 <small>A4 · 143쪽 · 6.2MB</small></a></span></div>
+    <!-- pages: 12 -->
+<h1 id="ch-10"><span class="hn">10장</span> 데이터 풀과 데이터 포인트<a class="hlink" href="#ch-10" aria-label="이 제목의 링크">#</a></h1>
+<h2 id="dp-concept"><span class="hn">10.1</span> 데이터 풀(tpool) 개념<a class="hlink" href="#dp-concept" aria-label="이 제목의 링크">#</a></h2>
+<p>데이터 풀은 tems 의 모든 프로세스가 함께 보는 <strong>공유 메모리 표</strong>입니다. 장비 통신 프로세스가 읽은 값을 쓰면 다른 프로세스(HI 세션, 슬레이브, 응용, 저장)가 곧바로 같은 값을 봅니다.</p>
+<ul>
+<li>데이터 풀은 <code>bomni</code> 가 시작할 때 만들고, tems 를 정지하면 없어집니다. 포트 번호가 키이므로 포트가 다른 tems 끼리는 풀도 따로입니다.</li>
+<li>풀마다 줄 수(최대 포인트 수)가 정해져 있습니다. 줄 번호 <code>pointno</code> 는 1 부터입니다.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>풀</th>
+<th>최대</th>
+<th>쓰는 프로세스</th>
+<th>내용</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>drepo</code></td>
+<td>50,000</td>
+<td>장비 통신, <code>cdata</code>, 슬레이브, HI</td>
+<td>계측값, 제어값</td>
+</tr>
+<tr>
+<td><code>algo</code></td>
+<td>50,000</td>
+<td>응용</td>
+<td>응용이 계산한 값, 운전 설정값</td>
+</tr>
+<tr>
+<td><code>link</code></td>
+<td>50,000</td>
+<td><code>cdev</code>(적재), 응용</td>
+<td>응용이 쓰는 번호 → 실제 포인트</td>
+</tr>
+<tr>
+<td><code>map</code>, <code>dmap</code>, <code>mapindex</code>, <code>coilin</code></td>
+<td>50,000</td>
+<td><code>cdev</code>(적재), 장비 통신</td>
+<td>데이터 맵 (<a href="11-devices.html">11장</a>)</td>
+</tr>
+<tr>
+<td><code>smapin</code>, <code>smapout</code></td>
+<td>50,000 / 1,000</td>
+<td><code>cslv</code>(적재), 슬레이브</td>
+<td>슬레이브 맵 (<a href="17-modbus-slave.html">17장</a>)</td>
+</tr>
+<tr>
+<td><code>node</code></td>
+<td>1</td>
+<td><code>bnode</code></td>
+<td>노드·이중화 상태</td>
+</tr>
+<tr>
+<td><code>proc</code>, <code>msg</code></td>
+<td>1,000 / 2,000</td>
+<td><code>bomni</code>, <code>bmsg</code></td>
+<td>프로세스, 메시지 등록</td>
+</tr>
+<tr>
+<td><code>dev</code>, <code>slave</code>, <code>app</code>, <code>hmi</code></td>
+<td>100 / 100 / 100 / 10</td>
+<td>관리 프로세스</td>
+<td>통신·응용·HMI 프로세스</td>
+</tr>
+<tr>
+<td><code>ops</code>, <code>sod</code></td>
+<td>2,000 / 200</td>
+<td>각 프로세스</td>
+<td>통신 통계, 장비 통신 상태</td>
+</tr>
+<tr>
+<td><code>histday</code>, <code>histmon</code>, <code>histyear</code>, <code>histtotal</code></td>
+<td></td>
+<td><code>chist</code></td>
+<td>이력 (<a href="13-history.html">13장</a>)</td>
+</tr>
+</tbody>
+</table>
+<h2 id="dp-flag"><span class="hn">10.2</span> 값과 품질<a class="hlink" href="#dp-flag" aria-label="이 제목의 링크">#</a></h2>
+<p><code>drepo</code> 와 <code>algo</code> 의 한 줄은 다음과 같습니다.</p>
+<table>
+<thead>
+<tr>
+<th>항목</th>
+<th>형식</th>
+<th>뜻</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>pointno</code></td>
+<td>정수</td>
+<td>줄 번호</td>
+</tr>
+<tr>
+<td><code>value</code></td>
+<td>실수(double)</td>
+<td>값. 정수·비트 값도 실수로 담음</td>
+</tr>
+<tr>
+<td><code>flag</code></td>
+<td>32비트</td>
+<td>값의 상태</td>
+</tr>
+<tr>
+<td><code>upd</code></td>
+<td>시각</td>
+<td>마지막으로 값이 쓰인 시각(ms)</td>
+</tr>
+</tbody>
+</table>
+<p><code>flag</code> 의 비트는 다음과 같습니다. 여러 비트가 함께 켜질 수 있습니다.</p>
+<table>
+<thead>
+<tr>
+<th>비트</th>
+<th>값</th>
+<th>뜻</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>(없음)</td>
+<td><code>0x00000000</code></td>
+<td>정상 계측값</td>
+</tr>
+<tr>
+<td>0</td>
+<td><code>0x00000001</code></td>
+<td>초기값 파일에서 읽은 값</td>
+</tr>
+<tr>
+<td>1</td>
+<td><code>0x00000002</code></td>
+<td>언제 계측했는지 모르는 값 (백업에서 되살린 값)</td>
+</tr>
+<tr>
+<td>2</td>
+<td><code>0x00000004</code></td>
+<td>min/max 를 넘어 끝값으로 고친 값</td>
+</tr>
+<tr>
+<td>3</td>
+<td><code>0x00000008</code></td>
+<td>시뮬레이터가 쓴 값</td>
+</tr>
+</tbody>
+</table>
+<p>예를 들어 <code>0x0000000A</code> 는 "백업에서 되살린 값 + 시뮬레이터 값" 입니다. 값이 오래됐는지는 <code>upd</code> 를 지금 시각과 비교해 판단합니다. 통신이 끊긴 장비의 포인트는 마지막 값과 그때의 <code>upd</code> 를 그대로 가지고 있습니다. 장비의 통신 상태는 <code>sod</code> 풀과 이벤트로 봅니다(<a href="11-devices.html#dv-status">장치 상태</a>).</p>
+<h2 id="dp-io"><span class="hn">10.3</span> 계측과 제어 포인트<a class="hlink" href="#dp-io" aria-label="이 제목의 링크">#</a></h2>
+<div class="hl"><pre><span></span>장비 --읽기--&gt; amodm --&gt; cdata --(x scale, min/max)--&gt; drepo[N] --&gt; HI, amods, 응용, aamass
+장비 &lt;--쓰기-- amodm &lt;-- cdev &lt;-- 제어 요청 (HI, amods, 응용)
+                 |
+                 +--&gt; 성공하면 drepo[N] = 보낸 값, 이벤트 B
+</pre></div>
+
+<table>
+<thead>
+<tr>
+<th></th>
+<th>계측 포인트</th>
+<th>제어 포인트</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>데이터 맵의 자리</td>
+<td>입력(input) 구역</td>
+<td>출력(output) 구역</td>
+</tr>
+<tr>
+<td>값을 쓰는 쪽</td>
+<td>장비 통신 → <code>cdata</code></td>
+<td>제어가 성공했을 때 장비 통신</td>
+</tr>
+<tr>
+<td>이벤트</td>
+<td>DI 변화, min/max 넘음</td>
+<td>제어 (<code>B</code>)</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>계측값은 장비에서 읽은 원래 값에 <code>scale</code> 을 곱하고, <code>min</code>/<code>max</code> 를 넘으면 끝값으로 고친 뒤 <code>drepo</code> 에 씁니다.</li>
+<li>제어는 <strong>요청</strong>입니다. 장비에 쓰기가 성공해야 <code>drepo</code> 의 제어 포인트 값이 바뀝니다. 실패하면 이전 값 그대로입니다.</li>
+<li>장비의 설정값을 읽고 쓰는 레지스터라면 읽기(입력)와 쓰기(출력)를 <strong>다른 포인트</strong>로 두는 것이 좋습니다. 그래야 "보낸 값" 과 "장비가 지금 가진 값" 을 구별할 수 있습니다.</li>
+</ul>
+<h2 id="dp-backup"><span class="hn">10.4</span> 백업과 복원<a class="hlink" href="#dp-backup" aria-label="이 제목의 링크">#</a></h2>
+<p><code>bomni</code> 는 tems 를 정지할 때 <code>drepo</code>, <code>algo</code> 의 값을 파일로 남기고, 시작할 때 되살릴 수 있습니다. 장비에서 다시 읽기 전까지의 빈 시간을 줄이고, 응용의 설정값(<code>algo</code>)을 재시작 뒤에도 유지하려는 것입니다.</p>
+<table>
+<thead>
+<tr>
+<th><code>bomni.conf</code> 항목</th>
+<th>기본</th>
+<th>설명</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>dobackup_drepo</code></td>
+<td>false</td>
+<td>정지할 때 <code>drepo</code> 백업</td>
+</tr>
+<tr>
+<td><code>dorestore_drepo</code></td>
+<td>false</td>
+<td>시작할 때 <code>drepo</code> 복원</td>
+</tr>
+<tr>
+<td><code>backupdatapath_drepo</code></td>
+<td><code>data/.backup_drepo.xml</code></td>
+<td>백업 파일</td>
+</tr>
+<tr>
+<td><code>initdatapath_drepo</code></td>
+<td><code>data/.init_drepo.xml</code></td>
+<td>백업 파일이 없을 때 읽을 초기값 파일</td>
+</tr>
+<tr>
+<td><code>dobackup_algo</code>, <code>dorestore_algo</code>, <code>backupdatapath_algo</code>, <code>initdatapath_algo</code></td>
+<td>false, false, <code>data/.backup_algo.xml</code>, <code>data/.init_algo.xml</code></td>
+<td><code>algo</code> 도 같음</td>
+</tr>
+</tbody>
+</table>
+<p>이 항목은 <code>cdata</code> 가 읽습니다. 샘플처럼 <code>bomni.conf</code> 에 두면 <code>bomni</code> 가 띄운 프로세스가 환경 변수로 물려받으므로 그대로 동작합니다(<a href="07-config-basics.html#cf-syntax">.conf 문법</a>).</p>
+<div class="admonition note">
+<p class="admonition-title">예전 철자</p>
+<p>v2.7.15 까지는 경로 항목을 <code>initdatpath_*</code>, <code>backupdatpath_*</code>(<code>data</code> 가 아니라 <code>dat</code>)로 읽었습니다. 지금은 <code>initdatapath_*</code>, <code>backupdatapath_*</code> 를 읽고, 이것이 없을 때만 예전 철자를 읽으며 로그에 경고를 남깁니다. 예전 철자는 새 철자로 고쳐 둡니다.</p>
+</div>
+<p>백업 파일은 XML 입니다. 초기값 파일도 같은 형식으로 만들면 됩니다.</p>
+<div class="hl"><pre><span></span><span class="cp">&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;</span>
+<span class="nt">&lt;tpool_data&gt;</span>
+ <span class="nt">&lt;algo&gt;</span>
+  <span class="nt">&lt;data</span> <span class="na">pointno=</span><span class="s">&quot;151&quot;</span> <span class="na">value=</span><span class="s">&quot;0.000000&quot;</span> <span class="na">flag=</span><span class="s">&quot;0x0000000A&quot;</span> <span class="na">upd=</span><span class="s">&quot;2026-12-17 14:19:22.154&quot;</span> <span class="na">description=</span><span class="s">&quot;&quot;</span><span class="nt">/&gt;</span>
+  <span class="nt">&lt;data</span> <span class="na">pointno=</span><span class="s">&quot;152&quot;</span> <span class="na">value=</span><span class="s">&quot;1.000000&quot;</span> <span class="na">flag=</span><span class="s">&quot;0x0000000A&quot;</span> <span class="na">upd=</span><span class="s">&quot;2026-12-17 14:19:22.154&quot;</span> <span class="na">description=</span><span class="s">&quot;&quot;</span><span class="nt">/&gt;</span>
+ <span class="nt">&lt;/algo&gt;</span>
+<span class="nt">&lt;/tpool_data&gt;</span>
+</pre></div>
+
+<ul>
+<li>되살린 값에는 flag <code>0x00000002</code>(언제 계측했는지 모름)가 켜집니다. 장비에서 새로 읽으면 정상 flag 로 바뀝니다.</li>
+<li>비정상 종료(전원 차단, <code>procfstop all</code>)에서는 백업이 남지 않아 <strong>이전 백업</strong>이 쓰입니다.</li>
+<li>응용의 운전 설정값처럼 꼭 유지해야 하는 값은 <code>algo</code> 에 두고 <code>dobackup_algo</code>·<code>dorestore_algo</code> 를 켭니다.</li>
+</ul>
+<h2 id="dp-viewer"><span class="hn">10.5</span> temstpool 로 보기<a class="hlink" href="#dp-viewer" aria-label="이 제목의 링크">#</a></h2>
+<div class="hl"><pre><span></span>temstpool              <span class="c1"># 환경 변수 tmsg_portno 의 tems</span>
+temstpool -p <span class="m">9301</span>      <span class="c1"># 다른 포트의 tems</span>
+temstpool -t <span class="m">0</span>.5       <span class="c1"># 0.5초마다 새로 그림 (0.1 ~ 3.0, 기본 1.0)</span>
+</pre></div>
+
+<p>터미널이 가로 90자, 세로 34줄 이상이어야 합니다. 왼쪽 목록에서 풀을 고르고, 오른쪽에 그 풀의 표가 나옵니다. 화면은 1초마다 새로 그립니다.</p>
+<table>
+<thead>
+<tr>
+<th>키</th>
+<th>하는 일</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Tab / Shift-Tab</td>
+<td>다음 / 이전 풀</td>
+</tr>
+<tr>
+<td>j k (또는 ↓ ↑)</td>
+<td>한 줄 아래 / 위</td>
+</tr>
+<tr>
+<td>h l (또는 ← →)</td>
+<td>한 칸 왼쪽 / 오른쪽</td>
+</tr>
+<tr>
+<td>w b</td>
+<td>한 항목 오른쪽 / 왼쪽</td>
+</tr>
+<tr>
+<td>Ctrl-F Ctrl-B</td>
+<td>한 쪽 아래 / 위</td>
+</tr>
+<tr>
+<td>Ctrl-D Ctrl-U</td>
+<td>반 쪽 아래 / 위</td>
+</tr>
+<tr>
+<td>g, G</td>
+<td>맨 위, 맨 아래</td>
+</tr>
+<tr>
+<td><code>숫자 G</code></td>
+<td>그 줄로 (예: <code>327G</code>)</td>
+</tr>
+<tr>
+<td><code>숫자</code> + 이동 키</td>
+<td>그 횟수만큼 (예: <code>10j</code>)</td>
+</tr>
+<tr>
+<td><code>+</code> <code>-</code></td>
+<td>새로 그리는 간격 늘림 / 줄임</td>
+</tr>
+<tr>
+<td><code>&gt;</code> <code>&lt;</code></td>
+<td>항목 폭 넓힘 / 좁힘</td>
+</tr>
+<tr>
+<td>Space</td>
+<td>멈춤 / 계속</td>
+</tr>
+<tr>
+<td>r, Enter</td>
+<td>다시 그림</td>
+</tr>
+<tr>
+<td><code>?</code></td>
+<td>도움말</td>
+</tr>
+<tr>
+<td>q</td>
+<td>끝내기</td>
+</tr>
+</tbody>
+</table>
+<p>화면 맨 위 줄에는 접속한 tems 와 노드 상태가 나옵니다. 이중화 설정에 경고가 있으면 노드 상태 뒤에 <code>!cfg</code> 가 붙습니다.</p>
+<div class="admonition warning">
+<p class="admonition-title">temstpool 로 값을 바꾸지 않습니다</p>
+<p><code>temstpool</code> 은 보는 도구로 씁니다. 운전 중에 데이터 풀의 값을 직접 바꾸면 장비 제어나 응용 판단에 영향을 줄 수 있습니다. 시험할 때는 HI 나 상위 시스템의 정상 경로로 제어합니다.</p>
+</div>
+<p>자주 보는 풀은 다음과 같습니다.</p>
+<table>
+<thead>
+<tr>
+<th>하려는 일</th>
+<th>풀</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>계측값과 갱신 시각</td>
+<td><code>drepo</code></td>
+</tr>
+<tr>
+<td>응용이 계산한 값</td>
+<td><code>algo</code></td>
+</tr>
+<tr>
+<td>프로세스가 떠 있는지, PID</td>
+<td><code>proc</code>, <code>dev</code>, <code>slave</code>, <code>app</code></td>
+</tr>
+<tr>
+<td>장비 통신 상태와 성공·실패 횟수</td>
+<td><code>sod</code>, <code>ops</code></td>
+</tr>
+<tr>
+<td>어떤 레지스터가 어떤 포인트인지</td>
+<td><code>map</code>, <code>dmap</code></td>
+</tr>
+<tr>
+<td>HI 접속</td>
+<td><code>hmi</code></td>
+</tr>
+<tr>
+<td>이중화 상태</td>
+<td><code>node</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="dp-link"><span class="hn">10.6</span> link : 응용의 고정 번호 잇기<a class="hlink" href="#dp-link" aria-label="이 제목의 링크">#</a></h2>
+<p>응용 프로그램과 일부 통신 프로세스(예: PCS 연계 <code>apcsr</code>)는 "N 번 값" 처럼 <strong>정해진 번호</strong>로 값을 찾습니다. 현장마다 실제 포인트 번호가 다르므로 <code>cfg/temslink.xml</code> 로 그 번호를 실제 포인트에 잇습니다.</p>
+<div class="hl"><pre><span></span><span class="cp">&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;</span>
+<span class="nt">&lt;ns_config&gt;</span>
+<span class="nt">&lt;linkes&gt;</span>
+<span class="nt">&lt;link</span> <span class="na">pointno=</span><span class="s">&quot;51&quot;</span> <span class="na">linkkey=</span><span class="s">&quot;9300&quot;</span> <span class="na">linktpoolid=</span><span class="s">&quot;drepo&quot;</span> <span class="na">linkpointno=</span><span class="s">&quot;1&quot;</span>  <span class="na">description=</span><span class="s">&quot;RUN/STOP&quot;</span> <span class="nt">/&gt;</span>
+<span class="nt">&lt;link</span> <span class="na">pointno=</span><span class="s">&quot;52&quot;</span> <span class="na">linkkey=</span><span class="s">&quot;9300&quot;</span> <span class="na">linktpoolid=</span><span class="s">&quot;drepo&quot;</span> <span class="na">linkpointno=</span><span class="s">&quot;2&quot;</span>  <span class="na">description=</span><span class="s">&quot;RESET&quot;</span> <span class="nt">/&gt;</span>
+<span class="nt">&lt;link</span> <span class="na">pointno=</span><span class="s">&quot;55&quot;</span> <span class="na">linkkey=</span><span class="s">&quot;9300&quot;</span> <span class="na">linktpoolid=</span><span class="s">&quot;drepo&quot;</span> <span class="na">linkpointno=</span><span class="s">&quot;5&quot;</span>  <span class="na">description=</span><span class="s">&quot;vPCS_1_Ref_P&quot;</span> <span class="nt">/&gt;</span>
+<span class="nt">&lt;/linkes&gt;</span>
+<span class="nt">&lt;/ns_config&gt;</span>
+</pre></div>
+
+<table>
+<thead>
+<tr>
+<th>속성</th>
+<th>뜻</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>pointno</code></td>
+<td>응용이 쓰는 번호 (link 풀의 줄)</td>
+</tr>
+<tr>
+<td><code>linkkey</code></td>
+<td>대상 tems 의 포트 번호 (보통 자기 포트, 9300)</td>
+</tr>
+<tr>
+<td><code>linktpoolid</code></td>
+<td>대상 풀 (<code>drepo</code>, <code>algo</code>)</td>
+</tr>
+<tr>
+<td><code>linkpointno</code></td>
+<td>대상 포인트 번호</td>
+</tr>
+<tr>
+<td><code>description</code></td>
+<td>설명</td>
+</tr>
+</tbody>
+</table>
+<p>어떤 번호가 무엇을 뜻하는지는 응용마다 정해져 있으므로, 공급받은 <code>temslink.xml</code> 에서 <code>linkpointno</code> 만 현장에 맞게 고칩니다. 파일 경로는 <code>cdev.conf</code> 의 <code>tpool_link_config_path</code> 입니다.</p>
+<h2 id="dp-design"><span class="hn">10.7</span> 포인트 설계 예<a class="hlink" href="#dp-design" aria-label="이 제목의 링크">#</a></h2>
+<p>ESS 한 곳(PCS 2대, BMS 2대, 계량기 1대, 상위 PMS 연계)의 <code>drepo</code> 번호를 나누는 예입니다. 장비마다 넉넉한 구간을 주면 나중에 포인트를 더하기 쉽습니다.</p>
+<table>
+<thead>
+<tr>
+<th>구간</th>
+<th>장비</th>
+<th>용도</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1 ~ 99</td>
+<td>PCS1</td>
+<td>제어 (출력)</td>
+</tr>
+<tr>
+<td>100 ~ 999</td>
+<td>PCS1</td>
+<td>계측 (입력), 상태 비트</td>
+</tr>
+<tr>
+<td>1001 ~ 1099</td>
+<td>PCS2</td>
+<td>제어</td>
+</tr>
+<tr>
+<td>1100 ~ 1999</td>
+<td>PCS2</td>
+<td>계측</td>
+</tr>
+<tr>
+<td>10001 ~ 10099</td>
+<td>BMS1</td>
+<td>제어</td>
+</tr>
+<tr>
+<td>10100 ~ 12999</td>
+<td>BMS1</td>
+<td>계측 (랙·모듈 값이 많음)</td>
+</tr>
+<tr>
+<td>20001 ~ 22999</td>
+<td>BMS2</td>
+<td>제어·계측</td>
+</tr>
+<tr>
+<td>30001 ~ 30499</td>
+<td>계량기</td>
+<td>계측</td>
+</tr>
+<tr>
+<td>40001 ~ 40999</td>
+<td>응용·상위 연계용 예비</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>같은 장비 종류는 <strong>같은 간격</strong>으로 두면(PCS1 은 100, PCS2 는 1100 …) 데이터 맵을 복사해 번호만 더해 만들 수 있습니다.</li>
+<li>상위 시스템에 내보낼 값은 슬레이브 맵이 <code>drepo</code>·<code>algo</code> 번호를 가리키므로 따로 복사할 필요가 없습니다(<a href="17-modbus-slave.html">17장</a>).</li>
+<li>번호는 50,000 을 넘을 수 없습니다.</li>
+</ul>
+    <nav class="man-pager" aria-label="앞뒤 장"><a class="prev" href="09-node.html"><small>이전</small>9장 노드와 시스템 (bnode, temsnode.xml)</a><a class="next" href="11-devices.html"><small>다음</small>11장 장비와 데이터 맵 (cdev, temsdev.xml, temsdatamap.xml)</a></nav>
+  </article>
+  <nav class="man-onpage" aria-label="이 장의 내용"><b>이 장의 내용</b><ol><li class="lv2"><a href="#dp-concept"><span class="hn">10.1</span> 데이터 풀(tpool) 개념</a></li><li class="lv2"><a href="#dp-flag"><span class="hn">10.2</span> 값과 품질</a></li><li class="lv2"><a href="#dp-io"><span class="hn">10.3</span> 계측과 제어 포인트</a></li><li class="lv2"><a href="#dp-backup"><span class="hn">10.4</span> 백업과 복원</a></li><li class="lv2"><a href="#dp-viewer"><span class="hn">10.5</span> temstpool 로 보기</a></li><li class="lv2"><a href="#dp-link"><span class="hn">10.6</span> link : 응용의 고정 번호 잇기</a></li><li class="lv2"><a href="#dp-design"><span class="hn">10.7</span> 포인트 설계 예</a></li></ol></nav>
+</div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="top">
+      <div>
+        <a class="brand" href="../../../"><img src="../../../assets/logo.png" alt="bronto"></a>
+        <p>브론토는 에너지 설비 제어 엔진 tems, 원격 운영 도구 tOps, 배포·라이센스 플랫폼 tVault 를 개발합니다.</p>
+      </div>
+      <div>
+        <h4>제품</h4>
+        <ul>
+          <li><a href="../../../tems/">tems</a></li>
+          <li><a href="../../../tops/">tOps</a></li>
+          <li><a href="../../../tvault/">tVault</a></li>
+          <li><a href="../../../#together">함께 쓰기</a></li>
+          <li><a href="../../../trial/">tdoctor 무료 평가판</a></li>
+          <li><a href="../../">문서</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>문의</h4>
+        <ul>
+          <li><a href="../../../contact/">문의</a></li>
+          <li><a href="mailto:contact@bronto.co.kr">contact@bronto.co.kr</a></li>
+          <li><a href="../../../privacy/">개인정보 처리방침</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="bottom">
+      <span>© <span id="year">2026</span> 브론토 bronto. All rights reserved.</span>
+      <span>bronto.co.kr</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../../../assets/main.js"></script>
+</body>
+</html>

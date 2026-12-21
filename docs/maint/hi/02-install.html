@@ -1,0 +1,395 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2장 설치와 업데이트 - HI 유지보수 매뉴얼 | 브론토</title>
+<meta name="description" content="HI 유지보수 매뉴얼 2장 설치와 업데이트">
+<meta property="og:title" content="2장 설치와 업데이트 - HI 유지보수 매뉴얼">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.bronto.co.kr/docs/maint/hi/02-install.html">
+<meta property="og:site_name" content="브론토 bronto">
+<meta property="og:locale" content="ko_KR">
+<link rel="canonical" href="https://www.bronto.co.kr/docs/maint/hi/02-install.html">
+<meta name="theme-color" content="#0b1626">
+<link rel="icon" href="../../../favicon.ico" sizes="any">
+<link rel="icon" href="../../../assets/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<link rel="stylesheet" href="../../../assets/manual.css">
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../../../" aria-label="브론토 홈"><img src="../../../assets/logo.png" alt="bronto"></a>
+    <button class="menu-btn" aria-label="메뉴" aria-expanded="false" aria-controls="nav">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav class="nav" id="nav">
+      <a href="../../../tems/">tems</a>
+      <a href="../../../tops/">tOps</a>
+      <a href="../../../tvault/">tVault</a>
+      <a href="../../../#solutions">적용 분야</a>
+      <a href="../../../#together">함께 쓰기</a>
+      <details class="nav-menu" data-current>
+        <summary>문서</summary>
+        <div class="nav-panel">
+          <div class="nav-group">
+            <a class="nav-group-title" href="../../#user">사용자 매뉴얼</a>
+            <a href="../../user/tems/">tems</a>
+            <a class="nav-soon" href="../../user/tops/">tOps <small>준비 중</small></a>
+            <a class="nav-soon" href="../../user/tvault/">tVault <small>준비 중</small></a>
+            <a class="nav-soon" href="../../user/hi/">HI <small>준비 중</small></a>
+          </div>
+          <div class="nav-group">
+            <a class="nav-group-title" href="../../#maint">유지보수 매뉴얼</a>
+            <a class="nav-soon" href="../tems/">tems <small>준비 중</small></a>
+            <a class="nav-soon" href="../tops/">tOps <small>준비 중</small></a>
+            <a class="nav-soon" href="../tvault/">tVault <small>준비 중</small></a>
+            <a href="./" aria-current="page">HI</a>
+          </div>
+          <a class="nav-panel-all" href="../../">전체 문서 보기</a>
+        </div>
+      </details>
+      <a class="nav-trial" href="../../../trial/">무료 평가판</a>
+      <a href="../../../contact/">문의</a>
+      
+<details class="lang-menu">
+        <summary><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg><span>한국어</span></summary>
+        <div class="lang-list"><a href="../../" hreflang="ko" lang="ko" data-lang="ko" aria-current="true">한국어</a><a href="../../../en/docs/" hreflang="en" lang="en" data-lang="en">English</a><a href="../../../ja/docs/" hreflang="ja" lang="ja" data-lang="ja">日本語</a><a href="../../../zh/docs/" hreflang="zh-CN" lang="zh-CN" data-lang="zh">简体中文</a></div>
+      </details>
+
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="man">
+<div class="wrap man-layout">
+  <aside class="man-side">
+    <details class="man-side-box" open>
+      <summary><a href="./">HI 유지보수 매뉴얼</a></summary>
+      <ol class="man-toc"><li class="toc-part"><ol><li class="toc-ch"><a href="00-preface.html"><span class="hn"></span> 이 매뉴얼에 대하여</a></li></ol></li><li class="toc-part"><ol><li class="toc-ch"><a href="01-overview.html"><span class="hn">1장</span> HI 개요</a></li><li class="toc-ch current"><a href="02-install.html" aria-current="page"><span class="hn">2장</span> 설치와 업데이트</a><ol><li><a href="02-install.html#hi-files"><span class="hn">2.1</span> 설치 묶음의 구성</a></li><li><a href="02-install.html#hi-panel"><span class="hn">2.2</span> 현장 패널 설치</a></li><li><a href="02-install.html#hi-remote"><span class="hn">2.3</span> 원격 HI 설치 (사무실 PC)</a></li><li><a href="02-install.html#hi-vnc"><span class="hn">2.4</span> VNC 로 보기</a></li><li><a href="02-install.html#hi-update"><span class="hn">2.5</span> 업데이트</a></li><li><a href="02-install.html#hi-rollback"><span class="hn">2.6</span> 되돌리기</a></li><li><a href="02-install.html#hi-check"><span class="hn">2.7</span> 설치 확인 목록</a></li></ol></li><li class="toc-ch"><a href="03-config.html"><span class="hn">3장</span> 설정</a></li><li class="toc-ch"><a href="04-operation.html"><span class="hn">4장</span> 운영과 정기 점검</a></li><li class="toc-ch"><a href="05-display.html"><span class="hn">5장</span> 화면 정의 바꾸기</a></li><li class="toc-ch"><a href="06-troubleshooting.html"><span class="hn">6장</span> 장애 대처</a></li></ol></li><li class="toc-part"><span>부록</span><ol><li class="toc-ch"><a href="a-checklist.html"><span class="hn">부록 A</span> 점검표와 문의 자료</a></li></ol></li></ol>
+    </details>
+  </aside>
+  <article class="man-body">
+    <div class="man-top"><nav class="man-crumbs" aria-label="위치"><a href="../../">문서</a> <span aria-hidden="true">›</span> <a href="../../#maint">유지보수 매뉴얼</a> <span aria-hidden="true">›</span> <a href="./">HI</a> <span aria-hidden="true">›</span> <span>2장</span></nav><span class="man-tools"><span class="man-ver">HI v2.10.6 기준</span><span class="man-pdfpage">PDF 9쪽</span><a class="man-pdf" href="hi-maintenance-manual-ko.pdf" download><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 19h16"/></svg>PDF 받기 <small>A4 · 34쪽 · 1.7MB</small></a></span></div>
+    <!-- pages: 6 -->
+<h1 id="ch-2"><span class="hn">2장</span> 설치와 업데이트<a class="hlink" href="#ch-2" aria-label="이 제목의 링크">#</a></h1>
+<h2 id="hi-files"><span class="hn">2.1</span> 설치 묶음의 구성<a class="hlink" href="#hi-files" aria-label="이 제목의 링크">#</a></h2>
+<p>HI 는 tems 설치 폴더(<code>runtime</code>) 안에 함께 설치됩니다. HI 와 관련된 파일은 다음과 같습니다.</p>
+<table>
+<thead>
+<tr>
+<th>경로 (<code>runtime</code> 기준)</th>
+<th>내용</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>bin/hi</code></td>
+<td>HI 실행 파일</td>
+</tr>
+<tr>
+<td><code>bin/qt.conf</code></td>
+<td>Qt 가 <code>lib_sys/qt/plugins</code> 에서 플러그인을 찾게 하는 파일</td>
+</tr>
+<tr>
+<td><code>lib_sys/</code></td>
+<td>HI 가 쓰는 Qt 라이브러리와 시스템 라이브러리</td>
+</tr>
+<tr>
+<td><code>lib_sys/qt/plugins/</code></td>
+<td>Qt 화면 플러그인(linuxfb, xcb, vnc 등)과 그림 형식 플러그인</td>
+</tr>
+<tr>
+<td><code>lib_sys/qt/plugins-vnc/</code></td>
+<td>원격 보기(VNC)용으로 고친 vnc 플러그인 (<a href="#hi-vnc">VNC 로 보기</a>)</td>
+</tr>
+<tr>
+<td><code>lib_sys/glibc/</code></td>
+<td>(ARM64) HI 전용 C 라이브러리</td>
+</tr>
+<tr>
+<td><code>lib_sys/fonts/</code></td>
+<td>화면 글꼴 (한글·일본어)</td>
+</tr>
+<tr>
+<td><code>cfg/hi.conf</code></td>
+<td>HI 설정 (<a href="03-config.html">설정</a>)</td>
+</tr>
+<tr>
+<td><code>cfg/temshidisplay.xml</code></td>
+<td>화면 정의 (<a href="05-display.html">화면 정의 바꾸기</a>)</td>
+</tr>
+<tr>
+<td><code>script/hi-desktop.sh</code></td>
+<td>데스크톱이 있는 패널에서 HI 를 전체 화면 VNC 로 띄우는 스크립트</td>
+</tr>
+<tr>
+<td><code>log/temshi_NN.log</code></td>
+<td>HI 로그 (NN = copyno)</td>
+</tr>
+</tbody>
+</table>
+<div class="admonition note">
+<p class="admonition-title">ARM64 패널의 C 라이브러리</p>
+<p>ARM64 판 HI 는 보드 운영체제의 C 라이브러리(glibc) 버전과 상관없이 실행되도록 <strong>자기 C 라이브러리</strong>(<code>lib_sys/glibc</code>)로 실행됩니다. 이 때문에 고정 경로 <code>/opt/tems/runtime</code> 이 실제 설치 폴더를 가리켜야 합니다 (<a href="#hi-panel">패널 설치</a> 2단계).</p>
+</div>
+<h2 id="hi-panel"><span class="hn">2.2</span> 현장 패널 설치<a class="hlink" href="#hi-panel" aria-label="이 제목의 링크">#</a></h2>
+<p>현장 패널은 tems 가 설치된 ARM64 노드에 LCD 를 붙여 HI 를 띄우는 형태입니다. tems 설치 묶음을 배포하면 HI 파일도 함께 들어갑니다. 처음 설치할 때 한 번 아래를 확인합니다.</p>
+<ol>
+<li>
+<p><strong>파일 확인</strong> : <code>runtime/bin/hi</code>, <code>runtime/lib_sys/</code> 가 있는지 봅니다.</p>
+<div class="hl"><pre><span></span><span class="nb">cd</span> ~/tems/runtime
+ls -l bin/hi lib_sys/glibc/ld-linux-aarch64.so.1
+</pre></div>
+
+</li>
+<li>
+<p><strong>고정 경로 링크</strong> (노드마다 한 번, 관리자 권한) :</p>
+<div class="hl"><pre><span></span>sudo mkdir -p /opt/tems
+sudo ln -sfn /home/&lt;사용자&gt;/tems/runtime /opt/tems/runtime
+</pre></div>
+
+</li>
+<li>
+<p><strong>설정 파일 준비</strong> : <code>cfg/hi.conf</code> 에 이 패널의 copyno 와 사용자 이름을 적습니다. Primary 노드 패널은 1, Secondary 노드 패널은 2 를 씁니다.</p>
+<div class="hl"><pre><span></span><span class="na">locale</span><span class="o">=</span><span class="s">ko_KR</span><span class="w"></span>
+<span class="na">display_filepath</span><span class="o">=</span><span class="s">cfg/temshidisplay.xml</span><span class="w"></span>
+<span class="na">bronto_hi_copyno</span><span class="o">=</span><span class="s">1</span><span class="w"></span>
+<span class="na">bronto_hi_userid</span><span class="o">=</span><span class="s">panel</span><span class="w"></span>
+<span class="na">bronto_hi_standby_mode</span><span class="o">=</span><span class="s">wait</span><span class="w"></span>
+<span class="na">log_level</span><span class="o">=</span><span class="s">err</span><span class="w"></span>
+<span class="na">screensaver_sleep_timeminute</span><span class="o">=</span><span class="s">30</span><span class="w"></span>
+</pre></div>
+
+</li>
+<li>
+<p><strong>화면 정의 준비</strong> : 현장용 <code>cfg/temshidisplay.xml</code> 을 넣습니다(공급사가 현장에 맞춰 제공).</p>
+</li>
+<li>
+<p><strong>실행 확인</strong> :</p>
+<div class="hl"><pre><span></span><span class="nb">cd</span> ~/tems/runtime/bin
+./hi --help                 <span class="c1"># 사용법이 나오면 실행 파일과 라이브러리는 정상</span>
+./hi ../cfg/hi.conf         <span class="c1"># 화면에 HI 가 뜨는지 확인</span>
+</pre></div>
+
+</li>
+</ol>
+<p>HI 는 화면 플랫폼을 다음과 같이 고릅니다(v2.10.6).</p>
+<table>
+<thead>
+<tr>
+<th>패널 환경</th>
+<th>HI 가 쓰는 화면</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>데스크톱(X)이 없는 보드</td>
+<td>프레임버퍼(<code>linuxfb</code>)에 직접 그림</td>
+</tr>
+<tr>
+<td>데스크톱(X)이 실행 중인 보드</td>
+<td><code>DISPLAY</code> 의 X 서버에 접속되면 X 창(<code>xcb</code>)으로 띄움</td>
+</tr>
+<tr>
+<td>환경 변수 <code>QT_QPA_PLATFORM</code> 이나 <code>-p</code> 인자를 준 경우</td>
+<td>그 값을 그대로 씀</td>
+</tr>
+</tbody>
+</table>
+<p>데스크톱이 있는 패널에서 VNC 를 거쳐 전체 화면으로 띄우는 방식도 쓸 수 있습니다.</p>
+<div class="hl"><pre><span></span>sudo apt install tigervnc-viewer          <span class="c1"># 한 번</span>
+<span class="nb">cd</span> ~/tems/runtime
+script/hi-desktop.sh cfg/hi.conf          <span class="c1"># 800x600 전체 화면. 뷰어를 닫으면 HI 도 끝남 (뷰어 메뉴는 F8)</span>
+</pre></div>
+
+<h3 id="s-2-2-1"><span class="hn">2.2.1</span> 자동 시작<a class="hlink" href="#s-2-2-1" aria-label="이 제목의 링크">#</a></h3>
+<p>패널 전원을 켰을 때 HI 가 저절로 뜨게 하는 방법은 현장 구성(데스크톱 유무, 운영 계정)에 따라 다르며, 보통 설치 업체가 설정합니다. 데스크톱 환경이 있는 패널에서는 데스크톱의 자동 시작 항목(<code>~/.config/autostart/</code>)에 HI 실행 명령을 등록하는 방법이 일반적입니다. 자동 시작을 바꾸었으면 <strong>반드시 한 번 재부팅해서</strong> HI 가 뜨는지 확인합니다.</p>
+<h2 id="hi-remote"><span class="hn">2.3</span> 원격 HI 설치 (사무실 PC)<a class="hlink" href="#hi-remote" aria-label="이 제목의 링크">#</a></h2>
+<p>사무실의 리눅스 PC(x86_64, Ubuntu 22.04 이상)에서 현장 tems 에 접속해 같은 화면을 보고 조작할 수 있습니다.</p>
+<ol>
+<li>공급받은 x64 설치 묶음의 <code>bin/hi</code>, <code>bin/qt.conf</code>, <code>lib/</code>, <code>lib_sys/</code>, <code>cfg/</code> 를 같은 구조로 복사합니다.</li>
+<li>
+<p>환경 변수를 설정합니다.</p>
+<div class="hl"><pre><span></span><span class="nb">export</span> <span class="nv">RUNTIME_HOME</span><span class="o">=</span><span class="nv">$HOME</span>/tems/runtime
+<span class="nb">export</span> <span class="nv">BRONTO_PRODUCT_PREFIX</span><span class="o">=</span>tems
+<span class="nb">export</span> <span class="nv">LD_LIBRARY_PATH</span><span class="o">=</span><span class="nv">$RUNTIME_HOME</span>/lib:<span class="nv">$RUNTIME_HOME</span>/lib_sys
+</pre></div>
+
+</li>
+<li>
+<p><code>cfg/hi.conf</code> 에 접속할 주소와 copyno 를 적습니다 (<a href="03-config.html#hi-conf-remote">원격 HI 설정 예</a>).</p>
+</li>
+<li>현장 노드의 방화벽에서 tems 메시지 포트(기본 9300/TCP)를 사무실 PC 에 열어 줍니다.</li>
+<li>
+<p>실행합니다.</p>
+<div class="hl"><pre><span></span><span class="nb">cd</span> <span class="nv">$RUNTIME_HOME</span>/bin
+./hi ../cfg/hi.conf
+./hi ../cfg/hi.conf -c <span class="m">12</span> -u office2      <span class="c1"># 같은 PC 에서 두 번째 HI</span>
+</pre></div>
+
+</li>
+</ol>
+<p>같은 PC 에서 HI 를 둘 이상 띄우면 <strong>copyno 와 사용자 이름(userid)을 모두 다르게</strong> 줍니다.</p>
+<div class="admonition warning">
+<p class="admonition-title">원격 HI 도 제어할 수 있습니다</p>
+<p>원격 HI 는 현장 패널과 같은 제어·설정 권한을 가집니다. 사무실 PC 의 접근 관리와 화면 잠금을 현장 패널과 같은 수준으로 관리합니다.</p>
+</div>
+<h2 id="hi-vnc"><span class="hn">2.4</span> VNC 로 보기<a class="hlink" href="#hi-vnc" aria-label="이 제목의 링크">#</a></h2>
+<p>노드에서 실행 중인 HI 화면을 다른 PC 의 VNC 뷰어로 볼 수 있습니다. 시운전이나 원격 점검에 씁니다. Qt 원본 vnc 플러그인의 문제(검은 화면, 연결을 끊으면 HI 가 끝남)를 고친 플러그인이 <code>lib_sys/qt/plugins-vnc/</code> 에 들어 있습니다.</p>
+<div class="hl"><pre><span></span><span class="nb">cd</span> ~/tems/runtime
+script/hi-desktop.sh --plugins-vnc cfg/hi.conf -c <span class="m">61</span>       <span class="c1"># 포트 5902, Ctrl+C 로 끝냄</span>
+<span class="nv">HI_VNC_PORT</span><span class="o">=</span><span class="m">5903</span> script/hi-desktop.sh --plugins-vnc cfg/hi.conf -c <span class="m">62</span>
+</pre></div>
+
+<p>다른 PC 의 VNC 뷰어(TigerVNC 등)에서 <code>&lt;노드 주소&gt;:5902</code> 로 접속합니다.</p>
+<ul>
+<li>패널의 HI 가 이미 떠 있으면 <code>-c</code> 로 <strong>다른 copyno</strong> 를 줍니다.</li>
+<li>이 VNC 서버에는 <strong>비밀번호가 없습니다</strong>. 필요할 때만 띄우고, 노드 방화벽에서 그 포트를 필요한 PC 에만 엽니다.</li>
+<li>색 깊이는 16 또는 32 만 됩니다(기본 32).</li>
+</ul>
+<h2 id="hi-update"><span class="hn">2.5</span> 업데이트<a class="hlink" href="#hi-update" aria-label="이 제목의 링크">#</a></h2>
+<p>HI 만 새 버전으로 바꾸는 순서입니다. tems 설치 묶음 전체를 배포할 때는 tems 의 배포 절차를 따릅니다.</p>
+<ol>
+<li>
+<p><strong>백업</strong> : 지금 파일을 날짜를 붙여 복사합니다.</p>
+<div class="hl"><pre><span></span><span class="nb">cd</span> ~/tems/runtime
+<span class="nv">d</span><span class="o">=</span><span class="k">$(</span>date +%Y%m%d<span class="k">)</span>
+cp bin/hi bin/hi.before-<span class="nv">$d</span>
+cp cfg/hi.conf cfg/hi.conf.before-<span class="nv">$d</span>
+cp cfg/temshidisplay.xml cfg/temshidisplay.xml.before-<span class="nv">$d</span>
+</pre></div>
+
+</li>
+<li>
+<p><strong>새 파일 넣기</strong> : 실행 중인 HI 를 망가뜨리지 않도록 새 이름으로 복사한 뒤 <code>mv</code> 로 바꿉니다.</p>
+<div class="hl"><pre><span></span>cp /경로/새판/bin/hi bin/hi.new <span class="o">&amp;&amp;</span> mv bin/hi.new bin/hi
+</pre></div>
+
+<p>릴리스 안내에 <code>lib_sys/</code> 변경이 있다고 적혀 있으면 함께 바꿉니다.</p>
+</li>
+<li>
+<p><strong>설정 확인</strong> : 릴리스 안내에 새 설정 항목이나 화면 정의 변경이 있으면 반영합니다.</p>
+</li>
+<li><strong>HI 다시 시작</strong> (<a href="04-operation.html#hi-start">시작과 종료</a>).</li>
+<li><strong>확인</strong> : <a href="#hi-check">설치 확인 목록</a>을 따라 봅니다.</li>
+</ol>
+<h2 id="hi-rollback"><span class="hn">2.6</span> 되돌리기<a class="hlink" href="#hi-rollback" aria-label="이 제목의 링크">#</a></h2>
+<p>새 버전에서 문제가 생기면 백업한 파일로 되돌리고 HI 를 다시 시작합니다.</p>
+<div class="hl"><pre><span></span><span class="nb">cd</span> ~/tems/runtime
+cp bin/hi.before-20261221 bin/hi.new <span class="o">&amp;&amp;</span> mv bin/hi.new bin/hi
+cp cfg/hi.conf.before-20261221 cfg/hi.conf
+cp cfg/temshidisplay.xml.before-20261221 cfg/temshidisplay.xml
+</pre></div>
+
+<h2 id="hi-check"><span class="hn">2.7</span> 설치 확인 목록<a class="hlink" href="#hi-check" aria-label="이 제목의 링크">#</a></h2>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>확인 항목</th>
+<th>어떻게</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>☐</td>
+<td>실행 파일과 라이브러리</td>
+<td><code>./hi --help</code> 가 사용법을 보인다</td>
+</tr>
+<tr>
+<td>☐</td>
+<td>신원</td>
+<td>로그에 <code>HMI identity : proc=temshi:NN hmi_name=… userid=… server=…</code> 가 맞게 찍힌다</td>
+</tr>
+<tr>
+<td>☐</td>
+<td>접속</td>
+<td>로그에 <code>connected to server …</code> 가 찍히고 접속 대기 화면이 사라진다</td>
+</tr>
+<tr>
+<td>☐</td>
+<td>통신 표시</td>
+<td>화면 오른쪽 아래 연결 표시가 파랑, Tx·Rx 가 깜박인다</td>
+</tr>
+<tr>
+<td>☐</td>
+<td>화면</td>
+<td>메뉴의 모든 화면이 열리고 값이 보인다</td>
+</tr>
+<tr>
+<td>☐</td>
+<td>확인창</td>
+<td>제어 버튼을 눌러 확인창 글자가 보이는지 본다(<strong>아니오</strong>로 닫음)</td>
+</tr>
+<tr>
+<td>☐</td>
+<td>중복</td>
+<td>같은 copyno·userid 의 다른 HI 가 없다(거부 문구가 뜨지 않는다)</td>
+</tr>
+<tr>
+<td>☐</td>
+<td>화면 설정</td>
+<td>화면 보호기 시간, 마우스 포인터, 글꼴이 의도대로다</td>
+</tr>
+<tr>
+<td>☐</td>
+<td>이중화</td>
+<td>Standby 노드의 패널은 전환을 기다리는 문구를 보이고, 전환하면 접속된다</td>
+</tr>
+<tr>
+<td>☐</td>
+<td>자동 시작</td>
+<td>재부팅 뒤 HI 가 저절로 뜬다</td>
+</tr>
+</tbody>
+</table>
+    <nav class="man-pager" aria-label="앞뒤 장"><a class="prev" href="01-overview.html"><small>이전</small>1장 HI 개요</a><a class="next" href="03-config.html"><small>다음</small>3장 설정</a></nav>
+  </article>
+  <nav class="man-onpage" aria-label="이 장의 내용"><b>이 장의 내용</b><ol><li class="lv2"><a href="#hi-files"><span class="hn">2.1</span> 설치 묶음의 구성</a></li><li class="lv2"><a href="#hi-panel"><span class="hn">2.2</span> 현장 패널 설치</a></li><li class="lv3"><a href="#s-2-2-1"><span class="hn">2.2.1</span> 자동 시작</a></li><li class="lv2"><a href="#hi-remote"><span class="hn">2.3</span> 원격 HI 설치 (사무실 PC)</a></li><li class="lv2"><a href="#hi-vnc"><span class="hn">2.4</span> VNC 로 보기</a></li><li class="lv2"><a href="#hi-update"><span class="hn">2.5</span> 업데이트</a></li><li class="lv2"><a href="#hi-rollback"><span class="hn">2.6</span> 되돌리기</a></li><li class="lv2"><a href="#hi-check"><span class="hn">2.7</span> 설치 확인 목록</a></li></ol></nav>
+</div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="top">
+      <div>
+        <a class="brand" href="../../../"><img src="../../../assets/logo.png" alt="bronto"></a>
+        <p>브론토는 에너지 설비 제어 엔진 tems, 원격 운영 도구 tOps, 배포·라이센스 플랫폼 tVault 를 개발합니다.</p>
+      </div>
+      <div>
+        <h4>제품</h4>
+        <ul>
+          <li><a href="../../../tems/">tems</a></li>
+          <li><a href="../../../tops/">tOps</a></li>
+          <li><a href="../../../tvault/">tVault</a></li>
+          <li><a href="../../../#together">함께 쓰기</a></li>
+          <li><a href="../../../trial/">tdoctor 무료 평가판</a></li>
+          <li><a href="../../">문서</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>문의</h4>
+        <ul>
+          <li><a href="../../../contact/">문의</a></li>
+          <li><a href="mailto:contact@bronto.co.kr">contact@bronto.co.kr</a></li>
+          <li><a href="../../../privacy/">개인정보 처리방침</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="bottom">
+      <span>© <span id="year">2026</span> 브론토 bronto. All rights reserved.</span>
+      <span>bronto.co.kr</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../../../assets/main.js"></script>
+</body>
+</html>

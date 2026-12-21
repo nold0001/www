@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>26장 운영 도구 - tems 사용자 매뉴얼 | 브론토</title>
+<meta name="description" content="tems 사용자 매뉴얼 26장 운영 도구">
+<meta property="og:title" content="26장 운영 도구 - tems 사용자 매뉴얼">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.bronto.co.kr/docs/user/tems/26-tools.html">
+<meta property="og:site_name" content="브론토 bronto">
+<meta property="og:locale" content="ko_KR">
+<link rel="canonical" href="https://www.bronto.co.kr/docs/user/tems/26-tools.html">
+<meta name="theme-color" content="#0b1626">
+<link rel="icon" href="../../../favicon.ico" sizes="any">
+<link rel="icon" href="../../../assets/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<link rel="stylesheet" href="../../../assets/manual.css">
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../../../" aria-label="브론토 홈"><img src="../../../assets/logo.png" alt="bronto"></a>
+    <button class="menu-btn" aria-label="메뉴" aria-expanded="false" aria-controls="nav">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav class="nav" id="nav">
+      <a href="../../../tems/">tems</a>
+      <a href="../../../tops/">tOps</a>
+      <a href="../../../tvault/">tVault</a>
+      <a href="../../../#solutions">적용 분야</a>
+      <a href="../../../#together">함께 쓰기</a>
+      <details class="nav-menu" data-current>
+        <summary>문서</summary>
+        <div class="nav-panel">
+          <div class="nav-group">
+            <a class="nav-group-title" href="../../#user">사용자 매뉴얼</a>
+            <a href="./" aria-current="page">tems</a>
+            <a class="nav-soon" href="../tops/">tOps <small>준비 중</small></a>
+            <a class="nav-soon" href="../tvault/">tVault <small>준비 중</small></a>
+            <a class="nav-soon" href="../hi/">HI <small>준비 중</small></a>
+          </div>
+          <div class="nav-group">
+            <a class="nav-group-title" href="../../#maint">유지보수 매뉴얼</a>
+            <a class="nav-soon" href="../../maint/tems/">tems <small>준비 중</small></a>
+            <a class="nav-soon" href="../../maint/tops/">tOps <small>준비 중</small></a>
+            <a class="nav-soon" href="../../maint/tvault/">tVault <small>준비 중</small></a>
+            <a href="../../maint/hi/">HI</a>
+          </div>
+          <a class="nav-panel-all" href="../../">전체 문서 보기</a>
+        </div>
+      </details>
+      <a class="nav-trial" href="../../../trial/">무료 평가판</a>
+      <a href="../../../contact/">문의</a>
+      
+<details class="lang-menu">
+        <summary><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg><span>한국어</span></summary>
+        <div class="lang-list"><a href="../../" hreflang="ko" lang="ko" data-lang="ko" aria-current="true">한국어</a><a href="../../../en/docs/" hreflang="en" lang="en" data-lang="en">English</a><a href="../../../ja/docs/" hreflang="ja" lang="ja" data-lang="ja">日本語</a><a href="../../../zh/docs/" hreflang="zh-CN" lang="zh-CN" data-lang="zh">简体中文</a></div>
+      </details>
+
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="man">
+<div class="wrap man-layout">
+  <aside class="man-side">
+    <details class="man-side-box" open>
+      <summary><a href="./">tems 사용자 매뉴얼</a></summary>
+      <ol class="man-toc"><li class="toc-part"><ol><li class="toc-ch"><a href="00-preface.html"><span class="hn"></span> 이 매뉴얼에 대하여</a></li></ol></li><li class="toc-part"><span>제1부 시작하기</span><ol><li class="toc-ch"><a href="01-overview.html"><span class="hn">1장</span> tems 개요</a></li><li class="toc-ch"><a href="02-install.html"><span class="hn">2장</span> 설치</a></li><li class="toc-ch"><a href="03-quickstart.html"><span class="hn">3장</span> 빠른 시작</a></li></ol></li><li class="toc-part"><span>제2부 운전과 관리</span><ol><li class="toc-ch"><a href="04-commands.html"><span class="hn">4장</span> tems 명령</a></li><li class="toc-ch"><a href="05-processes.html"><span class="hn">5장</span> 프로세스 구성 (temsconfig.xml)</a></li><li class="toc-ch"><a href="06-service.html"><span class="hn">6장</span> 서비스로 운전하기</a></li><li class="toc-ch"><a href="07-config-basics.html"><span class="hn">7장</span> 설정 파일 공통 규칙</a></li><li class="toc-ch"><a href="08-logs.html"><span class="hn">8장</span> 로그</a></li></ol></li><li class="toc-part"><span>제3부 시스템과 데이터</span><ol><li class="toc-ch"><a href="09-node.html"><span class="hn">9장</span> 노드와 시스템 (bnode, temsnode.xml)</a></li><li class="toc-ch"><a href="10-datapool.html"><span class="hn">10장</span> 데이터 풀과 데이터 포인트</a></li><li class="toc-ch"><a href="11-devices.html"><span class="hn">11장</span> 장비와 데이터 맵 (cdev, temsdev.xml, temsdatamap.xml)</a></li><li class="toc-ch"><a href="12-events.html"><span class="hn">12장</span> 이벤트 (cevt)</a></li><li class="toc-ch"><a href="13-history.html"><span class="hn">13장</span> 이력 집계 (chist)</a></li><li class="toc-ch"><a href="14-asset-time.html"><span class="hn">14장</span> 시각과 시스템 정보</a></li><li class="toc-ch"><a href="15-app-framework.html"><span class="hn">15장</span> 응용 프로세스 (capp, temsapp.xml)</a></li></ol></li><li class="toc-part"><span>제4부 통신</span><ol><li class="toc-ch"><a href="16-modbus-master.html"><span class="hn">16장</span> Modbus 마스터 (amodm)</a></li><li class="toc-ch"><a href="17-modbus-slave.html"><span class="hn">17장</span> Modbus 슬레이브 (amods)</a></li><li class="toc-ch"><a href="18-slave-service.html"><span class="hn">18장</span> 슬레이브 관리 (cslv, temsslave.xml)</a></li><li class="toc-ch"><a href="19-pcs.html"><span class="hn">19장</span> PCS 연계 (apcsr)</a></li><li class="toc-ch"><a href="20-other-io.html"><span class="hn">20장</span> HI 접속과 그 밖의 입출력 (chmi, aterm, aadvgpio)</a></li></ol></li><li class="toc-part"><span>제5부 데이터 처리</span><ol><li class="toc-ch"><a href="21-amass.html"><span class="hn">21장</span> 실시간 데이터 저장 (aamass)</a></li><li class="toc-ch"><a href="22-clean.html"><span class="hn">22장</span> 파일 정리 (aclean)</a></li><li class="toc-ch"><a href="23-simulator.html"><span class="hn">23장</span> 시뮬레이터 (asim)</a></li></ol></li><li class="toc-part"><span>제6부 이중화</span><ol><li class="toc-ch"><a href="24-duplex.html"><span class="hn">24장</span> 이중화 구성</a></li><li class="toc-ch"><a href="25-duplex-tools.html"><span class="hn">25장</span> 이중화 점검 도구</a></li></ol></li><li class="toc-part"><span>제7부 도구와 문제 해결</span><ol><li class="toc-ch current"><a href="26-tools.html" aria-current="page"><span class="hn">26장</span> 운영 도구</a><ol><li><a href="26-tools.html#tl-list"><span class="hn">26.1</span> 도구 목록</a></li><li><a href="26-tools.html#tl-tpool"><span class="hn">26.2</span> temstpool</a></li><li><a href="26-tools.html#tl-helper"><span class="hn">26.3</span> temshelper</a></li><li><a href="26-tools.html#tl-tsize"><span class="hn">26.4</span> temstsize</a></li><li><a href="26-tools.html#tl-os"><span class="hn">26.5</span> 자주 쓰는 확인 명령</a></li></ol></li><li class="toc-ch"><a href="27-remote.html"><span class="hn">27장</span> 여러 서버 운영 스크립트</a></li><li class="toc-ch"><a href="28-troubleshooting.html"><span class="hn">28장</span> 문제 해결</a></li></ol></li><li class="toc-part"><span>부록</span><ol><li class="toc-ch"><a href="a-config-keys.html"><span class="hn">부록 A</span> 설정 키 목록</a></li><li class="toc-ch"><a href="b-commands.html"><span class="hn">부록 B</span> 명령·도구 요약</a></li><li class="toc-ch"><a href="c-files.html"><span class="hn">부록 C</span> 디렉터리와 파일</a></li><li class="toc-ch"><a href="d-messages.html"><span class="hn">부록 D</span> 주요 로그 메시지</a></li><li class="toc-ch"><a href="e-glossary.html"><span class="hn">부록 E</span> 용어집</a></li></ol></li></ol>
+    </details>
+  </aside>
+  <article class="man-body">
+    <div class="man-top"><nav class="man-crumbs" aria-label="위치"><a href="../../">문서</a> <span aria-hidden="true">›</span> <a href="../../#user">사용자 매뉴얼</a> <span aria-hidden="true">›</span> <a href="./">tems</a> <span aria-hidden="true">›</span> <span>26장</span></nav><span class="man-tools"><span class="man-ver">tems v2.7.16 기준</span><span class="man-pdfpage">PDF 118쪽</span><a class="man-pdf" href="tems-user-manual-ko.pdf" download><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 19h16"/></svg>PDF 받기 <small>A4 · 143쪽 · 6.2MB</small></a></span></div>
+    <!-- pages: 5 -->
+<h1 id="ch-26"><span class="hn">26장</span> 운영 도구<a class="hlink" href="#ch-26" aria-label="이 제목의 링크">#</a></h1>
+<h2 id="tl-list"><span class="hn">26.1</span> 도구 목록<a class="hlink" href="#tl-list" aria-label="이 제목의 링크">#</a></h2>
+<p><code>$RUNTIME_HOME/bin</code> 에 있는 운영용 도구입니다. 모두 환경 변수 <code>tmsg_portno</code> 의 tems 를 대상으로 합니다.</p>
+<table>
+<thead>
+<tr>
+<th>도구</th>
+<th>하는 일</th>
+<th>장</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>tems</code></td>
+<td>시작·정지·상태·프로세스 제어</td>
+<td><a href="04-commands.html">4장</a></td>
+</tr>
+<tr>
+<td><code>temstpool</code></td>
+<td>데이터 풀 보기</td>
+<td><a href="10-datapool.html#dp-viewer">10장</a></td>
+</tr>
+<tr>
+<td><code>temshelper</code></td>
+<td>자주 하는 일을 번호 메뉴로</td>
+<td>이 장</td>
+</tr>
+<tr>
+<td><code>temstsize</code></td>
+<td>데이터 풀의 크기</td>
+<td>이 장</td>
+</tr>
+<tr>
+<td><code>temsdupstat</code>, <code>temsdupswitch</code>, <code>temsdupcheck</code></td>
+<td>이중화 상태, 전환, 점검</td>
+<td><a href="25-duplex-tools.html">25장</a></td>
+</tr>
+<tr>
+<td><code>temsranddata</code></td>
+<td>난수로 값 채우기 (시험용)</td>
+<td><a href="23-simulator.html#sm-rand">23장</a></td>
+</tr>
+<tr>
+<td><code>hi</code></td>
+<td>현장 운전 화면</td>
+<td><a href="../../maint/hi/01-overview.html">HI 유지보수 매뉴얼</a></td>
+</tr>
+</tbody>
+</table>
+<p><code>$RUNTIME_HOME/script</code> 에는 설치·서비스·배포 스크립트가 있습니다.</p>
+<table>
+<thead>
+<tr>
+<th>스크립트</th>
+<th>하는 일</th>
+<th>장</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>tems-setup.sh</code></td>
+<td>서비스 등록, setuid 등 처음 설정</td>
+<td><a href="06-service.html#sv-setup">6장</a></td>
+</tr>
+<tr>
+<td><code>tems-service.sh</code>, <code>tems@.service</code></td>
+<td>부팅 때 시작, 종료 때 정지</td>
+<td><a href="06-service.html#sv-unit">6장</a></td>
+</tr>
+<tr>
+<td><code>persist-dirs.sh</code>, <code>overlay-check.sh</code></td>
+<td>읽기 전용 루트 보드의 쓰기 폴더 유지, RAM 사용 경고</td>
+<td><a href="06-service.html#sv-overlay">6장</a></td>
+</tr>
+<tr>
+<td><code>deploy.sh</code>, <code>cmdall.sh</code>, <code>deployfiles.sh</code></td>
+<td>여러 서버에 배포, 명령 실행, 파일 복사</td>
+<td><a href="27-remote.html">27장</a></td>
+</tr>
+<tr>
+<td><code>hi-desktop.sh</code></td>
+<td>HI 를 VNC 로 띄움</td>
+<td>HI 유지보수 매뉴얼</td>
+</tr>
+</tbody>
+</table>
+<p>스크립트는 모두 같은 규칙을 따릅니다.</p>
+<ul>
+<li>인자 없이 실행하면 짧은 사용법만 보이고 아무 일도 하지 않습니다.</li>
+<li><code>-h</code> 는 자세한 도움말입니다.</li>
+<li>인자 없이도 동작할 수 있는 스크립트는 <code>run</code> 을 줘야 동작합니다(예: <code>tems-setup.sh run</code>).</li>
+<li>화면 메시지는 운영체제 언어(한국어, 영어, 일본어, 중국어)로 나옵니다. 영어로 보려면 <code>LC_ALL=C</code> 를 앞에 붙입니다.</li>
+</ul>
+<h2 id="tl-tpool"><span class="hn">26.2</span> temstpool<a class="hlink" href="#tl-tpool" aria-label="이 제목의 링크">#</a></h2>
+<p>사용법은 <a href="10-datapool.html#dp-viewer">10장</a>에 있습니다. 터미널이 가로 90자, 세로 34줄보다 작으면 시작하지 않습니다. ssh 로 접속한 창이 작으면 창을 키운 뒤 실행합니다.</p>
+<h2 id="tl-helper"><span class="hn">26.3</span> temshelper<a class="hlink" href="#tl-helper" aria-label="이 제목의 링크">#</a></h2>
+<p>번호 메뉴로 자주 하는 일을 합니다. 명령을 외우지 않은 운전원이 쓰기 좋습니다.</p>
+<table>
+<thead>
+<tr>
+<th>메뉴</th>
+<th>하는 일</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>설정 파일</td>
+<td><code>cfg</code> 의 주요 파일을 편집기(<code>$EDITOR</code>)로 엶</td>
+</tr>
+<tr>
+<td>프로세스 상태</td>
+<td><code>tems - ps</code></td>
+</tr>
+<tr>
+<td>데이터 풀</td>
+<td><code>temstpool</code></td>
+</tr>
+<tr>
+<td>시작 / 정지</td>
+<td><code>tems - start</code> / <code>tems - stop</code></td>
+</tr>
+<tr>
+<td>강제 정지</td>
+<td><code>tems - procfstop all</code></td>
+</tr>
+</tbody>
+</table>
+<p>서비스로 등록한 노드에서는 시작·정지를 <code>systemctl</code> 로 하는 것이 원칙입니다(<a href="06-service.html">6장</a>).</p>
+<h2 id="tl-tsize"><span class="hn">26.4</span> temstsize<a class="hlink" href="#tl-tsize" aria-label="이 제목의 링크">#</a></h2>
+<p>데이터 풀의 풀별 줄 크기, 줄 수, 전체 크기를 보입니다. 공유 메모리와 메모리 여유를 가늠할 때 씁니다.</p>
+<div class="hl"><pre><span></span>temstsize define
+</pre></div>
+
+<div class="hl"><pre><span></span>+----+------------------+--------+---------+-------------+
+| No |     Tpool ID     | rec sz |   count |    total sz |
++----+------------------+--------+---------+-------------+
+|  1 | node             |    183 |       1 |         183 |
+|  2 | drepo            |    272 |  50,000 |  13,600,000 |
+|  3 | algo             |    272 |  50,000 |  13,600,000 |
+...
+|    |                  |  9,287 | 412,357 | 109,484,717 |
++----+------------------+--------+---------+-------------+
+</pre></div>
+
+<p>v2.7.16 의 데이터 풀은 약 110 MB 입니다. tems 를 실행하는 동안 이만큼의 공유 메모리를 씁니다. 이중화 두 노드는 이 구조가 같아야 동기화됩니다.</p>
+<h2 id="tl-os"><span class="hn">26.5</span> 자주 쓰는 확인 명령<a class="hlink" href="#tl-os" aria-label="이 제목의 링크">#</a></h2>
+<p>tems 도구와 함께 쓰는 운영체제 명령입니다.</p>
+<table>
+<thead>
+<tr>
+<th>하려는 일</th>
+<th>명령</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>공유 메모리</td>
+<td><code>ipcs -m</code> (tems 포트 번호가 키)</td>
+</tr>
+<tr>
+<td>열린 포트</td>
+<td><code>ss -lntup \| grep tems</code></td>
+</tr>
+<tr>
+<td>접속한 상대</td>
+<td><code>ss -tn state established '( sport = :502 or sport = :9300 )'</code></td>
+</tr>
+<tr>
+<td>디스크</td>
+<td><code>df -h $RUNTIME_HOME</code></td>
+</tr>
+<tr>
+<td>메모리</td>
+<td><code>free -h</code></td>
+</tr>
+<tr>
+<td>시스템 로그 (서비스)</td>
+<td><code>journalctl -u tems@&lt;사용자&gt; --since today</code></td>
+</tr>
+<tr>
+<td>재부팅 이력</td>
+<td><code>last -x reboot \| head</code></td>
+</tr>
+</tbody>
+</table>
+    <nav class="man-pager" aria-label="앞뒤 장"><a class="prev" href="25-duplex-tools.html"><small>이전</small>25장 이중화 점검 도구</a><a class="next" href="27-remote.html"><small>다음</small>27장 여러 서버 운영 스크립트</a></nav>
+  </article>
+  <nav class="man-onpage" aria-label="이 장의 내용"><b>이 장의 내용</b><ol><li class="lv2"><a href="#tl-list"><span class="hn">26.1</span> 도구 목록</a></li><li class="lv2"><a href="#tl-tpool"><span class="hn">26.2</span> temstpool</a></li><li class="lv2"><a href="#tl-helper"><span class="hn">26.3</span> temshelper</a></li><li class="lv2"><a href="#tl-tsize"><span class="hn">26.4</span> temstsize</a></li><li class="lv2"><a href="#tl-os"><span class="hn">26.5</span> 자주 쓰는 확인 명령</a></li></ol></nav>
+</div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="top">
+      <div>
+        <a class="brand" href="../../../"><img src="../../../assets/logo.png" alt="bronto"></a>
+        <p>브론토는 에너지 설비 제어 엔진 tems, 원격 운영 도구 tOps, 배포·라이센스 플랫폼 tVault 를 개발합니다.</p>
+      </div>
+      <div>
+        <h4>제품</h4>
+        <ul>
+          <li><a href="../../../tems/">tems</a></li>
+          <li><a href="../../../tops/">tOps</a></li>
+          <li><a href="../../../tvault/">tVault</a></li>
+          <li><a href="../../../#together">함께 쓰기</a></li>
+          <li><a href="../../../trial/">tdoctor 무료 평가판</a></li>
+          <li><a href="../../">문서</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>문의</h4>
+        <ul>
+          <li><a href="../../../contact/">문의</a></li>
+          <li><a href="mailto:contact@bronto.co.kr">contact@bronto.co.kr</a></li>
+          <li><a href="../../../privacy/">개인정보 처리방침</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="bottom">
+      <span>© <span id="year">2026</span> 브론토 bronto. All rights reserved.</span>
+      <span>bronto.co.kr</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../../../assets/main.js"></script>
+</body>
+</html>

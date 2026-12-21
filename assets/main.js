@@ -1,4 +1,4 @@
-// 모바일 메뉴 열기/닫기, 언어 메뉴, 문의 양식 전송
+// 모바일 메뉴 열기/닫기, 언어 메뉴, 문서 메뉴, 문의 양식 전송
 (function () {
   var cfg = window.BRONTO_CONFIG || {};
   var contactEmail = cfg.contactEmail || 'contact@bronto.co.kr';
@@ -37,6 +37,16 @@
       if (langMenu.open && !langMenu.contains(e.target)) langMenu.open = false;
     });
   }
+
+  // 문서 메뉴: 바깥을 누르거나 Esc 를 누르면 닫는다
+  Array.prototype.forEach.call(document.querySelectorAll('.nav-menu'), function (m) {
+    document.addEventListener('click', function (e) {
+      if (m.open && !m.contains(e.target)) m.open = false;
+    });
+    m.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && m.open) { m.open = false; m.querySelector('summary').focus(); }
+    });
+  });
 
   var btn = document.querySelector('.menu-btn');
   var nav = document.querySelector('.nav');

@@ -1,0 +1,507 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3장 설정 - HI 유지보수 매뉴얼 | 브론토</title>
+<meta name="description" content="HI 유지보수 매뉴얼 3장 설정">
+<meta property="og:title" content="3장 설정 - HI 유지보수 매뉴얼">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.bronto.co.kr/docs/maint/hi/03-config.html">
+<meta property="og:site_name" content="브론토 bronto">
+<meta property="og:locale" content="ko_KR">
+<link rel="canonical" href="https://www.bronto.co.kr/docs/maint/hi/03-config.html">
+<meta name="theme-color" content="#0b1626">
+<link rel="icon" href="../../../favicon.ico" sizes="any">
+<link rel="icon" href="../../../assets/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<link rel="stylesheet" href="../../../assets/manual.css">
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../../../" aria-label="브론토 홈"><img src="../../../assets/logo.png" alt="bronto"></a>
+    <button class="menu-btn" aria-label="메뉴" aria-expanded="false" aria-controls="nav">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav class="nav" id="nav">
+      <a href="../../../tems/">tems</a>
+      <a href="../../../tops/">tOps</a>
+      <a href="../../../tvault/">tVault</a>
+      <a href="../../../#solutions">적용 분야</a>
+      <a href="../../../#together">함께 쓰기</a>
+      <details class="nav-menu" data-current>
+        <summary>문서</summary>
+        <div class="nav-panel">
+          <div class="nav-group">
+            <a class="nav-group-title" href="../../#user">사용자 매뉴얼</a>
+            <a href="../../user/tems/">tems</a>
+            <a class="nav-soon" href="../../user/tops/">tOps <small>준비 중</small></a>
+            <a class="nav-soon" href="../../user/tvault/">tVault <small>준비 중</small></a>
+            <a class="nav-soon" href="../../user/hi/">HI <small>준비 중</small></a>
+          </div>
+          <div class="nav-group">
+            <a class="nav-group-title" href="../../#maint">유지보수 매뉴얼</a>
+            <a class="nav-soon" href="../tems/">tems <small>준비 중</small></a>
+            <a class="nav-soon" href="../tops/">tOps <small>준비 중</small></a>
+            <a class="nav-soon" href="../tvault/">tVault <small>준비 중</small></a>
+            <a href="./" aria-current="page">HI</a>
+          </div>
+          <a class="nav-panel-all" href="../../">전체 문서 보기</a>
+        </div>
+      </details>
+      <a class="nav-trial" href="../../../trial/">무료 평가판</a>
+      <a href="../../../contact/">문의</a>
+      
+<details class="lang-menu">
+        <summary><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg><span>한국어</span></summary>
+        <div class="lang-list"><a href="../../" hreflang="ko" lang="ko" data-lang="ko" aria-current="true">한국어</a><a href="../../../en/docs/" hreflang="en" lang="en" data-lang="en">English</a><a href="../../../ja/docs/" hreflang="ja" lang="ja" data-lang="ja">日本語</a><a href="../../../zh/docs/" hreflang="zh-CN" lang="zh-CN" data-lang="zh">简体中文</a></div>
+      </details>
+
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="man">
+<div class="wrap man-layout">
+  <aside class="man-side">
+    <details class="man-side-box" open>
+      <summary><a href="./">HI 유지보수 매뉴얼</a></summary>
+      <ol class="man-toc"><li class="toc-part"><ol><li class="toc-ch"><a href="00-preface.html"><span class="hn"></span> 이 매뉴얼에 대하여</a></li></ol></li><li class="toc-part"><ol><li class="toc-ch"><a href="01-overview.html"><span class="hn">1장</span> HI 개요</a></li><li class="toc-ch"><a href="02-install.html"><span class="hn">2장</span> 설치와 업데이트</a></li><li class="toc-ch current"><a href="03-config.html" aria-current="page"><span class="hn">3장</span> 설정</a><ol><li><a href="03-config.html#hi-args"><span class="hn">3.1</span> 실행 인자</a></li><li><a href="03-config.html#hi-conf-format"><span class="hn">3.2</span> hi.conf 형식</a></li><li><a href="03-config.html#hi-conf-keys"><span class="hn">3.3</span> 설정 항목</a></li><li><a href="03-config.html#hi-conf-examples"><span class="hn">3.4</span> 설정 예</a></li><li><a href="03-config.html#hi-env"><span class="hn">3.5</span> 환경 변수</a></li></ol></li><li class="toc-ch"><a href="04-operation.html"><span class="hn">4장</span> 운영과 정기 점검</a></li><li class="toc-ch"><a href="05-display.html"><span class="hn">5장</span> 화면 정의 바꾸기</a></li><li class="toc-ch"><a href="06-troubleshooting.html"><span class="hn">6장</span> 장애 대처</a></li></ol></li><li class="toc-part"><span>부록</span><ol><li class="toc-ch"><a href="a-checklist.html"><span class="hn">부록 A</span> 점검표와 문의 자료</a></li></ol></li></ol>
+    </details>
+  </aside>
+  <article class="man-body">
+    <div class="man-top"><nav class="man-crumbs" aria-label="위치"><a href="../../">문서</a> <span aria-hidden="true">›</span> <a href="../../#maint">유지보수 매뉴얼</a> <span aria-hidden="true">›</span> <a href="./">HI</a> <span aria-hidden="true">›</span> <span>3장</span></nav><span class="man-tools"><span class="man-ver">HI v2.10.6 기준</span><span class="man-pdfpage">PDF 14쪽</span><a class="man-pdf" href="hi-maintenance-manual-ko.pdf" download><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 19h16"/></svg>PDF 받기 <small>A4 · 34쪽 · 1.7MB</small></a></span></div>
+    <!-- pages: 5 -->
+<h1 id="ch-3"><span class="hn">3장</span> 설정<a class="hlink" href="#ch-3" aria-label="이 제목의 링크">#</a></h1>
+<p>HI 의 동작은 세 곳에서 정해집니다. 같은 항목이 여러 곳에 있으면 위쪽이 이깁니다.</p>
+<table>
+<thead>
+<tr>
+<th>순서</th>
+<th>어디서</th>
+<th>무엇을</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>실행 인자</td>
+<td>설정 파일, copyno, 사용자 이름, 접속 주소, 화면 플랫폼</td>
+</tr>
+<tr>
+<td>2</td>
+<td><code>hi.conf</code></td>
+<td>접속·신원·화면·글꼴·로그</td>
+</tr>
+<tr>
+<td>3</td>
+<td>화면 정의 파일</td>
+<td>화면 구성과 문구 (<a href="05-display.html">화면 정의 바꾸기</a>)</td>
+</tr>
+</tbody>
+</table>
+<h2 id="hi-args"><span class="hn">3.1</span> 실행 인자<a class="hlink" href="#hi-args" aria-label="이 제목의 링크">#</a></h2>
+<div class="hl"><pre><span></span>hi [설정파일] [-c|--copyno N] [-u|--userid ID] [-h|--host HOST] [-p|--platform P] [--help]
+</pre></div>
+
+<table>
+<thead>
+<tr>
+<th>인자</th>
+<th>값</th>
+<th>뜻</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>설정파일</td>
+<td>경로</td>
+<td><code>hi.conf</code> 경로. <code>${RUNTIME_HOME}</code> 처럼 환경 변수를 쓸 수 있습니다</td>
+</tr>
+<tr>
+<td><code>-c N</code></td>
+<td>0 ~ 99</td>
+<td>copyno. <code>bronto_hi_copyno</code> 보다 우선</td>
+</tr>
+<tr>
+<td><code>-u ID</code></td>
+<td>23자 이하, 공백 없음</td>
+<td>tems 에 등록할 사용자 이름. <code>bronto_hi_userid</code> 보다 우선</td>
+</tr>
+<tr>
+<td><code>-h HOST</code></td>
+<td>39자 이하</td>
+<td>접속할 tems 주소. <code>tmsg_hostname</code> 보다 우선</td>
+</tr>
+<tr>
+<td><code>-p P</code></td>
+<td>예 <code>linuxfb</code>, <code>xcb</code>, <code>vnc:size=800x600:port=5902</code></td>
+<td>Qt 화면 플랫폼</td>
+</tr>
+<tr>
+<td><code>--help</code></td>
+<td></td>
+<td>사용법을 보이고 끝남</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>인자 없이 실행하면 사용법만 보이고 끝납니다(종료 코드 2). 설정 파일은 꼭 줍니다.</li>
+<li>그 밖의 <code>-옵션</code> 은 Qt 에 그대로 넘어갑니다.</li>
+<li><strong>같은 실행 파일·설정 파일·copyno·접속 주소</strong>로 이미 실행 중이면 <code>Critical error, Already running</code> 을 내고 시작하지 않습니다. copyno 를 다르게 주면 같은 설정 파일로 여러 개 띄울 수 있습니다.</li>
+</ul>
+<div class="hl"><pre><span></span>./hi ../cfg/hi.conf                                     <span class="c1"># 설정 파일대로</span>
+./hi ../cfg/hi.conf -c <span class="m">11</span> -u remote1 -h <span class="m">192</span>.168.10.20   <span class="c1"># 원격 HI</span>
+./hi ../cfg/hi.conf -c <span class="m">61</span> -p vnc:size<span class="o">=</span>800x600:port<span class="o">=</span><span class="m">5961</span> <span class="c1"># 화면 없는 PC 에서 VNC 로</span>
+</pre></div>
+
+<h2 id="hi-conf-format"><span class="hn">3.2</span> hi.conf 형식<a class="hlink" href="#hi-conf-format" aria-label="이 제목의 링크">#</a></h2>
+<p><code>hi.conf</code> 는 tems 의 다른 프로세스 설정과 같은 형식입니다.</p>
+<table>
+<thead>
+<tr>
+<th>규칙</th>
+<th>예</th>
+<th>결과</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>한 줄에 <code>이름=값</code></td>
+<td><code>locale=ko_KR</code></td>
+<td></td>
+</tr>
+<tr>
+<td>이름은 <strong>대소문자를 구별</strong></td>
+<td><code>BRONTO_HI_FONTDIR=…</code></td>
+<td><code>bronto_hi_fontdir</code> 과 다른 이름 → 무시됨</td>
+</tr>
+<tr>
+<td><code>#</code> 또는 <code>;</code> 뒤는 주석</td>
+<td><code>log_level=err   # 운영</code></td>
+<td>값은 <code>err</code></td>
+</tr>
+<tr>
+<td>큰따옴표 안의 공백은 그대로</td>
+<td><code>bronto_hi_fontfamily="Noto Sans CJK JP"</code></td>
+<td>값은 <code>Noto Sans CJK JP</code></td>
+</tr>
+<tr>
+<td><code>${이름}</code> 은 환경 변수로 바뀜</td>
+<td><code>bronto_hi_logopath=${RUNTIME_HOME}/hilogo.png</code></td>
+<td>절대 경로</td>
+</tr>
+<tr>
+<td>255자가 넘는 줄은 무시</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<div class="admonition warning">
+<p class="admonition-title"><code>$</code> 는 <code>${…}</code> 꼴로만</p>
+<p>환경 변수는 반드시 <code>${RUNTIME_HOME}</code> 처럼 중괄호로 감쌉니다. <code>$RUNTIME_HOME/…</code> 처럼 쓰면 바뀌지 않아 "파일 없음" 오류로 시작하지 않습니다.</p>
+</div>
+<h2 id="hi-conf-keys"><span class="hn">3.3</span> 설정 항목<a class="hlink" href="#hi-conf-keys" aria-label="이 제목의 링크">#</a></h2>
+<h3 id="s-3-3-1"><span class="hn">3.3.1</span> 접속과 신원<a class="hlink" href="#s-3-3-1" aria-label="이 제목의 링크">#</a></h3>
+<table>
+<thead>
+<tr>
+<th>이름</th>
+<th>기본</th>
+<th>범위</th>
+<th>설명</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>tmsg_hostname</code></td>
+<td>localhost</td>
+<td></td>
+<td>접속할 tems 주소. 원격 HI 는 이중화 가상 주소(VIP)</td>
+</tr>
+<tr>
+<td><code>tmsg_portno</code></td>
+<td>9300</td>
+<td></td>
+<td>tems 메시지 포트</td>
+</tr>
+<tr>
+<td><code>bronto_hi_copyno</code></td>
+<td>0</td>
+<td>0 ~ 99</td>
+<td>Primary 패널 1, Secondary 패널 2, 원격 HI 11 부터</td>
+</tr>
+<tr>
+<td><code>bronto_hi_userid</code></td>
+<td>admin</td>
+<td>23자</td>
+<td>tems 에 등록할 사용자 이름</td>
+</tr>
+<tr>
+<td><code>bronto_hi_hmi_name</code></td>
+<td>컴퓨터 이름</td>
+<td>39자</td>
+<td>tems 에 등록할 HMI 이름</td>
+</tr>
+<tr>
+<td><code>bronto_hi_standby_mode</code></td>
+<td>wait</td>
+<td>wait / follow</td>
+<td>접속한 노드가 Standby 일 때 : 기다림 / Active 로 옮김</td>
+</tr>
+<tr>
+<td><code>bronto_hi_standby_retry_sec</code></td>
+<td>3</td>
+<td>1 ~ 3600</td>
+<td>wait 모드에서 다시 등록하는 간격(초)</td>
+</tr>
+<tr>
+<td><code>bronto_hi_follow_addr</code></td>
+<td></td>
+<td>주소</td>
+<td>follow 모드에서 옮겨 갈 주소(보통 VIP)</td>
+</tr>
+<tr>
+<td><code>bronto_hi_reconnect_maxmsec</code></td>
+<td>10000</td>
+<td>500 ~ 600000</td>
+<td>재접속 간격의 상한(밀리초). 0.5초부터 두 배씩 늘어남</td>
+</tr>
+<tr>
+<td><code>bronto_hi_noresponse_sec</code></td>
+<td>10</td>
+<td>0 ~ 3600</td>
+<td>이 시간 동안 응답이 없으면 다시 접속(0 = 쓰지 않음)</td>
+</tr>
+<tr>
+<td><code>bronto_hi_regist_timeoutmsec</code></td>
+<td>1000</td>
+<td>100 ~ 60000</td>
+<td>등록 응답을 기다리는 시간</td>
+</tr>
+</tbody>
+</table>
+<p>tems 는 <strong>컴퓨터 이름과 사용자 이름이 같은 HI</strong> 가 이미 접속해 있으면 나중에 온 HI 를 거부합니다. 한 PC 에서 HI 를 둘 띄우려면 사용자 이름을 다르게 줍니다.</p>
+<h3 id="s-3-3-2"><span class="hn">3.3.2</span> 화면<a class="hlink" href="#s-3-3-2" aria-label="이 제목의 링크">#</a></h3>
+<table>
+<thead>
+<tr>
+<th>이름</th>
+<th>기본</th>
+<th>설명</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>display_filepath</code></td>
+<td><code>cfg/temshidisplay.xml</code></td>
+<td>화면 정의 파일. 상대 경로는 <code>RUNTIME_HOME</code> 기준. 없으면 HI 가 시작하지 않음</td>
+</tr>
+<tr>
+<td><code>locale</code></td>
+<td>시스템</td>
+<td>숫자·날짜 형식(<code>ko_KR</code>, <code>en_US</code>, <code>ja_JP</code> …). 화면 문구의 언어는 화면 정의 파일에서 정함</td>
+</tr>
+<tr>
+<td><code>screensaver_sleep_timeminute</code></td>
+<td>끔</td>
+<td>입력이 없으면 N분 뒤 화면 보호기</td>
+</tr>
+<tr>
+<td><code>bronto_hi_glasspane_opacity</code></td>
+<td>0.1</td>
+<td>버튼을 누른 뒤 연속 누름을 막는 덮개의 불투명도(0.0 ~ 1.0)</td>
+</tr>
+<tr>
+<td><code>bronto_hi_logopath</code></td>
+<td>내장 로고</td>
+<td>왼쪽 위 로고 그림</td>
+</tr>
+<tr>
+<td><code>bronto_hi_show_mouse_pointer</code></td>
+<td>숨김</td>
+<td><code>true</code>/<code>1</code>/<code>yes</code> 면 마우스 포인터를 보임</td>
+</tr>
+<tr>
+<td><code>bronto_hi_develop_mode</code></td>
+<td>운영</td>
+<td><code>true</code> 면 창을 다른 창처럼 다룸(사무실 PC 용). 운영 모드는 항상 맨 위, 테두리 없음</td>
+</tr>
+</tbody>
+</table>
+<h3 id="s-3-3-3"><span class="hn">3.3.3</span> 글꼴<a class="hlink" href="#s-3-3-3" aria-label="이 제목의 링크">#</a></h3>
+<table>
+<thead>
+<tr>
+<th>이름</th>
+<th>설명</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>bronto_hi_fontdir</code></td>
+<td>글꼴 폴더(<strong>소문자</strong>로 씀). 비우면 아래 순서로 찾음</td>
+</tr>
+<tr>
+<td><code>bronto_hi_fontfamily</code></td>
+<td>기본 글꼴 이름. 그 폴더에 없으면 바꾸지 않고 로그에 경고</td>
+</tr>
+</tbody>
+</table>
+<p>글꼴 폴더는 다음 순서로 정해집니다(v2.10.6). 지정한 폴더에 <strong>글꼴 파일이 없으면</strong> 다음 후보 중 글꼴이 있는 첫 폴더를 쓰고 로그에 <code>no font files in … -&gt; use …</code> 를 남깁니다.</p>
+<ol>
+<li><code>bronto_hi_fontdir</code>, 없으면 환경 변수 <code>QT_QPA_FONTDIR</code></li>
+<li>지금 폴더와 <code>RUNTIME_HOME</code> 의 <code>fonts</code>, <code>font</code>, <code>lib_sys/fonts</code></li>
+<li><code>/usr/share/fonts/truetype/unfonts-core</code></li>
+</ol>
+<h3 id="s-3-3-4"><span class="hn">3.3.4</span> 로그<a class="hlink" href="#s-3-3-4" aria-label="이 제목의 링크">#</a></h3>
+<table>
+<thead>
+<tr>
+<th>이름</th>
+<th>기본</th>
+<th>설명</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>log_level</code></td>
+<td></td>
+<td><code>tr &lt; err &lt; xmit &lt; info &lt; debug</code>. 운영은 <code>err</code>, 문제를 볼 때 <code>info</code> 나 <code>debug</code></td>
+</tr>
+<tr>
+<td><code>log_maxfilesize</code></td>
+<td>10</td>
+<td>로그 파일 하나의 최대 크기(MB)</td>
+</tr>
+<tr>
+<td><code>log_basedir</code></td>
+<td><code>log</code></td>
+<td>로그 폴더(<code>RUNTIME_HOME</code> 기준)</td>
+</tr>
+<tr>
+<td><code>log_mode</code></td>
+<td>unify</td>
+<td><code>unify</code>(한 폴더), <code>ymd_proc</code>, <code>proc_ymd</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="hi-conf-examples"><span class="hn">3.4</span> 설정 예<a class="hlink" href="#hi-conf-examples" aria-label="이 제목의 링크">#</a></h2>
+<h3 id="s-3-4-1"><span class="hn">3.4.1</span> 현장 패널 (Primary 노드)<a class="hlink" href="#s-3-4-1" aria-label="이 제목의 링크">#</a></h3>
+<div class="hl"><pre><span></span><span class="na">log_level</span><span class="o">=</span><span class="s">err</span><span class="w"></span>
+<span class="na">log_maxfilesize</span><span class="o">=</span><span class="s">10</span><span class="w"></span>
+<span class="na">log_basedir</span><span class="o">=</span><span class="s">log</span><span class="w"></span>
+<span class="na">log_mode</span><span class="o">=</span><span class="s">unify</span><span class="w"></span>
+<span class="na">locale</span><span class="o">=</span><span class="s">ko_KR</span><span class="w"></span>
+<span class="na">display_filepath</span><span class="o">=</span><span class="s">cfg/temshidisplay.xml</span><span class="w"></span>
+<span class="na">bronto_hi_copyno</span><span class="o">=</span><span class="s">1                  # Secondary 노드 패널은 2</span><span class="w"></span>
+<span class="na">bronto_hi_userid</span><span class="o">=</span><span class="s">panel</span><span class="w"></span>
+<span class="na">bronto_hi_standby_mode</span><span class="o">=</span><span class="s">wait         # Standby 가 되면 이 노드가 Active 가 되기를 기다림</span><span class="w"></span>
+<span class="na">bronto_hi_fontdir</span><span class="o">=</span><span class="s">${RUNTIME_HOME}/lib_sys/fonts</span><span class="w"></span>
+<span class="na">bronto_hi_fontfamily</span><span class="o">=</span><span class="s">&quot;Noto Sans CJK JP&quot;</span><span class="w"></span>
+<span class="na">bronto_hi_develop_mode</span><span class="o">=</span><span class="s">false</span><span class="w"></span>
+<span class="na">bronto_hi_show_mouse_pointer</span><span class="o">=</span><span class="s">0</span><span class="w"></span>
+<span class="na">screensaver_sleep_timeminute</span><span class="o">=</span><span class="s">30</span><span class="w"></span>
+<span class="na">bronto_hi_glasspane_opacity</span><span class="o">=</span><span class="s">0.2</span><span class="w"></span>
+</pre></div>
+
+<h3 id="hi-conf-remote"><span class="hn">3.4.2</span> 원격 HI (사무실 PC)<a class="hlink" href="#hi-conf-remote" aria-label="이 제목의 링크">#</a></h3>
+<div class="hl"><pre><span></span><span class="na">tmsg_hostname</span><span class="o">=</span><span class="s">192.168.10.20         # 이중화 가상 주소(VIP) : 전환되면 새 Active 로 붙음</span><span class="w"></span>
+<span class="na">log_level</span><span class="o">=</span><span class="s">err</span><span class="w"></span>
+<span class="na">locale</span><span class="o">=</span><span class="s">ko_KR</span><span class="w"></span>
+<span class="na">display_filepath</span><span class="o">=</span><span class="s">cfg/temshidisplay.xml</span><span class="w"></span>
+<span class="na">bronto_hi_copyno</span><span class="o">=</span><span class="s">11                 # 원격 HI 는 11 부터. 여러 대면 12, 13 ...</span><span class="w"></span>
+<span class="na">bronto_hi_userid</span><span class="o">=</span><span class="s">office1</span><span class="w"></span>
+<span class="na">bronto_hi_standby_mode</span><span class="o">=</span><span class="s">follow       # Standby 에 접속하면 Active 로 옮겨 붙음</span><span class="w"></span>
+<span class="na">bronto_hi_follow_addr</span><span class="o">=</span><span class="s">192.168.10.20</span><span class="w"></span>
+<span class="na">bronto_hi_noresponse_sec</span><span class="o">=</span><span class="s">10</span><span class="w"></span>
+<span class="na">bronto_hi_develop_mode</span><span class="o">=</span><span class="s">true</span><span class="w"></span>
+<span class="na">bronto_hi_show_mouse_pointer</span><span class="o">=</span><span class="s">1</span><span class="w"></span>
+</pre></div>
+
+<h2 id="hi-env"><span class="hn">3.5</span> 환경 변수<a class="hlink" href="#hi-env" aria-label="이 제목의 링크">#</a></h2>
+<table>
+<thead>
+<tr>
+<th>이름</th>
+<th>쓰임</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>RUNTIME_HOME</code></td>
+<td>설치 폴더. HI 는 시작할 때 이 폴더로 이동하고, 상대 경로의 기준이 됩니다</td>
+</tr>
+<tr>
+<td><code>BRONTO_PRODUCT_PREFIX</code></td>
+<td>제품 접두어(<code>tems</code>). 프로세스 이름 <code>temshi</code>, 기본 화면 정의 파일 이름에 쓰임</td>
+</tr>
+<tr>
+<td><code>LD_LIBRARY_PATH</code></td>
+<td>(x64 원격 PC) <code>lib</code>, <code>lib_sys</code></td>
+</tr>
+<tr>
+<td><code>QT_QPA_PLATFORM</code></td>
+<td>화면 플랫폼을 직접 정할 때 (<code>linuxfb</code>, <code>xcb</code>, <code>vnc:…</code>)</td>
+</tr>
+<tr>
+<td><code>QT_QPA_PLATFORM_PLUGIN_PATH</code></td>
+<td>고친 vnc 플러그인을 쓸 때 <code>…/lib_sys/qt/plugins-vnc/platforms</code></td>
+</tr>
+<tr>
+<td><code>DISPLAY</code></td>
+<td>X 데스크톱에 띄울 때</td>
+</tr>
+</tbody>
+</table>
+<p>tems 사용자 계정에서는 <code>~/.temsrc</code> 를 읽으면 위 값들이 설정됩니다.</p>
+    <nav class="man-pager" aria-label="앞뒤 장"><a class="prev" href="02-install.html"><small>이전</small>2장 설치와 업데이트</a><a class="next" href="04-operation.html"><small>다음</small>4장 운영과 정기 점검</a></nav>
+  </article>
+  <nav class="man-onpage" aria-label="이 장의 내용"><b>이 장의 내용</b><ol><li class="lv2"><a href="#hi-args"><span class="hn">3.1</span> 실행 인자</a></li><li class="lv2"><a href="#hi-conf-format"><span class="hn">3.2</span> hi.conf 형식</a></li><li class="lv2"><a href="#hi-conf-keys"><span class="hn">3.3</span> 설정 항목</a></li><li class="lv3"><a href="#s-3-3-1"><span class="hn">3.3.1</span> 접속과 신원</a></li><li class="lv3"><a href="#s-3-3-2"><span class="hn">3.3.2</span> 화면</a></li><li class="lv3"><a href="#s-3-3-3"><span class="hn">3.3.3</span> 글꼴</a></li><li class="lv3"><a href="#s-3-3-4"><span class="hn">3.3.4</span> 로그</a></li><li class="lv2"><a href="#hi-conf-examples"><span class="hn">3.4</span> 설정 예</a></li><li class="lv3"><a href="#s-3-4-1"><span class="hn">3.4.1</span> 현장 패널 (Primary 노드)</a></li><li class="lv3"><a href="#hi-conf-remote"><span class="hn">3.4.2</span> 원격 HI (사무실 PC)</a></li><li class="lv2"><a href="#hi-env"><span class="hn">3.5</span> 환경 변수</a></li></ol></nav>
+</div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="top">
+      <div>
+        <a class="brand" href="../../../"><img src="../../../assets/logo.png" alt="bronto"></a>
+        <p>브론토는 에너지 설비 제어 엔진 tems, 원격 운영 도구 tOps, 배포·라이센스 플랫폼 tVault 를 개발합니다.</p>
+      </div>
+      <div>
+        <h4>제품</h4>
+        <ul>
+          <li><a href="../../../tems/">tems</a></li>
+          <li><a href="../../../tops/">tOps</a></li>
+          <li><a href="../../../tvault/">tVault</a></li>
+          <li><a href="../../../#together">함께 쓰기</a></li>
+          <li><a href="../../../trial/">tdoctor 무료 평가판</a></li>
+          <li><a href="../../">문서</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>문의</h4>
+        <ul>
+          <li><a href="../../../contact/">문의</a></li>
+          <li><a href="mailto:contact@bronto.co.kr">contact@bronto.co.kr</a></li>
+          <li><a href="../../../privacy/">개인정보 처리방침</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="bottom">
+      <span>© <span id="year">2026</span> 브론토 bronto. All rights reserved.</span>
+      <span>bronto.co.kr</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../../../assets/main.js"></script>
+</body>
+</html>

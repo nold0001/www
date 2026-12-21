@@ -168,4 +168,78 @@
     <xhtml:link rel="alternate" hreflang="ja" href="https://www.bronto.co.kr/ja/privacy/"/>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.bronto.co.kr/zh/privacy/"/>
   </url>
+  <url><loc>https://www.bronto.co.kr/docs/</loc><lastmod></lastmod><priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.bronto.co.kr/docs/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bronto.co.kr/en/docs/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.bronto.co.kr/ja/docs/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.bronto.co.kr/zh/docs/"/>
+  </url>
+  <url><loc>https://www.bronto.co.kr/en/docs/</loc><lastmod></lastmod><priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.bronto.co.kr/docs/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bronto.co.kr/en/docs/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.bronto.co.kr/ja/docs/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.bronto.co.kr/zh/docs/"/>
+  </url>
+  <url><loc>https://www.bronto.co.kr/ja/docs/</loc><lastmod></lastmod><priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.bronto.co.kr/docs/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bronto.co.kr/en/docs/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.bronto.co.kr/ja/docs/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.bronto.co.kr/zh/docs/"/>
+  </url>
+  <url><loc>https://www.bronto.co.kr/zh/docs/</loc><lastmod></lastmod><priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.bronto.co.kr/docs/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.bronto.co.kr/en/docs/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.bronto.co.kr/ja/docs/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.bronto.co.kr/zh/docs/"/>
+  </url>
+  <url><loc>https://www.bronto.co.kr/docs/user/hi/</loc><lastmod></lastmod><priority>0.5</priority></url>
+  <url><loc>https://www.bronto.co.kr/docs/user/tems/00-preface.html</loc><lastmod></lastmod><priority>0.5</priority></url>
+  <url><loc>https://www.bronto.co.kr/docs/user/tems/01-overview.html</loc><lastmod></lastmod><priority>0.5</priority></url>
+  <url><loc>https://www.bronto.co.kr/docs/user/tems/02-install.html</loc><lastmod></lastmod><priority>0.5</priority></url>
+  <url><loc>https://www.bronto.co.kr/docs/user/tems/03-quickstart.html</loc><lastmod></lastmod><priority>0.5</priority></url>
+  <url><loc>https://www.bronto.co.kr/docs/user/tems/04-commands.html</loc><lastmod></lastmod><priority>0.5</priority></url>
+  <url><loc>https://www.bronto.co.kr/docs/user/tems/05-processes.html</loc><lastmod></lastmod><priority>0.5</priority></url>
+  <url><loc>https://www.bronto.co.kr/docs/user/tems/06-service.html</loc><lastmod></lastmod><priority>0.5</priority></url>
+  <url><loc>https://www.bronto.co.kr/docs/user/tems/07-config-basics.html</loc><lastmod></lastmod><priority>0.5</priority></url>
+  <url><loc>https://www.bronto.co.kr/docs/user/tems/08-logs.html</loc><lastmod></lastmod><priority>0.5</priority></url>
+  <url><loc>https://www.bronto.co.kr/docs/user/tems/09-node.html</loc><lastmod></lastmod><priority>0.5</priority></url>
+  <url><loc>https://www.bronto.co.kr/docs/user/tems/10-datapool.html</loc><lastmod></lastmod><priority>0.5</priority></url>
+  <url><loc>https://www.bronto.co.kr/docs/user/tems/11-devices.html</loc><lastmod></lastmod><priority>0.5</priority></url>
+  <url><loc>https://www.bronto.co.kr/docs/user/tems/12-events.html</loc><lastmod></lastmod><priority>0.5</priority></url>
+  <url><loc>https://www.bronto.co.kr/docs/user/tems/13-history.html</loc><lastmod></lastmod><priority>0.5</priority></url>
+  <url><loc>https://www.bronto.co.kr/docs/user/tems/14-asset-time.html</loc><lastmod></lastmod><priority>0.5</priority></url>
+  <url><loc>https://www.bronto.co.kr/docs/user/tems/15-app-framework.html</loc><lastmod></lastmod><priority>0.5</priority></url>
+  <url><loc>https://www.bronto.co.kr/docs/user/tems/16-modbus-master.html</loc><lastmod></lastmod><priority>0.5</priority></url>
+  <url><loc>https://www.bronto.co.kr/docs/user/tems/17-modbus-slave.html</loc><lastmod></lastmod><priority>0.5</priority></url>
+  <url><loc>https://www.bronto.co.kr/docs/user/tems/18-slave-service.html</loc><lastmod></lastmod><priority>0.5</priority></url>
+  <url><loc>https://www.bronto.co.kr/docs/user/tems/19-pcs.html</loc><lastmod></lastmod><priority>0.5</priority></url>
+  <url><loc>https://www.bronto.co.kr/docs/user/tems/20-other-io.html</loc><lastmod></lastmod><priority>0.5</priority></url>
+  <url><loc>https://www.bronto.co.kr/docs/user/tems/21-amass.html</loc><lastmod></lastmod><priority>0.5</priority></url>
+  <url><loc>https://www.bronto.co.kr/docs/user/tems/22-clean.html</loc><lastmod></lastmod><priority>0.5</priority></url>
+  <url><loc>https://www.bronto.co.kr/docs/user/tems/23-simulator.html</loc><lastmod></lastmod><priority>0.5</priority></url>
+  <url><loc>https://www.bronto.co.kr/docs/user/tems/24-duplex.html</loc><lastmod></lastmod><priority>0.5</priority></url>
+  <url><loc>https://www.bronto.co.kr/docs/user/tems/25-duplex-tools.html</loc><lastmod></lastmod><priority>0.5</priority></url>
+  <url><loc>https://www.bronto.co.kr/docs/user/tems/26-tools.html</loc><lastmod></lastmod><priority>0.5</priority></url>
+  <url><loc>https://www.bronto.co.kr/docs/user/tems/27-remote.html</loc><lastmod></lastmod><priority>0.5</priority></url>
+  <url><loc>https://www.bronto.co.kr/docs/user/tems/28-troubleshooting.html</loc><lastmod></lastmod><priority>0.5</priority></url>
+  <url><loc>https://www.bronto.co.kr/docs/user/tems/a-config-keys.html</loc><lastmod></lastmod><priority>0.5</priority></url>
+  <url><loc>https://www.bronto.co.kr/docs/user/tems/b-commands.html</loc><lastmod></lastmod><priority>0.5</priority></url>
+  <url><loc>https://www.bronto.co.kr/docs/user/tems/c-files.html</loc><lastmod></lastmod><priority>0.5</priority></url>
+  <url><loc>https://www.bronto.co.kr/docs/user/tems/d-messages.html</loc><lastmod></lastmod><priority>0.5</priority></url>
+  <url><loc>https://www.bronto.co.kr/docs/user/tems/e-glossary.html</loc><lastmod></lastmod><priority>0.5</priority></url>
+  <url><loc>https://www.bronto.co.kr/docs/user/tems/</loc><lastmod></lastmod><priority>0.5</priority></url>
+  <url><loc>https://www.bronto.co.kr/docs/user/tops/</loc><lastmod></lastmod><priority>0.5</priority></url>
+  <url><loc>https://www.bronto.co.kr/docs/user/tvault/</loc><lastmod></lastmod><priority>0.5</priority></url>
+  <url><loc>https://www.bronto.co.kr/docs/maint/hi/00-preface.html</loc><lastmod></lastmod><priority>0.5</priority></url>
+  <url><loc>https://www.bronto.co.kr/docs/maint/hi/01-overview.html</loc><lastmod></lastmod><priority>0.5</priority></url>
+  <url><loc>https://www.bronto.co.kr/docs/maint/hi/02-install.html</loc><lastmod></lastmod><priority>0.5</priority></url>
+  <url><loc>https://www.bronto.co.kr/docs/maint/hi/03-config.html</loc><lastmod></lastmod><priority>0.5</priority></url>
+  <url><loc>https://www.bronto.co.kr/docs/maint/hi/04-operation.html</loc><lastmod></lastmod><priority>0.5</priority></url>
+  <url><loc>https://www.bronto.co.kr/docs/maint/hi/05-display.html</loc><lastmod></lastmod><priority>0.5</priority></url>
+  <url><loc>https://www.bronto.co.kr/docs/maint/hi/06-troubleshooting.html</loc><lastmod></lastmod><priority>0.5</priority></url>
+  <url><loc>https://www.bronto.co.kr/docs/maint/hi/a-checklist.html</loc><lastmod></lastmod><priority>0.5</priority></url>
+  <url><loc>https://www.bronto.co.kr/docs/maint/hi/</loc><lastmod></lastmod><priority>0.5</priority></url>
+  <url><loc>https://www.bronto.co.kr/docs/maint/tems/</loc><lastmod></lastmod><priority>0.5</priority></url>
+  <url><loc>https://www.bronto.co.kr/docs/maint/tops/</loc><lastmod></lastmod><priority>0.5</priority></url>
+  <url><loc>https://www.bronto.co.kr/docs/maint/tvault/</loc><lastmod></lastmod><priority>0.5</priority></url>
 </urlset>
